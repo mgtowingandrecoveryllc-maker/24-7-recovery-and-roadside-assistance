@@ -68,7 +68,7 @@ const services = [
   },
   {
     name: "Fuel Delivery",
-    href: "/services/fuel-delivery",
+    href: "/services/fuel-delivery-in-rawalpindi",
     detail:
       "Run out of petrol or diesel between Chaklala and Murree Road? We deliver fuel directly so you don't have to abandon your vehicle.",
   },

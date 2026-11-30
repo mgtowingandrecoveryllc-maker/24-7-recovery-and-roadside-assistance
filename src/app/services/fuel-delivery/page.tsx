@@ -80,6 +80,12 @@ export default function FuelDeliveryPage() {
         },
       ]}
       price={2000}
+      cityPages={[
+        { city: "Islamabad", href: "/services/fuel-delivery-in-islamabad" },
+        { city: "Rawalpindi", href: "/services/fuel-delivery-in-rawalpindi" },
+        { city: "Lahore", href: "/services/fuel-delivery-in-lahore" },
+        { city: "Murree", href: "/services/fuel-delivery-in-murree" },
+      ]}
       relatedServices={[
         { title: "Jumpstart Service", href: "/services/jumpstart" },
         { title: "Lockout Help", href: "/services/lockout-help" },

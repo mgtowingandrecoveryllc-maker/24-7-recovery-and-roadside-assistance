@@ -57,7 +57,7 @@ const services = [
   },
   {
     name: "Fuel Delivery",
-    href: "/services/fuel-delivery",
+    href: "/services/fuel-delivery-in-islamabad",
     detail: "Run dry on Srinagar Highway or in a sector car park? We deliver petrol or diesel directly to you.",
   },
   {

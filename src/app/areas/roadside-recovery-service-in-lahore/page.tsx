@@ -65,7 +65,7 @@ const services = [
   },
   {
     name: "Fuel Delivery",
-    href: "/services/fuel-delivery",
+    href: "/services/fuel-delivery-in-lahore",
     detail: "Run dry on Raiwind Road or between motorway interchanges? We deliver petrol or diesel directly so you're never stranded.",
   },
   {

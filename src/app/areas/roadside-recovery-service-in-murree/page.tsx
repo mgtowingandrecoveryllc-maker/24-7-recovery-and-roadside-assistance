@@ -64,7 +64,7 @@ const services = [
   },
   {
     name: "Fuel Delivery",
-    href: "/services/fuel-delivery",
+    href: "/services/fuel-delivery-in-murree",
     detail: "Ran out of fuel on the expressway climb or past Bhurban where stations are scarce? We deliver petrol or diesel to your exact location.",
   },
   {

@@ -869,53 +869,46 @@ export const posts: Post[] = [
     excerpt:
       "Stuck in mud, a ditch, or snow in Murree? A winch-out is not the same as a tow. Here is everything you need to know about winch-out recovery in Pakistan.",
     category: "Service Guide",
-    date: "16 October 2026",
+    date: "30 November 2026",
     image: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=800&q=80",
     imageAlt: "Recovery truck winching a stuck vehicle out of mud",
-    draft: true,
     content: (
       <>
         <p>
-          A winch-out is one of those services you never think about until you desperately need it.
-          Your car slides off a muddy track, sinks into a ditch, gets stuck on a slope, or is buried
-          in snow on the road to Murree, and suddenly a regular tow truck is not enough because the
-          vehicle cannot be driven or rolled to a point where a tow truck can reach it. That is where
-          winch-out recovery comes in.
+          It rained all night. The access road behind a construction site near Rawat is a river of
+          mud. Your front wheels drop into a rut and the car bottoms out on its underside. You cannot
+          reverse, and there is no one around to push. A regular tow truck cannot reach you because
+          the car is off the road and stuck. That is where winch-out recovery comes in.
         </p>
 
         <h2>What Exactly Is a Winch-Out?</h2>
         <p>
-          A winch-out uses a powered cable (winch) mounted on a recovery vehicle to pull a stuck
-          vehicle out of a position it cannot leave under its own power. The winch cable is attached
-          to a secure point on the stuck vehicle, usually a tow hook, frame rail, or recovery
-          point, and the winch motor reels the cable in, pulling the vehicle steadily toward the
-          recovery truck. The process is controlled and slow, which prevents further damage to the
-          vehicle and protects the surrounding ground.
+          A winch-out uses a powered cable mounted on a recovery truck to pull a stuck vehicle out
+          of a position it cannot leave under its own power. Our trucks carry a winch for this. Tell
+          us your vehicle and where it is stuck on the call, and we confirm how we will recover it.
         </p>
 
         <h2>When Do You Need a Winch-Out vs a Regular Tow?</h2>
         <p>
           The distinction is simple: if your car is on a road and can be reached by a tow truck, you
-          need a tow. If your car is off the road, stuck, submerged, or in a position where a tow
-          truck cannot physically connect to it without extraction first, you need a winch-out. Common
-          winch-out scenarios in Pakistan include:
+          need a tow. If your car is off the road, stuck, or in a position where a tow truck cannot
+          connect to it without pulling it out first, you need a winch-out. Winch-out scenarios in
+          Pakistan include:
         </p>
         <ul>
-          <li>Car stuck in mud or soft ground (very common on unpaved roads in rural areas)</li>
+          <li>Car stuck in mud or soft ground on unpaved roads</li>
           <li>Vehicle slid into a ditch or off the road edge</li>
           <li>Car stuck on a steep slope or embankment</li>
-          <li>Vehicle stuck in snow (common in Murree, Nathia Gali, and Ayubia during winter)</li>
+          <li>Vehicle stuck in snow in Murree, Nathia Gali, or Ayubia</li>
           <li>Car stuck in flood water during monsoon season</li>
           <li>Vehicle trapped in a construction site or unfinished road</li>
         </ul>
 
         <h2>How Much Does a Winch-Out Cost in Pakistan?</h2>
         <p>
-          Winch-out pricing depends on the difficulty of the extraction. A straightforward pull from
-          a ditch on flat ground near a road costs less than extracting a vehicle from deep mud on a
-          hillside in Murree. Our winch-out service starts from the same base rate as our other
-          recovery services, with the final price depending on the equipment needed and the complexity
-          of the job. We always discuss the price before starting work. Visit our{" "}
+          Winch-out pricing depends on the situation. A pull from a ditch near a road costs less
+          than recovering a vehicle from deep mud on a hillside. We confirm the price on the call
+          before dispatch. Visit our{" "}
           <a href="/pricing" className="text-red-600 font-semibold hover:underline">
             pricing page
           </a>{" "}
@@ -928,31 +921,28 @@ export const posts: Post[] = [
         </p>
         <ul>
           <li>
-            You describe your situation and location. Photos via WhatsApp help us assess the equipment
-            needed before we arrive.
+            You describe your situation and location. Tell us the vehicle type and where it is stuck.
+            Photos via WhatsApp help us send the right truck.
           </li>
           <li>
-            We dispatch a recovery vehicle with the appropriate winch capacity for your vehicle&apos;s
-            weight and the terrain conditions.
+            We give you an ETA and the driver&apos;s name. The price is confirmed before dispatch.
           </li>
           <li>
-            On arrival, our operator assesses the safest extraction angle and attaches the winch cable
-            to a rated recovery point on your vehicle.
+            On arrival, the driver assesses the situation and attaches the winch cable to your vehicle.
           </li>
           <li>
-            The winch pulls the vehicle out steadily. If needed, we adjust the angle of pull to increase pulling force.
-          </li>
-          <li>
-            Once extracted, we assess whether the vehicle can drive or needs towing to a workshop.
+            The winch pulls the vehicle out. Once on solid ground, we check whether it can drive or
+            needs towing to a workshop.
           </li>
         </ul>
 
         <h2>Murree and Mountain Winch-Outs</h2>
         <p>
-          In Murree and the surrounding Galyat region, road and weather conditions make winch-outs necessary year-round. In
-          winter, cars slide on icy roads near Nathia Gali, Ayubia, and Bhurban. In monsoon season,
-          mudslides and waterlogged tracks trap vehicles on hill roads. The steep terrain and narrow
-          roads add complexity, but we carry equipment suited to the conditions. See our{" "}
+          In Murree and the surrounding Galyat region, road and weather conditions make winch-outs
+          necessary year-round. In monsoon season, mudslides and waterlogged tracks trap vehicles on
+          hill roads. The steep terrain and narrow roads make recovery harder than on flat ground.
+          Our trucks carry ice-chains and can recover cars in snow. Tell us the road conditions on
+          the call. Response time in Murree is 30 to 50 minutes depending on the road. See our{" "}
           <a href="/areas/roadside-recovery-service-in-murree" className="text-red-600 font-semibold hover:underline">
             Murree coverage area
           </a>{" "}
@@ -974,8 +964,12 @@ export const posts: Post[] = [
             Winch-Out Service Page
           </a>{" "}
           |{" "}
-          <a href="/services/heavy-duty-recovery" className="text-red-600 font-semibold hover:underline">
-            Van &amp; Pickup Recovery
+          <a href="/services/car-towing" className="text-red-600 font-semibold hover:underline">
+            Car Towing
+          </a>{" "}
+          |{" "}
+          <a href="/services/car-recovery-and-towing-in-murree" className="text-red-600 font-semibold hover:underline">
+            Murree Car Recovery
           </a>{" "}
           |{" "}
           <a href="/services/motorway-recovery" className="text-red-600 font-semibold hover:underline">
