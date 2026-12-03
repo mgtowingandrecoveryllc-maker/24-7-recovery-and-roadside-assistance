@@ -5,12 +5,12 @@ import { Mail, Phone } from "lucide-react";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Read the terms and conditions for using 24/7 Road Recovery Service, including pricing, liability, payment, and service policies in Islamabad, Pakistan.",
+    "Read the terms and conditions for using 24/7 Recovery and Roadside Assistance, including pricing, liability, payment, and service policies in Islamabad, Pakistan.",
   alternates: { canonical: "/terms" },
   openGraph: {
     title: "Terms & Conditions | 24/7 Recovery and Roadside Assistance",
     description:
-      "Read the terms and conditions for using 24/7 Road Recovery Service, including pricing, liability, payment, and service policies in Islamabad, Pakistan.",
+      "Read the terms and conditions for using 24/7 Recovery and Roadside Assistance, including pricing, liability, payment, and service policies in Islamabad, Pakistan.",
     url: "https://roadrecoveryservice.com/terms",
     images: [{ url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" }],
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Terms & Conditions | 24/7 Recovery and Roadside Assistance",
     description:
-      "Read the terms and conditions for using 24/7 Road Recovery Service, including pricing, liability, payment, and service policies in Islamabad, Pakistan.",
+      "Read the terms and conditions for using 24/7 Recovery and Roadside Assistance, including pricing, liability, payment, and service policies in Islamabad, Pakistan.",
     images: ["/logo.png"],
   },
 };
@@ -36,7 +36,7 @@ const jsonLd = {
       isPartOf: { "@id": `${BASE_URL}/#website` },
       about: { "@id": `${BASE_URL}/#business` },
       description:
-        "Read the terms and conditions for using 24/7 Road Recovery Service.",
+        "Read the terms and conditions for using 24/7 Recovery and Roadside Assistance.",
     },
     {
       "@type": "BreadcrumbList",
@@ -75,7 +75,7 @@ export default function TermsPage() {
       <section className="py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-sm text-gray-400 mb-12 pb-8 border-b border-gray-100">
-            Last updated: 29 June 2026
+            Last updated: 30 November 2026
           </p>
 
           <div
@@ -103,7 +103,7 @@ export default function TermsPage() {
 
             <h2>2. About Us</h2>
             <p>
-              <strong>24/7 Recovery and Roadside Assistance</strong> is a towing and roadside
+              <strong>24/7 Recovery and Roadside Assistance</strong>{" "}is a towing and roadside
               assistance service operating across Pakistan&apos;s major cities, including Islamabad,
               Rawalpindi, Lahore, and Murree. We provide emergency and non-emergency vehicle recovery
               and roadside services to private and commercial vehicle owners.
@@ -122,7 +122,7 @@ export default function TermsPage() {
                 restart a vehicle with a flat or discharged battery.
               </li>
               <li>
-                <strong>Tyre Change.</strong> Removing a flat or damaged tyre and fitting your
+                <strong>Tyre Change.</strong>{" "}Removing a flat or damaged tyre and fitting your
                 vehicle&apos;s spare tyre at the roadside.
               </li>
               <li>
@@ -154,14 +154,13 @@ export default function TermsPage() {
             </p>
             <p>
               Payment is due on completion of the service unless a different arrangement has been
-              agreed with us in advance. We accept cash, JazzCash, EasyPaisa, bank transfer, and
-              debit/credit cards.
+              agreed with us in advance. We accept cash, JazzCash, EasyPaisa and bank transfer.
             </p>
 
             <h2>5. Response Times</h2>
             <p>
-              Any response times mentioned on our website, including references to an
-              average response time of 30 minutes, are <strong>estimates only</strong>. Response
+              Any response times mentioned on our website, including references to
+              around 30 minutes (Murree: 30 to 50 minutes), are <strong>estimates only</strong>. Response
               times vary depending on your location. Actual arrival times depend on our
               team&apos;s current location, traffic, road conditions, and the accuracy of the
               location information you provide.

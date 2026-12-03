@@ -30,17 +30,17 @@ export default function JumpstartPage() {
       shortTitle="Car Jump Start Service"
       slug="jumpstart"
       tagline="Lehtrar Road, late at night. Interior light left on while you were inside. You come out, the road is quiet, car won't start, and your phone is dying. One call to 0326 9751717 and our guy is already on his way."
-      description="You turn the key and nothing happens. Maybe it's a university car park in H-12 after an evening class. Maybe it's a quiet lane in Bhara Kahu at 2am and there's not a soul around. Call us and a technician with a jump starter is headed to your exact location. He'll get your engine running and check if your battery needs replacing. Cars, SUVs, diesel vehicles, doesn't matter. Rs. 1,500, done."
+      description="You turn the key and nothing happens. Maybe it's a shopping centre car park after closing time. Maybe it's a quiet lane in Bhara Kahu at 2am and there's not a soul around. Call us and a technician with a jump starter is headed to your exact location. He'll get your engine running. Cars, SUVs, diesel vehicles, doesn't matter. Rs. 1,500, done."
       image="https://images.unsplash.com/photo-1597766325363-f5576d851d6a?w=800&q=80"
       imageAlt="Technician jump-starting a car battery with portable equipment"
       icon={Zap}
       features={[
         "Jump starters for petrol and diesel vehicles",
         "Works on cars, trucks, SUVs, vans, and diesel vehicles",
-        "Battery condition assessment after jump-start",
+        "Available in car parks, roadsides, and driveways",
         "Available 24 hours, 7 days a week",
-        "Fast response to car parks, roadsides, and driveways",
-        "Honest advice. We'll tell you if the battery needs replacement",
+        "Fast response, around 30 minutes",
+        "Honest advice if we think the battery needs replacing",
       ]}
       process={[
         {
@@ -48,8 +48,8 @@ export default function JumpstartPage() {
           desc: "Tell us where you are and what you drive. Have a diesel or a bigger vehicle? Tell us on the call and we'll confirm what we send. A technician with a jump starter is dispatched immediately.",
         },
         {
-          step: "Engine Running, Battery Checked",
-          desc: "We jump your car, check the battery health, and let you know honestly if it needs replacing. Engine running, you drive on.",
+          step: "Engine Running, You Drive On",
+          desc: "We jump your car. Engine running, you drive on. If we think the battery needs replacing, we'll say so.",
         },
       ]}
       faqItems={[

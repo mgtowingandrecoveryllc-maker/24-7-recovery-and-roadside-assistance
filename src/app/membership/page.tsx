@@ -111,7 +111,7 @@ const steps = [
   {
     num: "4",
     title: "Call Anytime",
-    desc: "Whenever you need help, call us. Priority service guaranteed for all members.",
+    desc: "Whenever you need help, call us. Members get priority response.",
   },
 ];
 

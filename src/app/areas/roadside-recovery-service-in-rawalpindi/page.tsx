@@ -97,11 +97,11 @@ const roads = [
   },
   {
     road: "6th Road & Chaklala",
-    desc: "The 6th Road corridor and Chaklala Scheme 3, a dense residential and cantonment-adjacent area. We respond quickly here due to the tight lanes and heavy traffic.",
+    desc: "The 6th Road corridor and Chaklala Scheme 3, a dense residential and cantonment-adjacent area. Response is around 30 minutes.",
   },
   {
     road: "Saddar",
-    desc: "Rawalpindi's historic commercial heart. Narrow lanes and heavy traffic mean breakdowns can block traffic fast, so we respond quickly to Saddar calls.",
+    desc: "Rawalpindi's historic commercial heart. Narrow lanes and heavy traffic mean breakdowns can block traffic fast. Response is around 30 minutes.",
   },
   {
     road: "Bahria Town Phases 1 to 8",
@@ -210,7 +210,7 @@ export default function RawalpindiPage() {
                 reach the outer phases of Bahria Town efficiently.
               </p>
               <p className="text-gray-600 leading-relaxed mb-8">
-                We give particular priority to cantonment-area calls in DHA, Askari 10, Askari 13,
+                We cover DHA, Askari 10, Askari 13,
                 and Askari 14, where vehicle access protocols matter. Give us your phase and block, and tell the guard a recovery vehicle is coming. For Bahria Town, our coverage extends across all eight phases.
               </p>
               <div className="flex flex-wrap gap-x-6 gap-y-2">
@@ -348,7 +348,7 @@ export default function RawalpindiPage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             <div>
               <Clock className="h-8 w-8 mx-auto mb-2 text-red-200" />
-              <div className="font-bold text-lg">~30 Min Response</div>
+              <div className="font-bold text-lg">Around 30 Min</div>
               <div className="text-red-200 text-sm">Across Rawalpindi</div>
             </div>
             <div>
@@ -390,13 +390,13 @@ export default function RawalpindiPage() {
                   flatbed car recovery
                 </Link>{" "}
                 service protects the vehicle during transport with all four wheels completely off
-                the ground. We assist with documentation on-site for your records.
+                the ground.
               </p>
               <ul className="space-y-2">
                 {[
-                  "Rapid response on Murree Road and GT Road",
+                  "Around 30 minutes to your location",
                   "Wheel-lift and flatbed options available",
-                  "Receipt provided for every job",
+                  "Price confirmed before dispatch",
                   "Coverage into all Rawalpindi neighbourhoods",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-gray-700 text-sm">

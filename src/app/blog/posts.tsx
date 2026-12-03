@@ -245,7 +245,7 @@ export const posts: Post[] = [
         <p>
           Most petrol stations across Islamabad and Rawalpindi have air compressors available,
           though the pressure gauges at many stations are not well-calibrated and can give
-          inaccurate readings. If you are low on pressure and cannot find a reliable station, or
+          inaccurate readings. If you are low on pressure and cannot find a station with a working gauge, or
           if you are stuck on the road with a slow leak, our tyre air refill service comes
           directly to your location. We bring a compressor and pressure gauge, fill all four tyres to
           the correct pressure for your specific vehicle, and check for any obvious punctures or
@@ -556,7 +556,7 @@ export const posts: Post[] = [
         </p>
         <p>
           <strong>Time of day:</strong> Some operators charge a premium for night-time or Eid holiday
-          callouts. We charge the same rate 24/7. No night surcharges.
+          callouts. We confirm the price on the call before dispatch.
         </p>
         <p>
           <strong>Towing method:</strong> Both regular towing and flatbed recovery start from
@@ -575,7 +575,7 @@ export const posts: Post[] = [
         <h2>How to Avoid Overpaying</h2>
         <ul>
           <li>
-            <strong>Always ask for a price before agreeing.</strong> A reputable towing company will
+            <strong>Always ask for a price before agreeing.</strong>{" "}A reputable towing company will
             give you a clear quote over the phone. If they refuse or say &ldquo;we&apos;ll see when
             we get there,&rdquo; call someone else.
           </li>
@@ -824,8 +824,7 @@ export const posts: Post[] = [
 
         <h2>Insurance</h2>
         <p>
-          Check with your insurer whether flood damage is covered under your policy. Keep your
-          recovery and repair receipts in case you need them.
+          Check with your insurer whether flood damage is covered under your policy.
         </p>
 
         <h2>Stay Prepared This Monsoon</h2>
@@ -921,8 +920,8 @@ export const posts: Post[] = [
         </p>
         <ul>
           <li>
-            You describe your situation and location. Tell us the vehicle type and where it is stuck.
-            Photos via WhatsApp help us send the right truck.
+            You describe your situation and location. Tell us the vehicle type and where it is stuck
+            on the call.
           </li>
           <li>
             We give you an ETA and the driver&apos;s name. The price is confirmed before dispatch.

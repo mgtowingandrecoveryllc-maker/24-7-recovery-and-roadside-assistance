@@ -79,7 +79,7 @@ export function TableOfContents({ headings }: { headings: Heading[] }) {
               className="flex items-start gap-2 text-sm leading-snug text-gray-700 transition-colors hover:text-red-600"
             >
               <span className="shrink-0 font-medium tabular-nums text-gray-400">{i + 1}.</span>
-              {h.text}
+              {h.text.replace(/^(Step\s+)?\d+[.:]\s*/i, "")}
             </a>
           </li>
         ))}

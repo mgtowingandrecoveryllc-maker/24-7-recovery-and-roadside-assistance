@@ -51,7 +51,7 @@ export default function HeavyDutyRecoveryPage() {
       process={[
         {
           step: "Describe the Situation",
-          desc: "Call 0326 9751717. Tell us the vehicle type, weight (if known), exact location, and what happened. Is it overturned, stuck, broken down, or needing relocation? Photos help if you can send them via WhatsApp.",
+          desc: "Call 0326 9751717. Tell us the vehicle type, weight (if known), exact location, and what happened. Is it overturned, stuck, broken down, or needing relocation?",
         },
         {
           step: "We Assess & Plan",
@@ -63,7 +63,7 @@ export default function HeavyDutyRecoveryPage() {
         },
         {
           step: "Safe Recovery Executed",
-          desc: "Operators strap the vehicle down securely and recover it using proper equipment. Safety is the priority.",
+          desc: "Operators strap the vehicle down securely and recover it using proper equipment.",
         },
         {
           step: "Transport or Repair Coordination",

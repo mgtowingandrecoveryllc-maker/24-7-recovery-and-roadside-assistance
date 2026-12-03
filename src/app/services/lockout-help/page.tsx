@@ -30,7 +30,7 @@ export default function LockoutHelpPage() {
       shortTitle="Car Lockout Help"
       slug="lockout-help"
       tagline="Your toddler is in the back seat. The doors are locked. It's 45 degrees in Lahore and the car is sitting in full sun. Every second feels like a minute. Call us. We're already moving."
-      description="We use a slim-jim and air-wedge to open your car without breaking a window or scratching the paint. Tell us the car make and where you are. Kids or pets locked inside? Tell us when you call. Those calls jump to the front of the queue. One call to 0326 9751717."
+      description="We use a slim-jim and air-wedge to open your car without breaking a window or scratching the paint. Tell us the car make and where you are. Kids or pets locked inside? Tell us when you call if a child or pet is inside. One call to 0326 9751717."
       image="https://images.unsplash.com/photo-1730514785075-b065c757b653?w=800&q=80"
       imageAlt="Technician using non-destructive tools to unlock a car door"
       icon={Lock}
@@ -45,7 +45,7 @@ export default function LockoutHelpPage() {
       process={[
         {
           step: "Call Us Immediately",
-          desc: "Dial 0326 9751717. If a child or pet is locked inside, tell us right away. We'll prioritise your call and send someone immediately.",
+          desc: "Dial 0326 9751717. Tell us your car make and location. If a child or pet is locked inside, tell us right away.",
         },
         {
           step: "Provide Your Location and Vehicle Info",
@@ -78,7 +78,7 @@ export default function LockoutHelpPage() {
           a: "If your fob is dead and you can't unlock with the physical key, we can still get you in with our slim-jim and air-wedge. We can also advise on fob battery replacement.",
         },
       ]}
-      price={2000}
+      priceText="Price confirmed on the call before dispatch."
       relatedServices={[
         { title: "Jumpstart Service", href: "/services/jumpstart" },
         { title: "Fuel Delivery", href: "/services/fuel-delivery" },

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 const areas = [
-  "DHA Phase 1 to 9",
+  "DHA Phase 1 to 8",
   "Johar Town",
   "Model Town",
   "Gulberg",
@@ -193,8 +193,8 @@ export default function FuelDeliveryLahorePage() {
               </p>
               <ul className="space-y-3">
                 {[
-                  "Petrol and diesel. Tell us your fuel type on the call",
-                  "5 to 10 litres, enough to reach the nearest pump",
+                  "Petrol and diesel available",
+                  "5 to 10 litres delivered to your tank",
                   "ETA and the driver's name when you call",
                   "We wait until the engine starts before we leave",
                   "From Rs. 2,000. Price confirmed before dispatch",
@@ -340,7 +340,7 @@ export default function FuelDeliveryLahorePage() {
             on the call before dispatch.
           </p>
           <p className="text-gray-500 text-sm mb-6">
-            We bring 5 to 10 litres of petrol or diesel, enough to reach the nearest pump.
+            We deliver petrol or diesel directly to your tank so you can drive to the nearest station.
           </p>
           <Link
             href="/pricing"

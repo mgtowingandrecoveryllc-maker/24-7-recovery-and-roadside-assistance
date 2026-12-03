@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     q: "How much fuel do you bring?",
-    a: "5 to 10 litres. That is enough to reach the nearest pump or to get down to Islamabad.",
+    a: "5 to 10 litres. That gets you to the nearest station or down to Islamabad.",
   },
   {
     q: "Why did my tank run out before the gauge showed empty?",
@@ -344,8 +344,8 @@ export default function FuelDeliveryMurreePage() {
             on the call before dispatch.
           </p>
           <p className="text-gray-500 text-sm mb-6">
-            We bring 5 to 10 litres of petrol or diesel, enough to reach the nearest pump or to
-            get down to Islamabad.
+            We deliver petrol or diesel directly to your tank so you can drive to the nearest station
+            or back down to Islamabad.
           </p>
           <Link
             href="/pricing"

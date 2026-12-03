@@ -35,7 +35,7 @@ export default function FuelDeliveryPage() {
       imageAlt="Emergency fuel delivery canister being carried to a stranded vehicle"
       icon={Fuel}
       features={[
-        "Petrol (regular and high-octane) and diesel delivery",
+        "Petrol and diesel delivery",
         "Enough fuel to reach the nearest petrol/CNG station safely",
         "You never have to leave your vehicle or walk along a busy road",
         "Available in car parks, highways, roadsides, and more",
@@ -72,7 +72,7 @@ export default function FuelDeliveryPage() {
         },
         {
           q: "What if I put the wrong fuel in my car?",
-          a: "If you've accidentally put diesel in a petrol car (or vice versa), do not start the vehicle. Call us and we can help coordinate a drain and flush service.",
+          a: "If you've accidentally put diesel in a petrol car (or vice versa), do not start the vehicle. Tell us on the call and we'll say what we can do.",
         },
         {
           q: "Do you deliver diesel?",

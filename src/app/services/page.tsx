@@ -75,7 +75,7 @@ const services = [
   {
     icon: Anchor,
     title: "Vehicle Recovery & Winch-Out",
-    desc: "Stuck in mud, ditches, or snow in Murree? Our winch recovery can pull out cars, SUVs, vans and pickups. Tell us the vehicle and where it's stuck. We use proper rigging techniques to recover your vehicle without causing additional damage.",
+    desc: "Stuck in mud, ditches, or snow in Murree? Our winch recovery can pull out cars, SUVs, vans and pickups. Tell us the vehicle and where it's stuck. We use a winch and flatbed to recover your vehicle without causing additional damage.",
     href: "/services/winch-out",
     image: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=600&q=80",
     imageAlt: "Recovery truck winching a stuck vehicle out of mud",
@@ -99,7 +99,7 @@ const services = [
   {
     icon: Route,
     title: "Motorway Recovery",
-    desc: "Broken down on the motorway? We provide 24/7 recovery on M-1, M-2, M-3, M-11 & the Islamabad-Murree Expressway. On a motorway, call Motorway Police on 130 as well. We reach you fast, even in remote stretches far from interchanges.",
+    desc: "Broken down on the motorway? We provide 24/7 recovery on M-1, M-2, M-3, M-11 & the Islamabad-Murree Expressway. On a motorway, call Motorway Police on 130 as well. We give you an ETA on the call.",
     href: "/services/motorway-recovery",
     image: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=600&q=80",
     imageAlt: "Recovery vehicle responding to a motorway breakdown in Pakistan",

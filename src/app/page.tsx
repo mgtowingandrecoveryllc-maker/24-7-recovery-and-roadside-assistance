@@ -74,7 +74,7 @@ const services = [
   {
     icon: CircleDot,
     title: "Tyre Change",
-    desc: "Delivery rider on Srinagar Highway, back tyre blown mid-shift. Clock is ticking. We swap it and he's back on the road.",
+    desc: "Delivery rider on Faizabad flyover, back tyre blown mid-shift. Clock is ticking. We swap it and he's back on the road.",
     href: "/services/tire-change",
   },
   {

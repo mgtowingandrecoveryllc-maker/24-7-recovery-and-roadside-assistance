@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     q: "What if my spare is also flat or missing?",
-    a: "We tow you to the nearest tyre shop. We confirm that price before dispatch.",
+    a: "We tow you to the nearest tyre shop. You know the cost before we move.",
   },
   {
     q: "Can you change a tyre on a busy road like GT Road?",
@@ -313,7 +313,7 @@ export default function TyreChangeRawalpindiPage() {
               },
               {
                 step: "2. Spare Mounted or Tow Arranged",
-                desc: "If the spare is good, we swap the flat, torque the wheel nuts, check the pressure and tell you the limits. If the spare is flat or missing, we tow you to the nearest tyre shop. We confirm that price before dispatch.",
+                desc: "If the spare is good, we swap the flat, torque the wheel nuts, check the pressure and tell you the limits. If the spare is flat or missing, we tow you to the nearest tyre shop.",
               },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">

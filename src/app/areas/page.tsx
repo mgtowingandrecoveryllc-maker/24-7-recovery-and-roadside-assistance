@@ -5,12 +5,12 @@ import { MapPin, Clock, Phone, CheckCircle, ChevronRight } from "lucide-react";
 export const metadata: Metadata = {
   title: { absolute: "Areas We Serve Across Pakistan | 24/7 Recovery" },
   description:
-    "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. ~30-min average response time.",
+    "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
   alternates: { canonical: "/areas" },
   openGraph: {
     title: "Areas We Serve Across Pakistan | 24/7 Recovery",
     description:
-      "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. ~30-min average response time.",
+      "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
     url: "https://roadrecoveryservice.com/areas",
     images: [{ url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" }],
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Areas We Serve Across Pakistan | 24/7 Recovery",
     description:
-      "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. ~30-min average response time.",
+      "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
     images: ["/logo.png"],
   },
 };
@@ -145,8 +145,7 @@ export default function AreasPage() {
                 We Cover All Road Types
               </h2>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                Locked out in F-7 Markaz.
-                Locked out on a quiet lane in I-10 on a Sunday afternoon. Whatever the road, whatever the
+                Flat tyre on the Islamabad Expressway. Locked out on a quiet lane in I-10 on a Sunday afternoon. Whatever the road, whatever the
                 hour, we bring the right equipment and get to you across Islamabad, Rawalpindi,
                 Lahore, Murree &amp; beyond.
               </p>
@@ -161,7 +160,7 @@ export default function AreasPage() {
             </div>
             <div className="bg-gray-900 rounded-2xl p-8 text-white">
               <Clock className="h-10 w-10 text-red-500 mb-4" />
-              <h3 className="text-2xl font-extrabold mb-3">Average Response Time: 30 Minutes</h3>
+              <h3 className="text-2xl font-extrabold mb-3">Around 30 Minutes (Murree: 30 to 50)</h3>
               <p className="text-gray-400 leading-relaxed mb-6">
                 We aim to reach most locations across Islamabad, Rawalpindi, Lahore, and Murree
                 in around 30 minutes, even during peak hours or late at night.

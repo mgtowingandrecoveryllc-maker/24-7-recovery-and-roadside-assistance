@@ -207,9 +207,8 @@ export default function LahorePage() {
               <p className="text-gray-600 leading-relaxed mb-8">
                 From tight, centuries-old lanes to the wide boulevards of Valencia and DHA Phase 8,
                 driving conditions change dramatically from one part of Lahore to another. Our
-                technicians know the difference between a call from Thokar
-                Niaz Baig and one from Johar Town, and dispatch accordingly, with the right
-                vehicle, the right equipment. We give you an ETA on the call.
+                dispatch team sends the nearest available truck with the right
+                equipment. We give you an ETA on the call.
               </p>
               <div className="flex flex-wrap gap-x-6 gap-y-2">
                 <Link
@@ -392,10 +391,9 @@ export default function LahorePage() {
               </p>
               <ul className="space-y-2">
                 {[
-                  "Rapid response on the Ring Road and major arteries",
-                  "Receipt provided for every job",
+                  "Around 30 minutes to your location",
+                  "Price confirmed before dispatch",
                   "Flatbed access for narrow city lanes",
-                  "Hazard lighting and traffic management on approach",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-gray-700 text-sm">
                     <CheckCircle className="h-4 w-4 text-red-600 shrink-0" />

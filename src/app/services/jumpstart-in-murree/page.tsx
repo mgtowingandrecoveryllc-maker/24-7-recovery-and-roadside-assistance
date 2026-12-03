@@ -187,7 +187,7 @@ export default function JumpstartMurreePage() {
                   "Jump starter for petrol and diesel vehicles",
                   "Coverage on mountain roads including Expressway, Ghora Gali, Nathia Gali",
                   "Works on all vehicles including diesel SUVs popular for hill trips",
-                  "Battery health advice: we tell you if it'll survive the drive home",
+                  "Honest advice if we think the battery needs replacing",
                   "Flat rate Rs. 1,500. No altitude or distance surcharge",
                 ].map((f) => (
                   <li key={f} className="flex items-start gap-3">
@@ -260,8 +260,8 @@ export default function JumpstartMurreePage() {
           <div className="space-y-6">
             {[
               {
-                title: "Expressway Rest Stop Near Ghora Gali",
-                desc: "You pulled over for chai at a rest stop near Ghora Gali. Back in the car, the engine cranks but won't catch after sitting in the cold. We send the nearest available truck.",
+                title: "Expressway Lay-by Near Ghora Gali",
+                desc: "You pulled over for chai at a lay-by near Ghora Gali. Back in the car, the engine cranks but won't catch after sitting in the cold. We send the nearest available truck.",
               },
               {
                 title: "Tourist Stranded on the Expressway After Dark",

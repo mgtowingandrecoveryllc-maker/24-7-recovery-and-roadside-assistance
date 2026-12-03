@@ -42,7 +42,7 @@ const areas = [
 const faqItems = [
   {
     q: "How fast can you reach me in Islamabad?",
-    a: "Our average response time across Islamabad is 30 minutes. Response times vary depending on your location and traffic conditions.",
+    a: "Around 30 minutes. Response times vary depending on your location and traffic conditions.",
   },
   {
     q: "Can you reach basement and multi-storey car parks?",
@@ -184,7 +184,7 @@ export default function JumpstartIslamabadPage() {
                 {[
                   "Jump starters for petrol and diesel vehicles",
                   "Safe for modern electronics",
-                  "Battery health check included at no extra charge",
+                  "Honest advice if we think the battery needs replacing",
                   "Flat rate Rs. 1,500. No distance surcharge within Islamabad",
                   "Available 24 hours, 7 days a week, 365 days a year",
                 ].map((f) => (
@@ -211,7 +211,7 @@ export default function JumpstartIslamabadPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Islamabad sectors" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Islamabad sectors" },
               { icon: Shield, label: "Rs. 1,500 Flat Rate", sub: "No hidden charges" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including 3am and monsoon nights" },
             ].map((item) => {
@@ -262,7 +262,7 @@ export default function JumpstartIslamabadPage() {
               },
               {
                 title: "Stranded on Margalla Road After Dark",
-                desc: "Your car dies on the quiet stretch near the Margalla Hills. No streetlights, no nearby workshop. We treat these calls as priority and dispatch the nearest available technician immediately.",
+                desc: "Your car dies on the quiet stretch near the Margalla Hills. No streetlights, no nearby workshop. We dispatch the nearest available technician.",
               },
               {
                 title: "Cold Morning Won't-Start in Margalla Sectors",
@@ -270,7 +270,7 @@ export default function JumpstartIslamabadPage() {
               },
               {
                 title: "Lights Left On at a Mall or Restaurant",
-                desc: "Easy to do at Centaurus or Giga Mall. We meet you in the car park, jump-start your car, and check if the battery is still healthy.",
+                desc: "Easy to do at Centaurus or Giga Mall. We meet you in the car park and jump-start your car.",
               },
             ].map((s, i) => (
               <div key={s.title} className="flex gap-5 items-start">

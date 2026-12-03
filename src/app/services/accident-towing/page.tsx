@@ -5,12 +5,12 @@ import ServicePage from "@/components/ServicePage";
 export const metadata: Metadata = {
   title: { absolute: "24/7 Accident Towing & Recovery Across Pakistan" },
   description:
-    "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. 30-min response, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
+    "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. Around 30 minutes, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
   alternates: { canonical: "/services/accident-towing" },
   openGraph: {
     title: "24/7 Accident Towing & Recovery Across Pakistan",
     description:
-      "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. 30-min response, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
+      "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. Around 30 minutes, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
     url: "https://roadrecoveryservice.com/services/accident-towing",
     images: [{ url: "https://images.unsplash.com/photo-1730514784243-f0e7f09c9f50?w=1200&q=80", alt: "Emergency accident recovery crew securing a damaged vehicle" }],
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "24/7 Accident Towing & Recovery Across Pakistan",
     description:
-      "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. 30-min response, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
+      "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. Around 30 minutes, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
     images: ["https://images.unsplash.com/photo-1730514784243-f0e7f09c9f50?w=1200&q=80"],
   },
 };
@@ -35,7 +35,7 @@ export default function AccidentTowingPage() {
       imageAlt="Emergency accident recovery crew securing a damaged vehicle for towing"
       icon={AlertTriangle}
       features={[
-        "Rapid response, average 30 minutes to your location",
+        "Around 30 minutes to your location",
         "Safe removal from collision scenes",
         "We take the car where you choose",
         "Transport to your preferred body shop or storage facility",
@@ -67,8 +67,8 @@ export default function AccidentTowingPage() {
       ]}
       faqItems={[
         {
-          q: "Can I get a receipt for my insurance?",
-          a: "Yes. We provide a receipt for the job. Check with your insurer whether they cover roadside assistance or towing.",
+          q: "What about insurance?",
+          a: "We do not work directly with insurance companies. Check with your insurer whether they cover roadside assistance or towing.",
         },
         {
           q: "Where will you take my vehicle?",

@@ -5,12 +5,12 @@ import { Mail, Phone } from "lucide-react";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Read how 24/7 Road Recovery Service collects, uses, and protects your personal data. We never sell your information. Your privacy is our priority.",
+    "Read how 24/7 Recovery and Roadside Assistance collects, uses, and protects your personal data. We never sell your information.",
   alternates: { canonical: "/privacy-policy" },
   openGraph: {
     title: "Privacy Policy | 24/7 Recovery and Roadside Assistance",
     description:
-      "Read how 24/7 Road Recovery Service collects, uses, and protects your personal data. We never sell your information. Your privacy is our priority.",
+      "Read how 24/7 Recovery and Roadside Assistance collects, uses, and protects your personal data. We never sell your information.",
     url: "https://roadrecoveryservice.com/privacy-policy",
     images: [{ url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" }],
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Privacy Policy | 24/7 Recovery and Roadside Assistance",
     description:
-      "Read how 24/7 Road Recovery Service collects, uses, and protects your personal data. We never sell your information. Your privacy is our priority.",
+      "Read how 24/7 Recovery and Roadside Assistance collects, uses, and protects your personal data. We never sell your information.",
     images: ["/logo.png"],
   },
 };
@@ -36,7 +36,7 @@ const jsonLd = {
       isPartOf: { "@id": `${BASE_URL}/#website` },
       about: { "@id": `${BASE_URL}/#business` },
       description:
-        "Read how 24/7 Road Recovery Service collects, uses, and protects your personal data.",
+        "Read how 24/7 Recovery and Roadside Assistance collects, uses, and protects your personal data.",
     },
     {
       "@type": "BreadcrumbList",
@@ -64,8 +64,7 @@ export default function PrivacyPolicyPage() {
             </div>
             <h1 className="text-4xl sm:text-5xl font-extrabold mb-4">Privacy Policy</h1>
             <p className="text-gray-300 text-lg">
-              We respect your privacy and are committed to being open about how we handle your
-              information. This page explains what we collect, why we collect it, and how you can
+              This page explains what we collect, why we collect it, and how you can
               reach us with any questions.
             </p>
           </div>
@@ -76,7 +75,7 @@ export default function PrivacyPolicyPage() {
       <section className="py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-sm text-gray-400 mb-12 pb-8 border-b border-gray-100">
-            Last updated: 25 June 2026
+            Last updated: 30 November 2026
           </p>
 
           <div

@@ -41,7 +41,7 @@ const areas = [
 const faqItems = [
   {
     q: "How quickly can you reach Bahria Town Rawalpindi?",
-    a: "Our average response time across Rawalpindi is 30 minutes. Response times vary depending on your location and traffic conditions. Late at night the roads are clearer.",
+    a: "Around 30 minutes. Response times vary depending on your location and traffic conditions. Late at night the roads are clearer.",
   },
   {
     q: "Can you come into a gated society like DHA or Askari?",
@@ -140,7 +140,7 @@ export default function JumpstartRawalpindiPage() {
             24/7 Car Jump Start Service in Rawalpindi
           </h1>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
-            Askari 14, 6am. You&apos;re about to leave for an early flight. Overnight cold drained the battery. The car won&apos;t even click. No workshop is open at this hour and you can&apos;t miss the gate. Call 0326 9751717. We cover Rawalpindi at any hour. Our technician will be at your door before the cab you almost booked.
+            Askari 14, 6am. You&apos;re about to leave for an early flight. Overnight cold drained the battery. The car won&apos;t even click. No workshop is open at this hour and you can&apos;t miss the gate. Call 0326 9751717. We cover Rawalpindi at any hour. Our technician will be at your door in around 30 minutes.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
@@ -185,7 +185,7 @@ export default function JumpstartRawalpindiPage() {
                 {[
                   "Give us your phase and block, and tell the guard a recovery vehicle is coming",
                   "Jump starters for petrol and diesel engines",
-                  "Free battery health check after every jump start",
+                  "Honest advice if we think the battery needs replacing",
                   "Flat rate Rs. 1,500. Same price across all of Rawalpindi",
                   "Round-the-clock service, including holidays and weekends",
                 ].map((f) => (
@@ -212,7 +212,7 @@ export default function JumpstartRawalpindiPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Rawalpindi & housing societies" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Rawalpindi & housing societies" },
               { icon: Shield, label: "Rs. 1,500 Flat Rate", sub: "No hidden charges" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including late nights" },
             ].map((item) => {
@@ -267,7 +267,7 @@ export default function JumpstartRawalpindiPage() {
               },
               {
                 title: "Vehicle Won't Start on Murree Road",
-                desc: "Murree Road is Rawalpindi's busiest artery. If your car dies here, whether near Faizabad, Marrir Chowk, or the Chandni Chowk flyover, pull to the shoulder, switch on hazards, and call.",
+                desc: "Murree Road is Rawalpindi's busiest artery. If your car dies here, whether near Faizabad, Marir Chowk, or the Chandni Chowk flyover, pull to the shoulder, switch on hazards, and call.",
               },
               {
                 title: "Dead Battery in Askari or Cantonment",

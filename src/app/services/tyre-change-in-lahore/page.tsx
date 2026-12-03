@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 const areas = [
-  "DHA Phase 1 to 9",
+  "DHA Phase 1 to 8",
   "Johar Town",
   "Model Town",
   "Gulberg",
@@ -153,7 +153,7 @@ export default function TyreChangeLahorePage() {
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
-            A 42 degree afternoon on a DHA Phase 6 service road. The tyre is flat and the spare is buried under luggage in the boot. The tarmac is burning and you cannot kneel on it. Call 0326 9751717. We bring a floor jack and torque wrench, clear the boot, swap the flat for your spare, and you drive on.
+            A 45°C afternoon on a DHA Phase 6 service road. The tyre is flat and the spare is buried under luggage in the boot. The tarmac is burning and you cannot kneel on it. Call 0326 9751717. We bring a floor jack and torque wrench, clear the boot, swap the flat for your spare, and you drive on.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a

@@ -83,7 +83,7 @@ const corridors = [
   },
   {
     road: "Blue Area (Jinnah Avenue)",
-    desc: "Islamabad's central business district, G-5 to G-7. Fast response for corporate and government-area breakdowns.",
+    desc: "Islamabad's central business district, G-5 to G-7. We cover the full stretch including side streets.",
   },
   {
     road: "Sector Grid Roads",
@@ -323,7 +323,7 @@ export default function IslamabadPage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             <div>
               <Clock className="h-8 w-8 mx-auto mb-2 text-red-200" />
-              <div className="font-bold text-lg">~30 Min Response</div>
+              <div className="font-bold text-lg">Around 30 Min</div>
               <div className="text-red-200 text-sm">Across Islamabad</div>
             </div>
             <div>
@@ -369,9 +369,8 @@ export default function IslamabadPage() {
               <ul className="space-y-2">
                 {[
                   "Flatbed trucks for the Expressway",
-                  "Receipt provided for every job",
-                  "Safe lane management during roadside recovery",
-                  "Hazard lighting and traffic management on approach",
+                  "Price confirmed before dispatch",
+                  "We call you back after the job",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-gray-700 text-sm">
                     <CheckCircle className="h-4 w-4 text-red-600 shrink-0" />

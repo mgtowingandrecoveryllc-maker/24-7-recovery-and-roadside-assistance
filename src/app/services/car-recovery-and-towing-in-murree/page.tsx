@@ -53,7 +53,7 @@ const faqItems = [
     a: "Yes. On steep downhill gradients, a car on a wheel-lift can push the tow truck from behind. A flatbed keeps all four wheels on the platform, so the car's weight sits over the truck's axles. We recommend flatbed for any hill recovery.",
   },
   {
-    q: "My car rolled back on a hill. Can you recover it?",
+    q: "Can you recover a car from a steep Murree road?",
     a: "Yes. We use a winch and flatbed. Tell us the gradient and the conditions on the call and we'll confirm how we'll load it.",
   },
   {
@@ -153,7 +153,7 @@ export default function CarRecoveryMurreePage() {
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
-            The clutch burns out on the climb above Ghora Gali on a Sunday afternoon. The car loses power, rolls back, and you catch it with the handbrake just before the bend. The family is in the back seat. The road is steep and there is no flat spot to push the car to. Call 0326 9751717. We send a flatbed. The operator winches the car onto the bed and tows you down to an Islamabad or Rawalpindi workshop. You ride with the driver.
+            The clutch burns out on the climb above Ghora Gali on a Sunday afternoon. The car loses power, rolls back, and you catch it with the handbrake just before the bend. The family is in the back seat. The road is steep and there is no flat spot to push the car to. Call 0326 9751717. We send a flatbed. The operator winches the car onto the bed and tows it down to an Islamabad or Rawalpindi workshop.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
@@ -323,7 +323,7 @@ export default function CarRecoveryMurreePage() {
               },
               {
                 title: "Fuel Pump Failure Near Pindi Point",
-                desc: "The engine sputters and dies near Pindi Point. No restart, no fuel pressure. We winch onto the flatbed and tow down to a mechanic. You and the family ride with the driver.",
+                desc: "The engine sputters and dies near Pindi Point. No restart, no fuel pressure. We winch onto the flatbed and tow down to a mechanic.",
               },
             ].map((s, i) => (
               <div key={s.title} className="flex gap-5 items-start">

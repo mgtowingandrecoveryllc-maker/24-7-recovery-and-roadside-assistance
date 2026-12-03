@@ -49,7 +49,7 @@ const teamMembers = [
   {
     name: "Qamar Lillah",
     role: "Senior Recovery Technician",
-    bio: "Specialises in jump starts, tyre changes, and roadside repairs. Carries a jump starter and can diagnose a dead battery versus a faulty alternator on-site.",
+    bio: "Specialises in jump starts and tyre changes. Carries a jump starter.",
   },
   {
     name: "Faizan Qadir",

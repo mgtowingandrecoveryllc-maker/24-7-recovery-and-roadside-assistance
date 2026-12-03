@@ -171,7 +171,7 @@ export default function MurreePage() {
               24/7 Roadside Recovery Service in Murree
             </h1>
             <p className="text-gray-300 text-lg mb-8 leading-relaxed">
-              A flat tyre on a bend near Chitta More on Kashmir Road. No room to jack the car on this slope and traffic is squeezing past. Call 0326 9751717. Flatbed and winch, and we&apos;re already closer than you think.
+              Your engine overheats on the climb past Sunny Bank. Steam is pouring from under the bonnet and there is nowhere to pull over safely. Call 0326 9751717. Response in Murree is 30 to 50 minutes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
@@ -205,7 +205,7 @@ export default function MurreePage() {
                 escaping the plains heat in summer, tourists chasing snowfall in winter. The roads
                 that connect the town to surrounding hill stations are steep, winding, and often
                 poorly lit at night. Overheating engines on the climb up, brake fade on the way
-                down, flat tyres on gravel shoulders, and a handbrake that fails on a steep parking spot in Bhurban in
+                down, flat tyres on gravel shoulders, and a handbrake that fails on a steep parking space in Bhurban in
                 December through February. We handle all of them.
               </p>
               <p className="text-gray-600 leading-relaxed mb-8">
@@ -373,7 +373,7 @@ export default function MurreePage() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-2xl font-extrabold text-gray-900 mb-4">
-                Why Choose Us for Hill Recovery
+                How We Recover on Hill Roads
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 Most towing services are built for flat city roads. Murree is a different challenge
@@ -391,7 +391,7 @@ export default function MurreePage() {
                 <Link href="/services/accident-towing" className="text-red-600 hover:underline font-medium">
                   accident towing
                 </Link>{" "}
-                team carries safety equipment for securing steep-road incident scenes.
+                team handles steep-road incident scenes.
               </p>
               <ul className="space-y-2">
                 {[

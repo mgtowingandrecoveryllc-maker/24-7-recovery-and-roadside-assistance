@@ -14,7 +14,7 @@ const faqs = [
       },
       {
         q: "How quickly can you reach me?",
-        a: "Our average response time is 30 minutes within our primary service area. Response times vary depending on your location. In some cases, particularly late at night or in remote areas, it may take slightly longer. We'll give you an accurate ETA when you call.",
+        a: "Around 30 minutes (Murree: 30 to 50 minutes). Response times vary depending on your location. We give you an ETA when you call.",
       },
       {
         q: "Do you serve my area?",
@@ -35,15 +35,15 @@ const faqs = [
       },
       {
         q: "Do you accept insurance?",
-        a: "We do not work directly with insurance companies, but we can provide a receipt for the job. Check with your insurer whether they cover roadside assistance.",
+        a: "We do not work directly with insurance companies. Check with your insurer whether they cover roadside assistance or towing.",
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept cash, JazzCash, EasyPaisa, bank transfer, and debit/credit cards. Payment is collected at the time of service.",
+        a: "We accept cash, JazzCash, EasyPaisa and bank transfer. Payment is collected at the time of service.",
       },
       {
         q: "Is there an extra charge for nights or weekends?",
-        a: "Same price day or night. No surprises. We charge the same rate whether you call at noon or 3am.",
+        a: "We confirm the price on the call before we dispatch, so you know it before we move.",
       },
     ],
   },
@@ -81,7 +81,7 @@ const faqs = [
       },
       {
         q: "How will I know the tow truck driver is legitimate?",
-        a: "When you call, we'll give you the driver's name and an ETA. Our trucks are marked with our company name and logo. If you ever feel unsure, call us back on the same number to confirm.",
+        a: "We give you the driver's name and an ETA when you call. If you ever feel unsure, call us back on the same number to confirm.",
       },
     ],
   },

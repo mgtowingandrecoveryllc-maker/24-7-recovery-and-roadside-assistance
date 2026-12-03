@@ -67,7 +67,7 @@ export default function TireChangePage() {
           a: "Yes. We assist with highway blowouts. Stay calm, pull over to the shoulder as far as possible, and call us.",
         },
       ]}
-      price={2500}
+      priceText="Rs. 2,500 flat rate"
       cityPages={[
         { city: "Islamabad", href: "/services/tyre-change-in-islamabad" },
         { city: "Rawalpindi", href: "/services/tyre-change-in-rawalpindi" },

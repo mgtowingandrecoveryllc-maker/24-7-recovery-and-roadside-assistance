@@ -42,7 +42,7 @@ const areas = [
 const faqItems = [
   {
     q: "How fast can you reach me in Lahore?",
-    a: "Our average response time across Lahore is 30 minutes. Response times vary depending on your location and traffic conditions. Roads are clearer late at night.",
+    a: "Around 30 minutes. Response times vary depending on your location and traffic conditions. Roads are clearer late at night.",
   },
   {
     q: "Can you enter DHA and other gated communities in Lahore?",
@@ -171,7 +171,7 @@ export default function JumpstartLahorePage() {
               <p className="text-gray-600 leading-relaxed mb-4">
                 Lahore&apos;s summers can top 45 °C, among the hottest in Pakistan. That extreme heat
                 cooks battery fluid and corrodes terminals faster than any other factor. Winter fog
-                season means headlights and demisters run overtime, adding extra drain. And
+                season means headlights and demisters run overtime, adding extra drain.
                 Stop-start traffic on Canal Road and Mall Road means the alternator barely tops up the charge.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -184,8 +184,8 @@ export default function JumpstartLahorePage() {
               <ul className="space-y-3">
                 {[
                   "Jump starters for petrol and diesel vehicles",
-                  "Carries terminal cleaner for monsoon corrosion",
-                  "Free battery terminal cleaning and health check included",
+                  "Safe for modern electronics",
+                  "Honest advice if we think the battery needs replacing",
                   "Flat rate Rs. 1,500. No distance surcharge within Lahore",
                   "Available 24/7, 365 days including Eid and public holidays",
                 ].map((f) => (
@@ -212,7 +212,7 @@ export default function JumpstartLahorePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Lahore's main areas" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Lahore's main areas" },
               { icon: Shield, label: "Rs. 1,500 Flat Rate", sub: "No hidden charges" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including Eid & public holidays" },
             ].map((item) => {
@@ -264,15 +264,15 @@ export default function JumpstartLahorePage() {
               },
               {
                 title: "Dead Battery in DHA Commercial Area",
-                desc: "DHA Phase 5 Y-Block commercial, Phase 6 CCA, or Phase 8 Broadway. These busy commercial zones mean crowded parking and no nearby mechanic after hours. We drive straight to your parking spot, jump-start, and you're back on the road.",
+                desc: "DHA Phase 5 Y-Block commercial, Phase 6 CCA, or Phase 8 Broadway. These busy commercial zones mean crowded parking and no nearby mechanic after hours. We drive straight to your parking space, jump-start, and you're back on the road.",
               },
               {
                 title: "Car Won't Start After Sitting in Summer Heat",
-                desc: "Extreme summer heat cooks the electrolyte inside your battery while it sits in Johar Town, Valencia, or Wapda Town. We arrive, jump-start, and check whether a full charge cycle will recover the battery.",
+                desc: "Extreme summer heat cooks the electrolyte inside your battery while it sits in Johar Town, Valencia, or Wapda Town. We arrive and jump-start your car.",
               },
               {
                 title: "Monsoon Morning No-Start",
-                desc: "Lahore's monsoon humidity corrodes battery terminals overnight. If your car cranks weakly or clicks in Model Town or Gulberg after a heavy rain, the terminals may need cleaning along with a jump. Our tech handles both on the spot.",
+                desc: "Lahore's monsoon humidity corrodes battery terminals overnight. If your car cranks weakly or clicks in Model Town or Gulberg after a heavy rain, call us and we'll jump-start your car.",
               },
             ].map((s, i) => (
               <div key={s.title} className="flex gap-5 items-start">

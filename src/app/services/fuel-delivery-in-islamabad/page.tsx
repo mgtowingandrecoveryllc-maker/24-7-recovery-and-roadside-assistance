@@ -276,7 +276,7 @@ export default function FuelDeliveryIslamabadPage() {
                 desc: "Sector car parks are far from the nearest pump. Call us instead of walking along a service road.",
               },
               {
-                title: "Diesel Hilux Runs Dry on Srinagar Highway",
+                title: "Diesel Hilux Runs Dry on Islamabad Expressway",
                 desc: "Diesel engines can be harder to restart after running completely dry. We bring diesel and wait until the engine turns over.",
               },
               {

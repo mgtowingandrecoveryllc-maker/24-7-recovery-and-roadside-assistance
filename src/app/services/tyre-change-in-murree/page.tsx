@@ -181,7 +181,7 @@ export default function TyreChangeMurreePage() {
                 Flat Tyre Help in Murree and Galyat
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                On flat ground, a tyre change takes a few minutes. On a Murree gradient, the car can roll the moment you lift a wheel. You need the right position, the right tools, and a vehicle behind the car to block any movement. We handle all of that.
+                On flat ground, a tyre change takes a few minutes. On a hill road, the car must be blocked before you lift a wheel. We position the truck, chock the wheels, and handle the swap safely.
               </p>
               <p className="text-gray-600 leading-relaxed mb-4">
                 We swap the flat for your spare, torque the wheel nuts, check the spare&apos;s pressure and tell you any speed or distance limit. If you are running a space-saver spare, it is limited to about 80 km/h and 80 to 110 km. The Expressway down to Islamabad is roughly 60 km. We tell you whether the spare will last and what speed to keep.

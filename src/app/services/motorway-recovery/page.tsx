@@ -39,7 +39,7 @@ export default function MotorwayRecoveryPage() {
       shortTitle="Motorway Recovery"
       slug="motorway-recovery"
       tagline="You're on the M-1 near Burhan interchange. The engine just cut out and you've barely coasted to the shoulder. It's pitch dark, no streetlights, and heavy traffic is blasting past."
-      description="We cover the M-1, M-2, M-3, M-11 and Murree Expressway. Blowout, engine failure, overheating or empty tank. We send a flatbed with a winch, and warning triangles before the hook goes on. On a motorway, call Motorway Police on 130 as well. Near interchanges we expect to reach you faster. For remote stretches, we give you an honest ETA on the call."
+      description="We cover the M-1, M-2, M-3, M-11 and Murree Expressway. Blowout, engine failure, overheating or empty tank. We send a flatbed with a winch, and warning triangles before the hook goes on. On a motorway, call Motorway Police on 130 as well. We give you an honest ETA on the call."
       image="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=800&q=80"
       imageAlt="Recovery vehicle responding to a motorway breakdown in Pakistan"
       icon={Route}
@@ -70,7 +70,7 @@ export default function MotorwayRecoveryPage() {
         },
         {
           step: "Delivery to Safety",
-          desc: "If towing is needed, we take your vehicle to the nearest town, your preferred workshop, or your home city. You ride with us or arrange separate transport.",
+          desc: "If towing is needed, we take your vehicle to the nearest town, your preferred workshop, or your home city. We deliver to your chosen workshop or home city.",
         },
       ]}
       faqItems={[
@@ -80,7 +80,7 @@ export default function MotorwayRecoveryPage() {
         },
         {
           q: "How long does it take to reach me on the motorway?",
-          a: "Response time depends on your exact location. Near interchanges we expect to reach you faster. We dispatch from the nearest available point and keep you updated on arrival time.",
+          a: "Response time depends on your exact location. We dispatch from the nearest available point and give you an ETA on the call.",
         },
         {
           q: "What should I do while waiting for recovery on the motorway?",

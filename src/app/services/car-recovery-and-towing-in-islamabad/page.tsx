@@ -33,7 +33,6 @@ const areas = [
   "Blue Area & Jinnah Avenue",
   "Islamabad Expressway, Srinagar Highway & Margalla Road",
   "E-11, D-12, H-13",
-  "Bahria Enclave",
   "DHA Phase 1 to 5 Islamabad",
   "Bahria Enclave, Golra, Tarlai, Bani Gala",
 ];
@@ -152,7 +151,7 @@ export default function CarRecoveryIslamabadPage() {
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
-            The mechanic in I-9 says the engine has seized. The car cannot be driven and the workshop closes at 6. You are stuck in the industrial area with a dead car and no way to move it. Call 0326 9751717. We send a recovery vehicle to I-9, load your car, and deliver it to whichever workshop or home address you need. Price confirmed before we leave the yard.
+            The mechanic in I-9 says the engine has seized. The car cannot be driven and the workshop closes at 6. You are stuck in the industrial area with a dead car and no way to move it. Call 0326 9751717. We send a recovery vehicle to I-9, load your car, and deliver it to whichever workshop or home address you need. You know the cost before we move.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
@@ -267,7 +266,7 @@ export default function CarRecoveryIslamabadPage() {
               },
               {
                 step: "5. Delivered to your address",
-                desc: "Workshop, home, dealership, or another city. We unload with the same care and you sign off on delivery.",
+                desc: "Workshop, home, dealership, or another city. We unload with the same care. We call you back after the job.",
               },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">
@@ -318,7 +317,7 @@ export default function CarRecoveryIslamabadPage() {
               },
               {
                 title: "Accident on Srinagar Highway",
-                desc: "Your car took a hit and cannot be driven. Needs a flatbed to a body shop in I-10. We load on the highway shoulder and deliver to the workshop. Price confirmed before dispatch.",
+                desc: "Your car took a hit and cannot be driven. Needs a flatbed to a body shop in I-10. We load on the highway shoulder and deliver to the workshop.",
               },
               {
                 title: "Relative's Car Parked for a Year",

@@ -55,7 +55,7 @@ const quickServices: PricingService[] = [
     features: [
       "On-site battery jump-start",
       "Works on cars, SUVs & vans",
-      "Battery condition check included",
+      "Works on cars, SUVs & vans",
       "Available 24/7",
     ],
   },
@@ -65,11 +65,11 @@ const quickServices: PricingService[] = [
     price: "2,500",
     variable: false,
     description:
-      "Flat on the roadside, no jack, spare buried under luggage. We mount your spare and torque the bolts properly.",
+      "Flat tyre on the roadside? We mount your spare and torque the wheel nuts.",
     features: [
       "Spare tyre mounted on-site",
       "Proper torque applied",
-      "Works on all vehicle types",
+      "Works on cars, SUVs and vans",
       "Available 24/7",
     ],
   },
@@ -99,7 +99,7 @@ const towingServices: PricingService[] = [
       "Car won't move? We load it onto a flatbed or wheel-lift and deliver it wherever you need. Workshop, home, or another city.",
     features: [
       "Flatbed & wheel-lift options",
-      "Safe for all vehicle types",
+      "Cars, SUVs, motorcycles, vans and light commercial vehicles",
       "Price depends on distance",
       "Available 24/7",
     ],
@@ -138,10 +138,9 @@ const towingServices: PricingService[] = [
     price: "2,000",
     variable: true,
     description:
-      "We assess overheating, loose battery terminals and alternator faults, and fix what we can on the spot.",
+      "General roadside help. Tell us the problem on the call and we'll say what we can do, and the price, before we dispatch.",
     features: [
-      "On-site diagnosis & assistance",
-      "Price depends on the service needed",
+      "Price confirmed before dispatch",
       "Available 24/7",
     ],
   },
