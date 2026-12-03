@@ -89,7 +89,7 @@ const services = [
 const roads = [
   {
     road: "Murree Road",
-    desc: "Rawalpindi's main artery from Saddar through Westridge and onward toward Islamabad. We cover its full length including side streets and service lanes.",
+    desc: "Rawalpindi's main artery from Saddar through Faizabad and onward toward Islamabad. We cover its full length including side streets and service lanes.",
   },
   {
     road: "GT Road / N-5",

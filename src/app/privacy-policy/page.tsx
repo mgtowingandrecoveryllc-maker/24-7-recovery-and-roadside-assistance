@@ -106,7 +106,7 @@ export default function PrivacyPolicyPage() {
               give us so that we can respond to your request.
             </p>
             <p>
-              <strong>Location data ("Find My Location" feature).</strong> Our website has a "Find My Location" button
+              <strong>Location data ("Find My Location" feature).</strong>{" "}Our website has a "Find My Location" button
               that, with your permission, uses your device&apos;s GPS to share your current location
               with us. Your browser will ask for your permission before sharing anything. We receive
               your coordinates only if you choose to share them, and we use this information solely
