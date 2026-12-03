@@ -39,7 +39,7 @@ export default function FuelDeliveryPage() {
         "Enough fuel to reach the nearest petrol/CNG station safely",
         "You never have to leave your vehicle or walk along a busy road",
         "Available in car parks, highways, roadsides, and more",
-        "Fast dispatch. Technician arrives in ~30 minutes",
+        "Fast dispatch. Technician arrives in around 30 minutes",
         "Available 24 hours, 7 days a week",
         "Technician pours the fuel and waits until the engine starts",
       ]}

@@ -149,7 +149,7 @@ export default function FuelDeliveryMurreePage() {
               From Rs. 2,000
             </span>
             <span className="text-gray-400 text-sm">
-              The exact price is confirmed on the call before dispatch
+              We quote the exact price on the call
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -227,7 +227,7 @@ export default function FuelDeliveryMurreePage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
               { icon: Clock, label: "30 to 50 Min Response", sub: "Depending on the road" },
-              { icon: Shield, label: "From Rs. 2,000", sub: "Price confirmed before dispatch" },
+              { icon: Shield, label: "From Rs. 2,000", sub: "Quoted on the phone" },
               { icon: Phone, label: "24/7 Mountain Dispatch", sub: "Nights, weekends, holidays" },
             ].map((item) => {
               const I = item.icon;
@@ -316,7 +316,7 @@ export default function FuelDeliveryMurreePage() {
               },
               {
                 step: "2. Fuel Delivered, Engine Running",
-                desc: "We pour 5 to 10 litres into your tank and wait until the engine starts. That is enough to reach the nearest pump or to get down to Islamabad.",
+                desc: "We pour 5 to 10 litres into your tank and wait until the engine starts.",
               },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">
@@ -340,8 +340,8 @@ export default function FuelDeliveryMurreePage() {
             Fuel Delivery Price in Murree
           </h2>
           <p className="text-gray-600 mb-2">
-            Fuel delivery in Murree: from <strong>Rs. 2,000</strong>. The exact price is confirmed
-            on the call before dispatch.
+            Fuel delivery in Murree: from <strong>Rs. 2,000</strong>. We quote the exact price
+            on the call.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             We deliver petrol or diesel directly to your tank so you can drive to the nearest station

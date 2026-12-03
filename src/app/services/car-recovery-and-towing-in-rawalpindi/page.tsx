@@ -222,8 +222,8 @@ export default function CarRecoveryRawalpindiPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Rawalpindi" },
-              { icon: Shield, label: "From Rs. 8,000", sub: "Price confirmed before dispatch" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Rawalpindi" },
+              { icon: Shield, label: "From Rs. 8,000", sub: "Quoted on the phone" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including 3am and monsoon nights" },
             ].map((item) => {
               const I = item.icon;

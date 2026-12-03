@@ -149,7 +149,7 @@ export default function TyreChangeMurreePage() {
               Rs. 2,500
             </span>
             <span className="text-gray-400 text-sm">
-              Exact price confirmed on the call before dispatch
+              We quote the price on the call
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -310,7 +310,7 @@ export default function TyreChangeMurreePage() {
               },
               {
                 step: "2. Spare mounted, you're rolling",
-                desc: "We position the truck, swap the flat for your spare, torque the wheel nuts, and check the spare's pressure. We tell you the speed and distance limits for the descent. No spare at all? Tell us on the call and we'll tow you to the nearest tyre shop. We confirm that price before dispatch.",
+                desc: "We position the truck, swap the flat for your spare, torque the wheel nuts, and check the spare's pressure. We tell you the speed and distance limits for the descent. No spare at all? Tell us on the call and we'll tow you to the nearest tyre shop.",
               },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">
@@ -334,7 +334,7 @@ export default function TyreChangeMurreePage() {
             Tyre Change Price in Murree
           </h2>
           <p className="text-gray-600 mb-2">
-            Tyre change in Murree: <strong>Rs. 2,500</strong>. The exact price is confirmed on the call before dispatch. No altitude surcharge.
+            Tyre change in Murree: <strong>Rs. 2,500</strong>. No altitude surcharge.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             If there is no usable spare, we can tow you to a tyre shop or down to Islamabad. That price is confirmed separately.

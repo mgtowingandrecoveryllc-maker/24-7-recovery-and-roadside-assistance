@@ -38,7 +38,7 @@ export default function LockoutHelpPage() {
         "Non-destructive entry, no window breaking or lock damage",
         "Works on most car, truck, and SUV models",
         "Handles standard key locks and modern electronic locks",
-        "Fast response. Technician on-site in ~30 minutes",
+        "Fast response. Technician on-site in around 30 minutes",
         "Available 24 hours, 7 days a week",
         "Safe for families, children, and pets locked inside",
       ]}

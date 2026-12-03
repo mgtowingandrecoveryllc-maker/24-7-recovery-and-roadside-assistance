@@ -149,7 +149,7 @@ export default function FuelDeliveryLahorePage() {
               From Rs. 2,000
             </span>
             <span className="text-gray-400 text-sm">
-              The exact price is confirmed on the call before dispatch
+              We quote the exact price on the call
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -188,8 +188,7 @@ export default function FuelDeliveryLahorePage() {
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 We carry both petrol and diesel. Tell us your fuel type on the call. We bring 5 to
-                10 litres, pour it into your tank, and wait until the engine starts. That is enough
-                to reach the nearest pump.
+                10 litres, pour it into your tank, and wait until the engine starts.
               </p>
               <ul className="space-y-3">
                 {[
@@ -222,8 +221,8 @@ export default function FuelDeliveryLahorePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Lahore" },
-              { icon: Shield, label: "From Rs. 2,000", sub: "Price confirmed before dispatch" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Lahore" },
+              { icon: Shield, label: "From Rs. 2,000", sub: "Quoted on the phone" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Nights, weekends, holidays" },
             ].map((item) => {
               const I = item.icon;
@@ -312,7 +311,7 @@ export default function FuelDeliveryLahorePage() {
               },
               {
                 step: "2. Fuel Delivered, Engine Running",
-                desc: "We pour 5 to 10 litres into your tank and wait until the engine starts. That is enough to reach the nearest pump.",
+                desc: "We pour 5 to 10 litres into your tank and wait until the engine starts.",
               },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">
@@ -336,8 +335,8 @@ export default function FuelDeliveryLahorePage() {
             Fuel Delivery Price in Lahore
           </h2>
           <p className="text-gray-600 mb-2">
-            Fuel delivery in Lahore: from <strong>Rs. 2,000</strong>. The exact price is confirmed
-            on the call before dispatch.
+            Fuel delivery in Lahore: from <strong>Rs. 2,000</strong>. We quote the exact price
+            on the call.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             We deliver petrol or diesel directly to your tank so you can drive to the nearest station.

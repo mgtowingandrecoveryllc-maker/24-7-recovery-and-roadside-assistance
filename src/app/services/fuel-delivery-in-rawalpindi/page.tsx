@@ -149,7 +149,7 @@ export default function FuelDeliveryRawalpindiPage() {
               From Rs. 2,000
             </span>
             <span className="text-gray-400 text-sm">
-              The exact price is confirmed on the call before dispatch
+              We quote the exact price on the call
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -188,8 +188,7 @@ export default function FuelDeliveryRawalpindiPage() {
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 We bring 5 to 10 litres of petrol or diesel to your location. We pour it in, wait
-                until the engine starts, and point you to the nearest pump. The price is confirmed
-                on the call before dispatch.
+                until the engine starts, and point you to the nearest pump.
               </p>
               <ul className="space-y-3">
                 {[
@@ -222,8 +221,8 @@ export default function FuelDeliveryRawalpindiPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Rawalpindi" },
-              { icon: Shield, label: "From Rs. 2,000", sub: "Price confirmed before dispatch" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Rawalpindi" },
+              { icon: Shield, label: "From Rs. 2,000", sub: "Quoted on the phone" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Nights, weekends, holidays" },
             ].map((item) => {
               const I = item.icon;
@@ -312,7 +311,7 @@ export default function FuelDeliveryRawalpindiPage() {
               },
               {
                 step: "2. Fuel Delivered, Engine Running",
-                desc: "We pour 5 to 10 litres into your tank and wait until the engine starts. That is enough to reach the nearest pump.",
+                desc: "We pour 5 to 10 litres into your tank and wait until the engine starts.",
               },
             ].map((s) => (
               <div key={s.step} className="flex gap-5 items-start">
@@ -336,11 +335,11 @@ export default function FuelDeliveryRawalpindiPage() {
             Fuel Delivery Price in Rawalpindi
           </h2>
           <p className="text-gray-600 mb-2">
-            Fuel delivery in Rawalpindi: <strong>from Rs. 2,000</strong>. The exact price is
-            confirmed on the call before dispatch.
+            Fuel delivery in Rawalpindi: <strong>from Rs. 2,000</strong>. We quote the exact
+            price on the call.
           </p>
           <p className="text-gray-500 text-sm mb-6">
-            We bring 5 to 10 litres of petrol or diesel, enough to reach the nearest pump.
+            We bring 5 to 10 litres of petrol or diesel to your location.
           </p>
           <Link
             href="/pricing"

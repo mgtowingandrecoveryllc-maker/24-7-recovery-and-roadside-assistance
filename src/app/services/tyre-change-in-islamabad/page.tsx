@@ -223,7 +223,7 @@ export default function TyreChangeIslamabadPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Islamabad sectors" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Islamabad sectors" },
               { icon: Shield, label: "Rs. 2,500 Flat Rate", sub: "No hidden charges" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Nights, weekends, holidays" },
             ].map((item) => {
