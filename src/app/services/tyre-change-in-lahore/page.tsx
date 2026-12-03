@@ -149,7 +149,7 @@ export default function TyreChangeLahorePage() {
               Rs. 2,500
             </span>
             <span className="text-gray-400 text-sm">
-              Exact price confirmed on the call before dispatch
+              We quote the price on the call
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -181,7 +181,7 @@ export default function TyreChangeLahorePage() {
                 Flat Tyre Help Across Lahore
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Lahore&apos;s summer heat pushes past 42 °C. That heat softens tarmac, accelerates tyre pressure loss, and turns roadside tyre changes into an ordeal. Kneeling on hot rubber and asphalt is painful, and over-tightened or under-tightened wheel nuts are dangerous. Let us handle it.
+                Lahore&apos;s summer heat pushes past 45 °C. That heat softens tarmac, accelerates tyre pressure loss, and turns roadside tyre changes into an ordeal. Kneeling on hot rubber and asphalt is painful, and over-tightened or under-tightened wheel nuts are dangerous. Let us handle it.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
                 We swap the flat for your spare, torque the wheel nuts, check the spare&apos;s pressure and tell you any speed or distance limit. On busy multi-lane roads like Canal Road and Ring Road, pulling over safely is the first step. Move as far left as you can, turn on your hazards, and call us.
@@ -217,7 +217,7 @@ export default function TyreChangeLahorePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Lahore" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Lahore" },
               { icon: Shield, label: "Rs. 2,500 Flat Rate", sub: "No hidden charges" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Nights, weekends, holidays" },
             ].map((item) => {
@@ -331,7 +331,7 @@ export default function TyreChangeLahorePage() {
             Tyre Change Price in Lahore
           </h2>
           <p className="text-gray-600 mb-2">
-            Tyre change in Lahore: <strong>Rs. 2,500</strong>. The exact price is confirmed on the call before dispatch.
+            Tyre change in Lahore: <strong>Rs. 2,500</strong>. We quote the price on the call.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             If there is no usable spare, we can tow you to the nearest tyre shop. That price is confirmed separately.

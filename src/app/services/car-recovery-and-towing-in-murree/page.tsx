@@ -149,7 +149,7 @@ export default function CarRecoveryMurreePage() {
               From Rs. 8,000
             </span>
             <span className="text-gray-400 text-sm">
-              Exact price confirmed on the phone before dispatch
+              We quote the exact price on the phone
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -351,7 +351,7 @@ export default function CarRecoveryMurreePage() {
             to Islamabad or Rawalpindi is priced per kilometre on top of the base rate.
           </p>
           <p className="text-gray-500 text-sm mb-6">
-            We always confirm the exact price on the phone before dispatch. No surprises on arrival.
+            We always quote the exact price on the phone. No surprises on arrival.
           </p>
           <Link
             href="/pricing"

@@ -149,7 +149,7 @@ export default function TyreChangeRawalpindiPage() {
               Rs. 2,500
             </span>
             <span className="text-gray-400 text-sm">
-              Exact price confirmed on the call before dispatch
+              We quote the price on the call
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -190,7 +190,7 @@ export default function TyreChangeRawalpindiPage() {
                 If you have a usable spare, we swap the flat for it, torque the wheel nuts, check
                 the spare&apos;s pressure and tell you any speed or distance limit. If the spare is
                 also flat, the wrong size, or simply not there, we tow you to the nearest tyre shop.
-                We confirm that price before dispatch. Either way, you are not stuck.
+                Either way, you are not stuck.
               </p>
               <ul className="space-y-3">
                 {[
@@ -223,7 +223,7 @@ export default function TyreChangeRawalpindiPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Rawalpindi" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Rawalpindi" },
               { icon: Shield, label: "Rs. 2,500 Flat Rate", sub: "No hidden charges" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Nights, weekends, holidays" },
             ].map((item) => {
@@ -278,7 +278,7 @@ export default function TyreChangeRawalpindiPage() {
               },
               {
                 title: "Spare Tyre Also Flat at Bahria Town Phase 7",
-                desc: "You open the boot and the spare is flat too. We tow you to the nearest tyre shop. The price is confirmed on the call before we dispatch.",
+                desc: "You open the boot and the spare is flat too. We tow you to the nearest tyre shop. You know the cost before we move.",
               },
               {
                 title: "Puncture on Murree Road Late at Night",
@@ -337,8 +337,8 @@ export default function TyreChangeRawalpindiPage() {
             Tyre Change Price in Rawalpindi
           </h2>
           <p className="text-gray-600 mb-2">
-            Tyre change in Rawalpindi: <strong>Rs. 2,500</strong>. The exact price is confirmed
-            on the call before dispatch.
+            Tyre change in Rawalpindi: <strong>Rs. 2,500</strong>. We quote the price on the
+            call.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             If the spare is unusable and you need a tow to a tyre shop, that price is confirmed

@@ -149,7 +149,7 @@ export default function CarRecoveryLahorePage() {
               From Rs. 8,000
             </span>
             <span className="text-gray-400 text-sm">
-              Exact price confirmed on the phone before dispatch
+              We quote the exact price on the phone
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -225,8 +225,8 @@ export default function CarRecoveryLahorePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: Clock, label: "~30 Min Avg Response", sub: "Across Lahore" },
-              { icon: Shield, label: "From Rs. 8,000", sub: "Price confirmed before dispatch" },
+              { icon: Clock, label: "Around 30 Min", sub: "Across Lahore" },
+              { icon: Shield, label: "From Rs. 8,000", sub: "Quoted on the phone" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including 3am and monsoon nights" },
             ].map((item) => {
               const I = item.icon;
@@ -347,7 +347,7 @@ export default function CarRecoveryLahorePage() {
             towing to Islamabad or Rawalpindi is priced per kilometre on top of the base rate.
           </p>
           <p className="text-gray-500 text-sm mb-6">
-            We always confirm the exact price on the phone before dispatch. No surprises on arrival.
+            We always quote the exact price on the phone. No surprises on arrival.
           </p>
           <Link
             href="/pricing"

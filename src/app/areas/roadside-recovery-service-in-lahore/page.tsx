@@ -345,7 +345,7 @@ export default function LahorePage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             <div>
               <Clock className="h-8 w-8 mx-auto mb-2 text-red-200" />
-              <div className="font-bold text-lg">~30 Min Response</div>
+              <div className="font-bold text-lg">Around 30 Min</div>
               <div className="text-red-200 text-sm">Across Lahore</div>
             </div>
             <div>

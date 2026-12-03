@@ -80,7 +80,7 @@ const services = [
   {
     name: "Accident Towing",
     href: "/services/accident-towing",
-    detail: "Hill-road accidents need careful handling on steep terrain. We secure the scene, load safely, and transport to Islamabad or a local workshop.",
+    detail: "Hill-road accidents need careful handling on steep terrain. We load safely and transport to Islamabad or a local workshop.",
   },
 ];
 

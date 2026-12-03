@@ -246,8 +246,9 @@ export default function Home() {
                       <Icon className="h-6 w-6 text-white" />
                     </div>
                     <div className="flex items-baseline gap-1.5 mb-1">
-                      <span className="text-red-400 text-sm font-semibold">from Rs.</span>
+                      <span className="text-red-400 text-sm font-semibold">Rs.</span>
                       <span className="text-white font-extrabold text-3xl">{svc.price}</span>
+                      <span className="text-red-400 text-sm font-semibold">flat</span>
                     </div>
                     <Link href={svc.href} className="block">
                       <h3 className="text-white font-extrabold text-xl mb-3 hover:text-red-400 transition-colors">
