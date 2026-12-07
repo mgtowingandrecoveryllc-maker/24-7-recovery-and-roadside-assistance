@@ -81,7 +81,7 @@ export default function JumpstartIslamabadPage() {
         "@type": "Service",
         name: "Car Jump Start Service in Islamabad",
         description:
-          "24/7 mobile jump start service for cars, SUVs, trucks and diesel vehicles across Islamabad. Flat rate Rs. 1,500.",
+          "24/7 mobile jump start service for cars, SUVs and vans in Islamabad. Flat rate Rs. 1,500.",
         serviceType: "Car Jump Start",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Islamabad" },

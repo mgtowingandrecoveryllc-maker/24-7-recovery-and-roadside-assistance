@@ -3,22 +3,22 @@ import { Zap } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Car Jump Start Service Across Pakistan" },
+  title: { absolute: "24/7 Car Jump Start Service in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
-    "Dead battery? Our 24/7 jump start service comes to you in Islamabad, Rawalpindi, Lahore & Murree. Fast jump-start for cars, vans, trucks, and diesel vehicles.",
+    "Dead battery? Our 24/7 jump start service comes to you in Islamabad, Rawalpindi, Lahore & Murree. Fast jump-start for cars, SUVs and vans.",
   alternates: { canonical: "/services/jumpstart" },
   openGraph: {
-    title: "24/7 Car Jump Start Service Across Pakistan",
+    title: "24/7 Car Jump Start Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
-      "Dead battery? Our 24/7 jump start service comes to you in Islamabad, Rawalpindi, Lahore & Murree. Fast jump-start for cars, vans, trucks, and diesel vehicles.",
+      "Dead battery? Our 24/7 jump start service comes to you in Islamabad, Rawalpindi, Lahore & Murree. Fast jump-start for cars, SUVs and vans.",
     url: "https://roadrecoveryservice.com/services/jumpstart",
     images: [{ url: "https://images.unsplash.com/photo-1597766325363-f5576d851d6a?w=1200&q=80", alt: "Car jump start service, technician with portable equipment" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Car Jump Start Service Across Pakistan",
+    title: "24/7 Car Jump Start Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
-      "Dead battery? Our 24/7 jump start service comes to you in Islamabad, Rawalpindi, Lahore & Murree. Fast jump-start for cars, vans, trucks, and diesel vehicles.",
+      "Dead battery? Our 24/7 jump start service comes to you in Islamabad, Rawalpindi, Lahore & Murree. Fast jump-start for cars, SUVs and vans.",
     images: ["https://images.unsplash.com/photo-1597766325363-f5576d851d6a?w=1200&q=80"],
   },
 };
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function JumpstartPage() {
   return (
     <ServicePage
-      title="24/7 Car Jump Start Service Across Pakistan"
+      title="24/7 Car Jump Start Service in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Car Jump Start Service"
       slug="jumpstart"
       tagline="Lehtrar Road, late at night. Interior light left on while you were inside. You come out, the road is quiet, car won't start, and your phone is dying. One call to 0326 9751717 and our guy is already on his way."
@@ -35,8 +35,7 @@ export default function JumpstartPage() {
       imageAlt="Technician jump-starting a car battery with portable equipment"
       icon={Zap}
       features={[
-        "Jump starters for petrol and diesel vehicles",
-        "Works on cars, trucks, SUVs, vans, and diesel vehicles",
+        "Works on cars, SUVs and vans. Diesel or a bigger vehicle? Tell us on the call.",
         "Available in car parks, roadsides, and driveways",
         "Available 24 hours, 7 days a week",
         "Fast response, around 30 minutes",

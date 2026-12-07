@@ -3,12 +3,12 @@ import { CircleDot } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Tyre Change Service Across Pakistan" },
+  title: { absolute: "24/7 Tyre Change Service in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Flat tyre on the roadside? Our technicians arrive in around 30 minutes to mount your spare safely. Available 24/7 in Islamabad, Rawalpindi, Lahore & Murree. Call now.",
   alternates: { canonical: "/services/tire-change" },
   openGraph: {
-    title: "24/7 Tyre Change Service Across Pakistan",
+    title: "24/7 Tyre Change Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Flat tyre on the roadside? Our technicians arrive in around 30 minutes to mount your spare safely. Available 24/7 in Islamabad, Rawalpindi, Lahore & Murree. Call now.",
     url: "https://roadrecoveryservice.com/services/tire-change",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Tyre Change Service Across Pakistan",
+    title: "24/7 Tyre Change Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Flat tyre on the roadside? Our technicians arrive in around 30 minutes to mount your spare safely. Available 24/7 in Islamabad, Rawalpindi, Lahore & Murree. Call now.",
     images: ["https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function TireChangePage() {
   return (
     <ServicePage
-      title="Tyre Change Service Across Pakistan"
+      title="Tyre Change Service in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Tyre Change Service"
       slug="tire-change"
       tagline="BANG. Your tyre just blew on M-2 near Kallar Kahar. Trucks are flying past at 120. You don't have a jack. You're standing on the hard shoulder wondering what to do next. Call us."

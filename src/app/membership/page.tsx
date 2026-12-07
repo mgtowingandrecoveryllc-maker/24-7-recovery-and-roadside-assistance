@@ -18,13 +18,13 @@ export const metadata: Metadata = {
       "Roadside Assistance Membership Plans | 24/7 Recovery Pakistan",
   },
   description:
-    "Join our roadside assistance membership for priority response, free services & discounts. Plans from Rs. 5,000/year. Covering Islamabad, Rawalpindi, Lahore, Murree & beyond.",
+    "Join our roadside assistance membership for priority response, free services & discounts. Plans from Rs. 5,000/year. Covering Islamabad, Rawalpindi, Lahore & Murree.",
   alternates: { canonical: "/membership" },
   openGraph: {
     title:
       "Roadside Assistance Membership Plans | 24/7 Recovery Pakistan",
     description:
-      "Join our roadside assistance membership for priority response, free services & discounts. Plans from Rs. 5,000/year. Covering Islamabad, Rawalpindi, Lahore, Murree & beyond.",
+      "Join our roadside assistance membership for priority response, free services & discounts. Plans from Rs. 5,000/year. Covering Islamabad, Rawalpindi, Lahore & Murree.",
     url: "https://roadrecoveryservice.com/membership",
     images: [
       { url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" },
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title:
       "Roadside Assistance Membership Plans | 24/7 Recovery Pakistan",
     description:
-      "Join our roadside assistance membership for priority response, free services & discounts. Plans from Rs. 5,000/year. Covering Islamabad, Rawalpindi, Lahore, Murree & beyond.",
+      "Join our roadside assistance membership for priority response, free services & discounts. Plans from Rs. 5,000/year. Covering Islamabad, Rawalpindi, Lahore & Murree.",
     images: ["/logo.png"],
   },
 };
@@ -142,7 +142,7 @@ const faqItems = [
   },
   {
     q: "Is the membership transferable between vehicles?",
-    a: "Yes, the membership is tied to you, not the vehicle. You can use it with any vehicle you’re driving at the time you need assistance.",
+    a: "Corporate membership is priced per vehicle. For Basic and Premium, tell us which car you’re calling about and we’ll confirm.",
   },
   {
     q: "Does it cover motorcycles?",
@@ -161,7 +161,7 @@ export default function MembershipPage() {
         url: `${BASE_URL}/membership`,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         description:
-          "Join our roadside assistance membership for priority response, free services and discounts across Pakistan.",
+          "Join our roadside assistance membership for priority response, free services and discounts in Islamabad, Rawalpindi, Lahore and Murree.",
       },
       {
         "@type": "Service",

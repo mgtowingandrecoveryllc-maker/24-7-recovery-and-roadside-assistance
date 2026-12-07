@@ -80,7 +80,7 @@ export default function JumpstartRawalpindiPage() {
         "@type": "Service",
         name: "Car Jump Start Service in Rawalpindi",
         description:
-          "24/7 mobile jump start service for cars, SUVs, trucks and diesel vehicles across Rawalpindi. Flat rate Rs. 1,500.",
+          "24/7 mobile jump start service for cars, SUVs and vans in Rawalpindi. Flat rate Rs. 1,500.",
         serviceType: "Car Jump Start",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Rawalpindi" },
@@ -178,8 +178,7 @@ export default function JumpstartRawalpindiPage() {
                 Askari 14 and Chaklala Scheme 3, commercial zones around Saddar and Committee Chowk,
                 and the sprawling housing developments of Bahria Town and DHA where distances between
                 gates and homes can catch drivers off guard at night. Our portable jump starters work
-                on all vehicle types, from small hatchbacks to diesel-powered SUVs and commercial trucks
-                on GT Road.
+                on cars, SUVs and vans. Diesel or a bigger vehicle? Tell us on the call.
               </p>
               <ul className="space-y-3">
                 {[

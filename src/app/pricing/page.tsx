@@ -10,27 +10,28 @@ import {
   Truck,
   Anchor,
   Fuel,
+  Lock,
   Wrench,
   LucideIcon,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: { absolute: "Roadside Assistance Pricing Across Pakistan | No Hidden Fees" },
+  title: { absolute: "Roadside Assistance Pricing in Islamabad, Rawalpindi, Lahore & Murree | No Hidden Fees" },
   description:
-    "Transparent pricing for towing, jump start, tyre change & roadside services across Pakistan. No hidden fees. Call 0326 9751717.",
+    "Transparent pricing for towing, jump start, tyre change & roadside services in Islamabad, Rawalpindi, Lahore & Murree. No hidden fees. Call 0326 9751717.",
   alternates: { canonical: "/pricing" },
   openGraph: {
-    title: "Roadside Assistance Pricing Across Pakistan | No Hidden Fees",
+    title: "Roadside Assistance Pricing in Islamabad, Rawalpindi, Lahore & Murree | No Hidden Fees",
     description:
-      "Transparent pricing for towing, jump start, tyre change & roadside services across Pakistan. No hidden fees. Call 0326 9751717.",
+      "Transparent pricing for towing, jump start, tyre change & roadside services in Islamabad, Rawalpindi, Lahore & Murree. No hidden fees. Call 0326 9751717.",
     url: "https://roadrecoveryservice.com/pricing",
     images: [{ url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Roadside Assistance Pricing Across Pakistan | No Hidden Fees",
+    title: "Roadside Assistance Pricing in Islamabad, Rawalpindi, Lahore & Murree | No Hidden Fees",
     description:
-      "Transparent pricing for towing, jump start, tyre change & roadside services across Pakistan. No hidden fees. Call 0326 9751717.",
+      "Transparent pricing for towing, jump start, tyre change & roadside services in Islamabad, Rawalpindi, Lahore & Murree. No hidden fees. Call 0326 9751717.",
     images: ["/logo.png"],
   },
 };
@@ -54,7 +55,6 @@ const quickServices: PricingService[] = [
       "You turn the key and nothing happens. We show up with a portable jump starter, connect it, and your engine fires up. Done.",
     features: [
       "On-site battery jump-start",
-      "Works on cars, SUVs & vans",
       "Works on cars, SUVs & vans",
       "Available 24/7",
     ],
@@ -84,6 +84,20 @@ const quickServices: PricingService[] = [
       "All four tyres checked & filled",
       "Correct pressure per vehicle spec",
       "Compressor and pressure gauge",
+      "Available 24/7",
+    ],
+  },
+  {
+    icon: Lock,
+    name: "Lockout Help",
+    price: "2,000",
+    variable: false,
+    description:
+      "Keys on the seat, door shut. We use a slim-jim and air-wedge to open your car without damage.",
+    features: [
+      "Within 45 km",
+      "Slim-jim and air-wedge kit",
+      "Beyond 45 km, price confirmed on the call",
       "Available 24/7",
     ],
   },
@@ -209,7 +223,7 @@ export default function PricingPage() {
       {
         "@type": "WebPage",
         "@id": `${BASE_URL}/pricing/#webpage`,
-        name: "Roadside Assistance Pricing Across Pakistan",
+        name: "Roadside Assistance Pricing in Islamabad, Rawalpindi, Lahore & Murree",
         url: `${BASE_URL}/pricing`,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         about: { "@id": `${BASE_URL}/#business` },
@@ -267,7 +281,7 @@ export default function PricingPage() {
           {/* Quick roadside fixes — flat rate */}
           <h2 className="text-xl font-extrabold text-gray-900 mb-1">Quick Roadside Fixes</h2>
           <p className="text-gray-500 text-sm mb-5">Flat-rate services, wherever you are.</p>
-          <div className="grid sm:grid-cols-3 gap-6 mb-12">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
             {quickServices.map((service) => (
               <PricingCard key={service.name} service={service} />
             ))}
@@ -334,7 +348,7 @@ export default function PricingPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-extrabold mb-4">Ready to Book?</h2>
           <p className="text-red-100 mb-8">
-            Call us anytime. We&apos;re available 24/7 in Islamabad, Rawalpindi, Lahore, Murree &amp; beyond.
+            Call us anytime. We&apos;re available 24/7 in Islamabad, Rawalpindi, Lahore &amp; Murree.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

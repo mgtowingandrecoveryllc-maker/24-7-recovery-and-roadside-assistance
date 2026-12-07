@@ -130,8 +130,8 @@ export default function ServicePage({
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-4">{title}</h1>
           {(price != null || priceText != null) && (
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white font-bold text-lg px-5 py-2 rounded-full mb-4">
-              <span className="text-red-400 text-sm font-semibold">{price != null && price > 2000 ? "from" : ""}</span>
-              <span>{price != null ? `Rs. ${price.toLocaleString()}` : priceText}</span>
+              {priceText == null && <span className="text-red-400 text-sm font-semibold">{price != null && price >= 2000 ? "from" : ""}</span>}
+              <span>{priceText ?? (price != null ? `Rs. ${price.toLocaleString()}` : "")}</span>
             </div>
           )}
           <p className="text-xl text-gray-300 max-w-2xl mb-8">{tagline}</p>

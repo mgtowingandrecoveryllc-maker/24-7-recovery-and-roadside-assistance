@@ -181,7 +181,7 @@ export default async function BlogPostPage({
             Need Help Right Now?
           </p>
           <p className="text-white text-xl font-extrabold mb-4">
-            Our team is available 24/7 across Pakistan&apos;s major cities
+            Our team is available 24/7 in Islamabad, Rawalpindi, Lahore and Murree
           </p>
           <a
             href="tel:+923269751717"

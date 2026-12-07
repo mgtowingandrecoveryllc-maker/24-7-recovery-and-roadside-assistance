@@ -3,12 +3,12 @@ import { Fuel } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Emergency Fuel Delivery Across Pakistan" },
+  title: { absolute: "24/7 Emergency Fuel Delivery in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Run out of petrol or diesel? We deliver fuel directly to your location in Islamabad, Rawalpindi, Lahore & Murree so you never have to walk along a dangerous roadside.",
   alternates: { canonical: "/services/fuel-delivery" },
   openGraph: {
-    title: "24/7 Emergency Fuel Delivery Across Pakistan",
+    title: "24/7 Emergency Fuel Delivery in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Run out of petrol or diesel? We deliver fuel directly to your location in Islamabad, Rawalpindi, Lahore & Murree so you never have to walk along a dangerous roadside.",
     url: "https://roadrecoveryservice.com/services/fuel-delivery",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Emergency Fuel Delivery Across Pakistan",
+    title: "24/7 Emergency Fuel Delivery in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Run out of petrol or diesel? We deliver fuel directly to your location in Islamabad, Rawalpindi, Lahore & Murree so you never have to walk along a dangerous roadside.",
     images: ["https://images.unsplash.com/photo-1644246905181-c3753e9a82bd?w=1200&q=80"],
@@ -26,11 +26,11 @@ export const metadata: Metadata = {
 export default function FuelDeliveryPage() {
   return (
     <ServicePage
-      title="Emergency Fuel Delivery Across Pakistan"
+      title="Emergency Fuel Delivery in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Emergency Fuel Delivery"
       slug="fuel-delivery"
       tagline="Your fuel gauge said 50km left. It lied. Now you're coasting to a stop on Srinagar Highway with nothing around but darkness and the sound of trucks. We bring the fuel to you."
-      description="Call 0326 9751717. We bring petrol or diesel straight to your car, pour it in, wait until you start the engine, and point you to the nearest station. We bring 5 to 10 litres, enough to reach the nearest pump. The fuel cost is separate from the service fee. You never have to leave your vehicle or walk along a busy road."
+      description="Call 0326 9751717. We bring petrol or diesel straight to your car, pour it in, wait until you start the engine, and point you to the nearest station. We bring 5 to 10 litres, enough to reach the nearest pump. The fuel itself is billed separately. We confirm the full price on the call before dispatch. You never have to leave your vehicle or walk along a busy road."
       image="https://images.unsplash.com/photo-1644246905181-c3753e9a82bd?w=800&q=80"
       imageAlt="Emergency fuel delivery canister being carried to a stranded vehicle"
       icon={Fuel}
@@ -67,8 +67,12 @@ export default function FuelDeliveryPage() {
       ]}
       faqItems={[
         {
+          q: "Is the fuel included in the price?",
+          a: "No. From Rs. 2,000 covers delivery. The petrol or diesel is billed separately, and we confirm the total on the call.",
+        },
+        {
           q: "How much fuel do you bring?",
-          a: "We bring 5 to 10 litres, enough to reach the nearest pump. The fuel cost is separate from the service fee.",
+          a: "We bring 5 to 10 litres, enough to reach the nearest pump.",
         },
         {
           q: "What if I put the wrong fuel in my car?",
@@ -78,8 +82,13 @@ export default function FuelDeliveryPage() {
           q: "Do you deliver diesel?",
           a: "Yes. We carry both petrol and diesel. Make sure to tell us which one your vehicle requires when you call.",
         },
+        {
+          q: "Is the fuel included in the price?",
+          a: "No. From Rs. 2,000 covers delivery. The petrol or diesel is billed separately, and we confirm the total on the call.",
+        },
       ]}
       price={2000}
+      priceText="From Rs. 2,000. Fuel cost billed separately."
       cityPages={[
         { city: "Islamabad", href: "/services/fuel-delivery-in-islamabad" },
         { city: "Rawalpindi", href: "/services/fuel-delivery-in-rawalpindi" },

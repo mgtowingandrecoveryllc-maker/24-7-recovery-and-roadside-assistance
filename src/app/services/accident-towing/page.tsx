@@ -3,12 +3,12 @@ import { AlertTriangle } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Accident Towing & Recovery Across Pakistan" },
+  title: { absolute: "24/7 Accident Towing & Recovery in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. Around 30 minutes, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
   alternates: { canonical: "/services/accident-towing" },
   openGraph: {
-    title: "24/7 Accident Towing & Recovery Across Pakistan",
+    title: "24/7 Accident Towing & Recovery in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. Around 30 minutes, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
     url: "https://roadrecoveryservice.com/services/accident-towing",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Accident Towing & Recovery Across Pakistan",
+    title: "24/7 Accident Towing & Recovery in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Emergency accident recovery & towing in Islamabad, Rawalpindi, Lahore & Murree. Around 30 minutes, flatbed & wheel-lift available. Call 0326 9751717 anytime.",
     images: ["https://images.unsplash.com/photo-1730514784243-f0e7f09c9f50?w=1200&q=80"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function AccidentTowingPage() {
   return (
     <ServicePage
-      title="Emergency Car Recovery & Accident Towing Across Pakistan"
+      title="Emergency Car Recovery & Accident Towing in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Accident Recovery & Towing"
       slug="accident-towing"
       tagline="You've just been hit. Your hands are shaking. The other driver is arguing. Police are on the way. Your car is blocking traffic and it needs to move NOW. Call us. We handle the rest."

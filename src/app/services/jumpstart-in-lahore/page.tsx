@@ -81,7 +81,7 @@ export default function JumpstartLahorePage() {
         "@type": "Service",
         name: "Car Jump Start Service in Lahore",
         description:
-          "24/7 mobile jump start service for cars, SUVs, trucks and diesel vehicles across Lahore. Flat rate Rs. 1,500.",
+          "24/7 mobile jump start service for cars, SUVs and vans in Lahore. Flat rate Rs. 1,500.",
         serviceType: "Car Jump Start",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Lahore" },

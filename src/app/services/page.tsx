@@ -5,12 +5,12 @@ import { ChevronRight, Phone, Truck, AlertTriangle, Lock, Zap, Fuel, CircleDot, 
 export const metadata: Metadata = {
   title: { absolute: "Our Roadside Assistance & Recovery Services | 24/7 Recovery Pakistan" },
   description:
-    "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree & beyond. Fast towing, jump starts, tyre changes, fuel delivery, winch out and lockout service.",
+    "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree. Fast towing, jump starts, tyre changes, fuel delivery, winch out and lockout service.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Our Roadside Assistance & Recovery Services | 24/7 Recovery Pakistan",
     description:
-      "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree & beyond. Fast towing, jump starts, tyre changes, fuel delivery, winch out and lockout service.",
+      "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree. Fast towing, jump starts, tyre changes, fuel delivery, winch out and lockout service.",
     url: "https://roadrecoveryservice.com/services",
     images: [{ url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" }],
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Our Roadside Assistance & Recovery Services | 24/7 Recovery Pakistan",
     description:
-      "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree & beyond. Fast towing, jump starts, tyre changes, fuel delivery, winch out and lockout service.",
+      "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree. Fast towing, jump starts, tyre changes, fuel delivery, winch out and lockout service.",
     images: ["/logo.png"],
   },
 };
@@ -123,12 +123,12 @@ export default function ServicesPage() {
       {
         "@type": "WebPage",
         "@id": `${BASE_URL}/services/#webpage`,
-        name: "24/7 Roadside Assistance & Car Recovery Across Pakistan",
+        name: "24/7 Roadside Assistance & Car Recovery in Islamabad, Rawalpindi, Lahore & Murree",
         url: `${BASE_URL}/services`,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         about: { "@id": `${BASE_URL}/#business` },
         description:
-          "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree & beyond.",
+          "24/7 roadside assistance and car recovery in Islamabad, Rawalpindi, Lahore, Murree.",
       },
       {
         "@type": "BreadcrumbList",
@@ -154,11 +154,11 @@ export default function ServicesPage() {
               Our Services
             </div>
             <h1 className="text-4xl sm:text-5xl font-extrabold mb-4">
-              Roadside Assistance &amp; Car Recovery Across Pakistan
+              Roadside Assistance &amp; Car Recovery in Islamabad, Rawalpindi, Lahore &amp; Murree
             </h1>
             <p className="text-gray-300 text-lg">
               Jump starts, tyre changes, car recovery, towing, and more. Available 24 hours a day,
-              7 days a week in Islamabad, Rawalpindi, Lahore, Murree &amp; beyond.
+              7 days a week in Islamabad, Rawalpindi, Lahore &amp; Murree.
             </p>
           </div>
         </div>

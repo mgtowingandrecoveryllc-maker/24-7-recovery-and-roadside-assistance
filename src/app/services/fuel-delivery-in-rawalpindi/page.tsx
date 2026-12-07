@@ -42,7 +42,7 @@ const areas = [
 const faqItems = [
   {
     q: "How much does fuel delivery cost in Rawalpindi?",
-    a: "From Rs. 2,000. The exact price is confirmed on the call before dispatch.",
+    a: "From Rs. 2,000 covers delivery. The fuel itself is billed separately. We confirm the full price on the call before dispatch.",
   },
   {
     q: "How long does it take you to reach me in Rawalpindi?",
@@ -59,6 +59,10 @@ const faqItems = [
   {
     q: "What if my engine won't start after refuelling?",
     a: "If the engine has run completely dry, it may need a moment to start after refuelling. Turn the key a few times. If it still won't start, tell us and we'll send recovery.",
+  },
+  {
+    q: "Is the fuel included in the price?",
+    a: "No. From Rs. 2,000 covers delivery. The petrol or diesel is billed separately, and we confirm the total on the call.",
   },
 ];
 
@@ -94,6 +98,7 @@ export default function FuelDeliveryRawalpindiPage() {
           "@type": "Offer",
           price: 2000,
           priceCurrency: "PKR",
+          description: "From Rs. 2,000 covers delivery. Fuel cost billed separately.",
           availability: "https://schema.org/InStock",
         },
       },
@@ -245,7 +250,7 @@ export default function FuelDeliveryRawalpindiPage() {
             Areas and Roads We Cover in Rawalpindi
           </h2>
           <p className="text-gray-500 text-center mb-10 max-w-xl mx-auto">
-            Saddar to Bahria Town, GT Road to DHA and beyond.
+            Saddar to Bahria Town, GT Road to DHA.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {areas.map((area) => (

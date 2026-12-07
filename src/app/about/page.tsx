@@ -50,7 +50,7 @@ export default function AboutPage() {
         isPartOf: { "@id": `${BASE_URL}/#website` },
         about: { "@id": `${BASE_URL}/#business` },
         description:
-          "Learn about 24/7 Recovery and Roadside Assistance. A family-run towing and roadside assistance provider serving Pakistan's major cities.",
+          "Learn about 24/7 Recovery and Roadside Assistance. A family-run towing and roadside assistance provider serving Islamabad, Rawalpindi, Lahore and Murree.",
       },
       {
         "@type": "BreadcrumbList",

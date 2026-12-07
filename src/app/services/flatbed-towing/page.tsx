@@ -3,12 +3,12 @@ import { Truck } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Flatbed Car Recovery & Towing Across Pakistan" },
+  title: { absolute: "24/7 Flatbed Car Recovery & Towing in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Safe flatbed car recovery and towing in Islamabad, Rawalpindi, Lahore & Murree. Ideal for AWD, luxury, and low-clearance vehicles. Available 24/7 with fast dispatch.",
   alternates: { canonical: "/services/flatbed-towing" },
   openGraph: {
-    title: "24/7 Flatbed Car Recovery & Towing Across Pakistan",
+    title: "24/7 Flatbed Car Recovery & Towing in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Safe flatbed car recovery and towing in Islamabad, Rawalpindi, Lahore & Murree. Ideal for AWD, luxury, and low-clearance vehicles. Available 24/7 with fast dispatch.",
     url: "https://roadrecoveryservice.com/services/flatbed-towing",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Flatbed Car Recovery & Towing Across Pakistan",
+    title: "24/7 Flatbed Car Recovery & Towing in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Safe flatbed car recovery and towing in Islamabad, Rawalpindi, Lahore & Murree. Ideal for AWD, luxury, and low-clearance vehicles. Available 24/7 with fast dispatch.",
     images: ["https://images.unsplash.com/photo-1686966933735-305bd8fe0a77?w=1200&q=80"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function FlatbedTowingPage() {
   return (
     <ServicePage
-      title="Flatbed Car Recovery & Towing Across Pakistan"
+      title="Flatbed Car Recovery & Towing in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Flatbed Recovery & Towing"
       slug="flatbed-towing"
       tagline="Your lowered Civic won't clear a speed bump, let alone survive a wheel-lift tow. The body kit is millimetres from the tarmac. You need a flatbed. All four wheels off the ground, zero scraping."

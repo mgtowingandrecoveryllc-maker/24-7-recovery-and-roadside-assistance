@@ -3,12 +3,12 @@ import { Lock } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Car Lockout Help Across Pakistan" },
+  title: { absolute: "24/7 Car Lockout Help in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Locked out of your car? Our 24/7 team provides fast, non-destructive vehicle lockout assistance in Islamabad, Rawalpindi, Lahore & Murree for all car models.",
   alternates: { canonical: "/services/lockout-help" },
   openGraph: {
-    title: "24/7 Car Lockout Help Across Pakistan",
+    title: "24/7 Car Lockout Help in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Locked out of your car? Our 24/7 team provides fast, non-destructive vehicle lockout assistance in Islamabad, Rawalpindi, Lahore & Murree for all car models.",
     url: "https://roadrecoveryservice.com/services/lockout-help",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Car Lockout Help Across Pakistan",
+    title: "24/7 Car Lockout Help in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Locked out of your car? Our 24/7 team provides fast, non-destructive vehicle lockout assistance in Islamabad, Rawalpindi, Lahore & Murree for all car models.",
     images: ["https://images.unsplash.com/photo-1730514785075-b065c757b653?w=1200&q=80"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function LockoutHelpPage() {
   return (
     <ServicePage
-      title="Car Lockout Help Across Pakistan"
+      title="Car Lockout Help in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Car Lockout Help"
       slug="lockout-help"
       tagline="Your toddler is in the back seat. The doors are locked. It's 45 degrees in Lahore and the car is sitting in full sun. Every second feels like a minute. Call us. We're already moving."
@@ -78,7 +78,8 @@ export default function LockoutHelpPage() {
           a: "If your fob is dead and you can't unlock with the physical key, we can still get you in with our slim-jim and air-wedge. We can also advise on fob battery replacement.",
         },
       ]}
-      priceText="Price confirmed on the call before dispatch."
+      price={2000}
+      priceText="Rs. 2,000 within 45 km. Further away? We confirm the price on the call."
       relatedServices={[
         { title: "Jumpstart Service", href: "/services/jumpstart" },
         { title: "Fuel Delivery", href: "/services/fuel-delivery" },

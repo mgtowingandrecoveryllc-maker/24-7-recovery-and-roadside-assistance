@@ -3,22 +3,22 @@ import { Wind } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Tyre Air Refill Service Across Pakistan" },
+  title: { absolute: "24/7 Tyre Air Refill Service in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
-    "Low tyre pressure? We come to you across Pakistan for just Rs. 1,500. 24/7 mobile air refill service. Call 0326 9751717.",
+    "Low tyre pressure? We come to you in Islamabad, Rawalpindi, Lahore & Murree for just Rs. 1,500. 24/7 mobile air refill service. Call 0326 9751717.",
   alternates: { canonical: "/services/tyre-air-refill" },
   openGraph: {
-    title: "24/7 Tyre Air Refill Service Across Pakistan",
+    title: "24/7 Tyre Air Refill Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
-      "Low tyre pressure? We come to you across Pakistan for just Rs. 1,500. 24/7 mobile air refill service. Call 0326 9751717.",
+      "Low tyre pressure? We come to you in Islamabad, Rawalpindi, Lahore & Murree for just Rs. 1,500. 24/7 mobile air refill service. Call 0326 9751717.",
     url: "https://roadrecoveryservice.com/services/tyre-air-refill",
     images: [{ url: "https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80", alt: "Portable air compressor inflating a car tyre" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Tyre Air Refill Service Across Pakistan",
+    title: "24/7 Tyre Air Refill Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
-      "Low tyre pressure? We come to you across Pakistan for just Rs. 1,500. 24/7 mobile air refill service. Call 0326 9751717.",
+      "Low tyre pressure? We come to you in Islamabad, Rawalpindi, Lahore & Murree for just Rs. 1,500. 24/7 mobile air refill service. Call 0326 9751717.",
     images: ["https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80"],
   },
 };
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function TyreAirRefillPage() {
   return (
     <ServicePage
-      title="24/7 Tyre Air Refill Service Across Pakistan"
+      title="24/7 Tyre Air Refill Service in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Tyre Air Refill Service"
       slug="tyre-air-refill"
       tagline="You're in DHA Phase 5 and your front-left tyre looks soft. Really soft. The nearest petrol pump with a working air machine is 20 minutes away, if they even have one. We'll come to you instead."

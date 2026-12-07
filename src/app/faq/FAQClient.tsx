@@ -39,11 +39,11 @@ const faqs = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept cash, JazzCash, EasyPaisa and bank transfer. Payment is collected at the time of service.",
+        a: "We accept cash, JazzCash, EasyPaisa and bank transfer. We don't accept cards. Payment is collected at the time of service.",
       },
       {
         q: "Is there an extra charge for nights or weekends?",
-        a: "We confirm the price on the call before we dispatch, so you know it before we move.",
+        a: "No. Night and weekend calls cost the same. We confirm the price on the call before we dispatch.",
       },
     ],
   },

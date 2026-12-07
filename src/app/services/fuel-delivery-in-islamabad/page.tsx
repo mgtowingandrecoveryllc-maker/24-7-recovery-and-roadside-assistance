@@ -42,7 +42,7 @@ const areas = [
 const faqItems = [
   {
     q: "How much does fuel delivery cost in Islamabad?",
-    a: "From Rs. 2,000. The exact price is confirmed on the call before dispatch.",
+    a: "From Rs. 2,000 covers delivery. The fuel itself is billed separately. We confirm the full price on the call before dispatch.",
   },
   {
     q: "How long does it take you to reach me?",
@@ -59,6 +59,10 @@ const faqItems = [
   {
     q: "What if my engine won’t start after refuelling?",
     a: "If the engine has run completely dry, it may need a moment to start after refuelling. Turn the key a few times. If it still won’t start, tell us and we’ll send recovery.",
+  },
+  {
+    q: "Is the fuel included in the price?",
+    a: "No. From Rs. 2,000 covers delivery. The petrol or diesel is billed separately, and we confirm the total on the call.",
   },
 ];
 
@@ -94,6 +98,7 @@ export default function FuelDeliveryIslamabadPage() {
           "@type": "Offer",
           price: 2000,
           priceCurrency: "PKR",
+          description: "From Rs. 2,000 covers delivery. Fuel cost billed separately.",
           availability: "https://schema.org/InStock",
         },
       },
@@ -267,15 +272,15 @@ export default function FuelDeliveryIslamabadPage() {
           <div className="space-y-6">
             {[
               {
-                title: "Fuel Gauge Hits Empty on Islamabad Expressway",
-                desc: "Pull onto the hard shoulder, hazards on, call us. Do not try to reach the next pump if the engine is already sputtering.",
+                title: "Fuel Gauge Hits Empty on Park Road",
+                desc: "Pull over safely, hazards on, call us. Do not try to reach the next pump if the engine is already sputtering.",
               },
               {
                 title: "Out of Petrol in a Sector Car Park",
                 desc: "Sector car parks are far from the nearest pump. Call us instead of walking along a service road.",
               },
               {
-                title: "Diesel Hilux Runs Dry on Islamabad Expressway",
+                title: "Diesel Hilux Runs Dry Near Faisal Mosque",
                 desc: "Diesel engines can be harder to restart after running completely dry. We bring diesel and wait until the engine turns over.",
               },
               {

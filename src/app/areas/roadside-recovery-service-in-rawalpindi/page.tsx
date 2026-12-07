@@ -206,8 +206,8 @@ export default function RawalpindiPage() {
                 Rawalpindi is one of Pakistan's oldest and most densely populated cities, with a
                 road network that ranges from the wide avenues of modern housing schemes to the
                 tightly packed lanes of Saddar and Raja Bazaar. We cover all of
-                Rawalpindi and know which route to take when Murree Road is congested and how to
-                reach the outer phases of Bahria Town efficiently.
+                Rawalpindi. If Murree Road is jammed, we find another way in. We cover all eight
+                phases of Bahria Town.
               </p>
               <p className="text-gray-600 leading-relaxed mb-8">
                 We cover DHA, Askari 10, Askari 13,

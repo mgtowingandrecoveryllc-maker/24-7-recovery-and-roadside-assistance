@@ -3,12 +3,12 @@ import { Car } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Car Towing Service Across Pakistan" },
+  title: { absolute: "24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. From Rs. 8,000.",
   alternates: { canonical: "/services/car-towing" },
   openGraph: {
-    title: "24/7 Car Towing Service Across Pakistan",
+    title: "24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. From Rs. 8,000.",
     url: "https://roadrecoveryservice.com/services/car-towing",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Car Towing Service Across Pakistan",
+    title: "24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. From Rs. 8,000.",
     images: ["https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 export default function CarTowingPage() {
   return (
     <ServicePage
-      title="24/7 Car Towing Service Across Pakistan"
+      title="24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Car Towing Service"
       slug="car-towing"
       tagline="Your car is dead in the driveway. The mechanic is across town. It's not starting, it's not rolling, and you've got work in the morning. We come get it."

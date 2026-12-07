@@ -22,7 +22,7 @@ export const posts: Post[] = [
     slug: "car-battery-dies-islamabad-rawalpindi",
     title: "What to Do When Your Car Battery Dies in Pakistan",
     metaTitle: "What to Do When Your Car Battery Dies | Pakistan Guide",
-    metaDescription: "Dead car battery? Learn the warning signs, how to jump start safely, and when to call our 24/7 roadside assistance team across Pakistan.",
+    metaDescription: "Dead car battery? Learn the warning signs, how to jump start safely, and when to call our 24/7 roadside assistance team in Islamabad, Rawalpindi, Lahore & Murree.",
     excerpt:
       "A dead battery can strand you anywhere, from Saddar Bazaar to the quiet lanes of DHA. Here's exactly what to do when it happens, and when to call for help.",
     category: "Jump Start",
@@ -77,7 +77,7 @@ export const posts: Post[] = [
           Call us when you do not have jump leads or a
           second vehicle, when you are alone late at night, when you are stranded in an unfamiliar
           area, or when the car will not start even after a jump. Our team covers Islamabad,
-          Rawalpindi, Lahore, Murree and beyond, including DHA, Bahria Town, Askari sectors,
+          Rawalpindi, Lahore and Murree, including DHA, Bahria Town, Askari sectors,
           Gulberg, Saddar, and Chaklala, and can reach you in around 30 minutes. We carry
           a jump starter that can revive batteries without needing a second
           vehicle, and we can advise you on whether your battery needs a replacement.
@@ -158,8 +158,8 @@ export const posts: Post[] = [
           you do not have a serviceable spare, if it is dark and the road is too unsafe to work
           on, if you are physically unable to change the tyre, or if the flat has happened on the
           motorway where stopping is dangerous and traffic is fast. There is no shame in calling.
-          Our team operates 24/7 across Pakistan&apos;s major
-          cities and can reach most areas in around 30 minutes to change your tyre on the
+          Our team operates 24/7 in Islamabad, Rawalpindi, Lahore and Murree
+          and can reach you in around 30 minutes to change your tyre on the
           spot so you do not have to.
         </p>
 
@@ -182,7 +182,7 @@ export const posts: Post[] = [
     slug: "tyre-pressure-air-refill",
     title: "Why Correct Tyre Pressure Matters and Where to Get a Quick Air Refill",
     metaTitle: "Tyre Pressure Guide & Air Refill Service in Pakistan",
-    metaDescription: "Learn the correct PSI for your car, dangers of under-inflation, and how our mobile tyre air refill service across Pakistan comes to you fast.",
+    metaDescription: "Learn the correct PSI for your car, dangers of under-inflation, and how our mobile tyre air refill service in Islamabad, Rawalpindi, Lahore & Murree comes to you fast.",
     excerpt:
       "Most Pakistani drivers only check tyre pressure when something looks wrong. Here is why the correct PSI matters for safety and fuel economy, and how we can help.",
     category: "Tyre Air Refill",
@@ -556,7 +556,7 @@ export const posts: Post[] = [
         </p>
         <p>
           <strong>Time of day:</strong> Some operators charge a premium for night-time or Eid holiday
-          callouts. We confirm the price on the call before dispatch.
+          callouts. Night and weekend calls cost the same as daytime. We confirm the price on the call before dispatch.
         </p>
         <p>
           <strong>Towing method:</strong> Both regular towing and flatbed recovery start from
@@ -747,7 +747,7 @@ export const posts: Post[] = [
     metaDescription:
       "Car stuck in flood water in Islamabad or Lahore? Don't restart the engine. Learn the safe steps, recovery options, and how our winch-out service helps during monsoon.",
     excerpt:
-      "Every monsoon, hundreds of cars get stuck in flood water across Pakistan. Here is what to do, and what NOT to do, if it happens to you.",
+      "Every monsoon, hundreds of cars get stuck in flood water in Pakistan. Here is what to do, and what NOT to do, if it happens to you.",
     category: "Seasonal Guide",
     date: "16 October 2026",
     image: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=800&q=80",

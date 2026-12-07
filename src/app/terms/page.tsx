@@ -104,8 +104,8 @@ export default function TermsPage() {
             <h2>2. About Us</h2>
             <p>
               <strong>24/7 Recovery and Roadside Assistance</strong>{" "}is a towing and roadside
-              assistance service operating across Pakistan&apos;s major cities, including Islamabad,
-              Rawalpindi, Lahore, and Murree. We provide emergency and non-emergency vehicle recovery
+              assistance service operating in Islamabad,
+              Rawalpindi, Lahore and Murree. We provide emergency and non-emergency vehicle recovery
               and roadside services to private and commercial vehicle owners.
             </p>
 
@@ -155,6 +155,7 @@ export default function TermsPage() {
             <p>
               Payment is due on completion of the service unless a different arrangement has been
               agreed with us in advance. We accept cash, JazzCash, EasyPaisa and bank transfer.
+              We don&apos;t accept cards.
             </p>
 
             <h2>5. Response Times</h2>

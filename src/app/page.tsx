@@ -3,12 +3,12 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Car Recovery & Roadside Assistance Across Pakistan" },
+  title: { absolute: "24/7 Car Recovery & Roadside Assistance in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "24/7 jump start, tyre change, towing & car recovery in Islamabad, Rawalpindi, Lahore & Murree. Call 0326 9751717.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "24/7 Car Recovery & Roadside Assistance Across Pakistan",
+    title: "24/7 Car Recovery & Roadside Assistance in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "24/7 jump start, tyre change, towing & car recovery in Islamabad, Rawalpindi, Lahore & Murree. Call 0326 9751717.",
     url: "https://roadrecoveryservice.com",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Car Recovery & Roadside Assistance Across Pakistan",
+    title: "24/7 Car Recovery & Roadside Assistance in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "24/7 jump start, tyre change, towing & car recovery in Islamabad, Rawalpindi, Lahore & Murree. Call 0326 9751717.",
     images: ["/logo.png"],
@@ -68,13 +68,13 @@ const services = [
   {
     icon: Fuel,
     title: "Emergency Fuel Delivery",
-    desc: "GPS said there was a station 5km ahead. There wasn't. Now you're parked on Lehtrar Road with an empty tank. We bring the fuel to you.",
+    desc: "GPS said there was a station 5km ahead. There wasn't. Now you're parked on Khayaban-e-Suharwardy with an empty tank. We bring the fuel to you.",
     href: "/services/fuel-delivery",
   },
   {
     icon: CircleDot,
     title: "Tyre Change",
-    desc: "Delivery rider on Faizabad flyover, back tyre blown mid-shift. Clock is ticking. We swap it and he's back on the road.",
+    desc: "Delivery rider on Khayaban-e-Iqbal, back tyre blown mid-shift. Clock is ticking. We swap it and he's back on the road.",
     href: "/services/tire-change",
   },
   {
@@ -93,7 +93,7 @@ const services = [
 
 const stats = [
   { value: "24/7", label: "Always Available" },
-  { value: "Fast", label: "Response Times" },
+  { value: "Around 30 min", label: "Response time" },
   { value: "4 Cities", label: "Islamabad · Rawalpindi · Lahore · Murree" },
   { value: "11", label: "Services Offered" },
 ];
@@ -107,12 +107,12 @@ export default function Home() {
       {
         "@type": "WebPage",
         "@id": `${BASE_URL}/#webpage`,
-        name: "24/7 Car Recovery & Roadside Assistance Across Pakistan",
+        name: "24/7 Car Recovery & Roadside Assistance in Islamabad, Rawalpindi, Lahore & Murree",
         url: BASE_URL,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         about: { "@id": `${BASE_URL}/#business` },
         description:
-          "24/7 fast jump start, tyre change, air refill, winch out, lockout help, fuel delivery and car recovery in Islamabad, Rawalpindi, Lahore, Murree & beyond.",
+          "24/7 fast jump start, tyre change, air refill, winch out, lockout help, fuel delivery and car recovery in Islamabad, Rawalpindi, Lahore and Murree.",
       },
       {
         "@type": "BreadcrumbList",
@@ -147,8 +147,8 @@ export default function Home() {
               Available 24 Hours · 7 Days a Week
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
-              24/7 Car Recovery &amp; Roadside Assistance{" "}
-              <span className="text-red-500">Across Pakistan</span>
+              24/7 Car Recovery &amp; Roadside Assistance in{" "}
+              <span className="text-red-500">Islamabad, Rawalpindi, Lahore &amp; Murree</span>
             </h1>
             <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl">
               It&apos;s late. The road is empty. Your car won&apos;t start, or your tyre just blew, or you&apos;re
@@ -395,7 +395,7 @@ export default function Home() {
       <section className="py-16 bg-red-600 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-extrabold mb-4">
-            Stranded? We&apos;ll Be There Fast. Across Pakistan.
+            Stranded in Islamabad, Rawalpindi, Lahore or Murree? We&apos;ll Be There Fast.
           </h2>
           <p className="text-red-100 text-lg mb-8">
             Save 0326 9751717 now. A real person answers at any hour.

@@ -3,22 +3,22 @@ import Link from "next/link";
 import { MapPin, Clock, Phone, CheckCircle, ChevronRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: { absolute: "Areas We Serve Across Pakistan | 24/7 Recovery" },
+  title: { absolute: "Areas We Serve in Islamabad, Rawalpindi, Lahore & Murree | 24/7 Recovery" },
   description:
-    "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
+    "We cover Islamabad, Rawalpindi, Lahore & Murree, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
   alternates: { canonical: "/areas" },
   openGraph: {
-    title: "Areas We Serve Across Pakistan | 24/7 Recovery",
+    title: "Areas We Serve in Islamabad, Rawalpindi, Lahore & Murree | 24/7 Recovery",
     description:
-      "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
+      "We cover Islamabad, Rawalpindi, Lahore & Murree, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
     url: "https://roadrecoveryservice.com/areas",
     images: [{ url: "/logo.png", alt: "24/7 Recovery and Roadside Assistance" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Areas We Serve Across Pakistan | 24/7 Recovery",
+    title: "Areas We Serve in Islamabad, Rawalpindi, Lahore & Murree | 24/7 Recovery",
     description:
-      "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
+      "We cover Islamabad, Rawalpindi, Lahore & Murree, including DHA, Bahria Town, Saddar, Gulberg, Askari & more. Around 30 minutes response.",
     images: ["/logo.png"],
   },
 };
@@ -62,12 +62,12 @@ export default function AreasPage() {
       {
         "@type": "WebPage",
         "@id": `${BASE_URL}/areas/#webpage`,
-        name: "Areas We Serve Across Pakistan",
+        name: "Areas We Serve in Islamabad, Rawalpindi, Lahore & Murree",
         url: `${BASE_URL}/areas`,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         about: { "@id": `${BASE_URL}/#business` },
         description:
-          "We cover Islamabad, Rawalpindi, Lahore, Murree & beyond, including DHA, Bahria Town, Saddar, Gulberg, Askari & more.",
+          "We cover Islamabad, Rawalpindi, Lahore & Murree, including DHA, Bahria Town, Saddar, Gulberg, Askari & more.",
       },
       {
         "@type": "BreadcrumbList",
@@ -94,7 +94,7 @@ export default function AreasPage() {
             </div>
             <h1 className="text-4xl sm:text-5xl font-extrabold mb-4">Areas We Serve</h1>
             <p className="text-gray-300 text-lg">
-              We cover Islamabad, Rawalpindi, Lahore, Murree &amp; beyond, from DHA and Bahria Town
+              We cover Islamabad, Rawalpindi, Lahore &amp; Murree, from DHA and Bahria Town
               to Saddar and more. Not sure if we reach your location? Just call
               and we&apos;ll confirm right away.
             </p>
@@ -106,7 +106,7 @@ export default function AreasPage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-extrabold text-gray-900 mb-2">
-            Areas We Cover Across Pakistan
+            Areas We Cover
           </h2>
           <p className="text-gray-500 text-sm mb-5">
             Including Islamabad, Rawalpindi, Lahore, Murree and surrounding areas.
@@ -147,7 +147,7 @@ export default function AreasPage() {
               <p className="text-gray-600 mb-6 leading-relaxed">
                 Flat tyre on the Islamabad Expressway. Locked out on a quiet lane in I-10 on a Sunday afternoon. Whatever the road, whatever the
                 hour, we bring the right equipment and get to you across Islamabad, Rawalpindi,
-                Lahore, Murree &amp; beyond.
+                Lahore &amp; Murree.
               </p>
               <ul className="space-y-3">
                 {coverage.map((item) => (
@@ -201,7 +201,7 @@ export default function AreasPage() {
                 <ChevronRight className="h-5 w-5 text-gray-400 group-hover:text-red-500 transition-colors" />
               </div>
               <p className="text-gray-600 text-sm leading-relaxed">
-                Full-city coverage across all sectors: F, G, H, I and beyond. Islamabad
+                Full-city coverage across all sectors: F, G, H, I and more. Islamabad
                 Expressway, Srinagar Highway, Blue Area.
               </p>
               <span className="inline-flex items-center gap-1 text-red-600 text-sm font-semibold mt-4">

@@ -3,12 +3,12 @@ import { Anchor } from "lucide-react";
 import ServicePage from "@/components/ServicePage";
 
 export const metadata: Metadata = {
-  title: { absolute: "24/7 Vehicle Recovery & Winch-Out Across Pakistan" },
+  title: { absolute: "24/7 Vehicle Recovery & Winch-Out in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
     "Car stuck in mud, a ditch, or rough terrain? Our winch recovery for cars, SUVs, vans and pickups, 24/7 in Islamabad, Rawalpindi, Lahore & Murree.",
   alternates: { canonical: "/services/winch-out" },
   openGraph: {
-    title: "24/7 Vehicle Recovery & Winch-Out Across Pakistan",
+    title: "24/7 Vehicle Recovery & Winch-Out in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Car stuck in mud, a ditch, or rough terrain? Our winch recovery for cars, SUVs, vans and pickups, 24/7 in Islamabad, Rawalpindi, Lahore & Murree.",
     url: "https://roadrecoveryservice.com/services/winch-out",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "24/7 Vehicle Recovery & Winch-Out Across Pakistan",
+    title: "24/7 Vehicle Recovery & Winch-Out in Islamabad, Rawalpindi, Lahore & Murree",
     description:
       "Car stuck in mud, a ditch, or rough terrain? Our winch recovery for cars, SUVs, vans and pickups, 24/7 in Islamabad, Rawalpindi, Lahore & Murree.",
     images: ["https://images.unsplash.com/photo-1554863804-69546eb96737?w=1200&q=80"],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export default function WinchOutPage() {
   return (
     <ServicePage
-      title="Vehicle Recovery & Winch-Out Across Pakistan"
+      title="Vehicle Recovery & Winch-Out in Islamabad, Rawalpindi, Lahore & Murree"
       shortTitle="Vehicle Recovery & Winch-Out"
       slug="winch-out"
       tagline="It's raining on the Murree road. Your back wheels just slid off the edge. The car is tilted, you can feel it slipping, and the drop below is real. Don't get out. Call us."
