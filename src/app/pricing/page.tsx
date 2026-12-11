@@ -175,14 +175,11 @@ function PricingCard({ service }: { service: PricingService }) {
       {/* Price */}
       <div className="px-6 py-5 border-b border-gray-100">
         <div className="flex items-baseline gap-1.5">
-          {service.variable && (
-            <span className="text-sm text-gray-500 font-medium">from</span>
-          )}
           <span className="text-sm text-gray-500 font-medium">Rs.</span>
           <span className="text-4xl font-extrabold text-gray-900">{service.price}</span>
         </div>
         <div className="text-xs text-gray-400 mt-0.5">
-          {service.variable ? "starting rate" : "flat rate"}
+          {service.variable ? "base price" : "flat rate"}
         </div>
       </div>
 
@@ -290,7 +287,7 @@ export default function PricingPage() {
           {/* Towing & recovery — starting from */}
           <h2 className="text-xl font-extrabold text-gray-900 mb-1">Towing &amp; Recovery</h2>
           <p className="text-gray-500 text-sm mb-5">
-            Starting prices. Final cost depends on distance and vehicle type.
+            Base prices. The final price depends on distance, and we confirm it before dispatch.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
             {towingServices.map((service) => (
@@ -302,15 +299,9 @@ export default function PricingPage() {
           <div className="bg-white border border-gray-200 rounded-xl px-5 py-4 flex items-start gap-3">
             <Info className="h-5 w-5 text-gray-400 shrink-0 mt-0.5" />
             <p className="text-sm text-gray-500 leading-relaxed">
-              Prices shown are starting rates and may vary depending on location, distance, and
-              vehicle type.{" "}
-              <a
-                href="tel:+923269751717"
-                className="text-red-600 font-semibold hover:underline"
-              >
-                Contact us
-              </a>{" "}
-              for an exact quote.
+              Flat rates apply within our service areas. For locations far from a branch, we
+              confirm the price on the call before dispatch. Towing and recovery prices depend on
+              distance.
             </p>
           </div>
         </div>

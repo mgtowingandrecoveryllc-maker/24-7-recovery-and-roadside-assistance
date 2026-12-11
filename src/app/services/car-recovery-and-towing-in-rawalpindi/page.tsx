@@ -6,22 +6,22 @@ const BASE_URL = "https://roadrecoveryservice.com";
 const PAGE_URL = `${BASE_URL}/services/car-recovery-and-towing-in-rawalpindi`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Car Recovery & Towing Service in Rawalpindi | From Rs. 8,000" },
+  title: { absolute: "Car Recovery & Towing Service in Rawalpindi | Base Price Rs. 8,000" },
   description:
-    "Car recovery and towing in Rawalpindi, 24/7. Saddar, Bahria Town, DHA, Askari, Chaklala, Murree Road and GT Road. From Rs. 8,000. Call 0326 9751717.",
+    "Car recovery and towing in Rawalpindi, 24/7. Saddar, Bahria Town, DHA, Askari, Chaklala, Murree Road and GT Road. Base price Rs. 8,000. Call 0326 9751717.",
   alternates: { canonical: "/services/car-recovery-and-towing-in-rawalpindi" },
   openGraph: {
-    title: "Car Recovery & Towing Service in Rawalpindi | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Rawalpindi | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Rawalpindi, 24/7. Saddar, Bahria Town, DHA, Askari, Chaklala, Murree Road and GT Road. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Rawalpindi, 24/7. Saddar, Bahria Town, DHA, Askari, Chaklala, Murree Road and GT Road. Base price Rs. 8,000. Call 0326 9751717.",
     url: PAGE_URL,
     images: [{ url: "https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80", alt: "Car recovery tow truck in Rawalpindi" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Car Recovery & Towing Service in Rawalpindi | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Rawalpindi | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Rawalpindi, 24/7. Saddar, Bahria Town, DHA, Askari, Chaklala, Murree Road and GT Road. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Rawalpindi, 24/7. Saddar, Bahria Town, DHA, Askari, Chaklala, Murree Road and GT Road. Base price Rs. 8,000. Call 0326 9751717.",
     images: ["https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80"],
   },
 };
@@ -41,7 +41,7 @@ const areas = [
 const faqItems = [
   {
     q: "How much does car recovery cost in Rawalpindi?",
-    a: "Car recovery and towing in Rawalpindi starts from Rs. 8,000. The final price depends on the distance and vehicle type. We confirm the price on the phone before we dispatch.",
+    a: "Car recovery and towing in Rawalpindi: base price is Rs. 8,000. The final price depends on distance. We confirm it on the call before we dispatch.",
   },
   {
     q: "Can you get into Bahria Town and DHA with a tow truck?",
@@ -78,13 +78,13 @@ export default function CarRecoveryRawalpindiPage() {
         url: PAGE_URL,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         description:
-          "24/7 car recovery and towing service across Rawalpindi. Saddar, Bahria Town, DHA, Askari, GT Road and Murree Road. From Rs. 8,000.",
+          "24/7 car recovery and towing service across Rawalpindi. Saddar, Bahria Town, DHA, Askari, GT Road and Murree Road. Base price Rs. 8,000.",
       },
       {
         "@type": "Service",
         name: "Car Recovery & Towing Service in Rawalpindi",
         description:
-          "24/7 car recovery and towing for cars, SUVs, and vans across Rawalpindi. Flatbed and wheel-lift. From Rs. 8,000.",
+          "24/7 car recovery and towing for cars, SUVs, and vans across Rawalpindi. Flatbed and wheel-lift. Base price Rs. 8,000.",
         serviceType: "Car Recovery and Towing",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Rawalpindi" },
@@ -93,6 +93,7 @@ export default function CarRecoveryRawalpindiPage() {
           "@type": "Offer",
           price: 8000,
           priceCurrency: "PKR",
+          description: "Base price Rs. 8,000. Final price depends on distance.",
           availability: "https://schema.org/InStock",
         },
       },
@@ -145,10 +146,10 @@ export default function CarRecoveryRawalpindiPage() {
           </h1>
           <div className="flex items-center gap-3 mb-6">
             <span className="bg-red-600/90 text-white text-sm font-bold px-4 py-1.5 rounded-full">
-              From Rs. 8,000
+              Base price Rs. 8,000
             </span>
             <span className="text-gray-400 text-sm">
-              Exact price confirmed on the phone before dispatch
+              Final price depends on distance
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -223,7 +224,7 @@ export default function CarRecoveryRawalpindiPage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
               { icon: Clock, label: "Around 30 Min", sub: "Across Rawalpindi" },
-              { icon: Shield, label: "From Rs. 8,000", sub: "Quoted on the phone" },
+              { icon: Shield, label: "Base Price Rs. 8,000", sub: "Final price depends on distance" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including 3am and monsoon nights" },
             ].map((item) => {
               const I = item.icon;
@@ -344,8 +345,8 @@ export default function CarRecoveryRawalpindiPage() {
             Car Recovery Pricing in Rawalpindi
           </h2>
           <p className="text-gray-600 mb-2">
-            Car recovery and towing in Rawalpindi starts from <strong>Rs. 8,000</strong>. The final
-            price depends on the distance, vehicle type, and road access.
+            Car recovery and towing in Rawalpindi: base price <strong>Rs. 8,000</strong>. The final
+            price depends on distance, vehicle type, and road access.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             We always confirm the exact price on the phone before dispatch. No surprises on arrival.

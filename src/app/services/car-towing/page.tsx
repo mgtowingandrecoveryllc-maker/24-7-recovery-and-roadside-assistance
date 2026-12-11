@@ -5,12 +5,12 @@ import ServicePage from "@/components/ServicePage";
 export const metadata: Metadata = {
   title: { absolute: "24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree" },
   description:
-    "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. From Rs. 8,000.",
+    "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. Base price Rs. 8,000.",
   alternates: { canonical: "/services/car-towing" },
   openGraph: {
     title: "24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
-      "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. From Rs. 8,000.",
+      "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. Base price Rs. 8,000.",
     url: "https://roadrecoveryservice.com/services/car-towing",
     images: [
       {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "24/7 Car Towing Service in Islamabad, Rawalpindi, Lahore & Murree",
     description:
-      "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. From Rs. 8,000.",
+      "Need your car towed? Our 24/7 car towing service covers Islamabad, Rawalpindi, Lahore & Murree. For breakdowns, relocations, non-starting vehicles & more. Base price Rs. 8,000.",
     images: ["https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80"],
   },
 };
@@ -46,7 +46,7 @@ export default function CarTowingPage() {
         "Lifted-car collection from the traffic police yard",
         "Towing to workshops, dealerships, or private residences",
         "Safe loading and securing, no additional damage to your vehicle",
-        "Transparent pricing starting from Rs. 8,000",
+        "Base price Rs. 8,000. Final price depends on distance",
       ]}
       process={[
         {
@@ -77,7 +77,7 @@ export default function CarTowingPage() {
         },
         {
           q: "What does car towing cost?",
-          a: "Our car towing starts from Rs. 8,000. Final price depends on distance and vehicle size. We always confirm the price before dispatch. No hidden charges.",
+          a: "Our car towing base price is Rs. 8,000. The final price depends on distance and vehicle size. We confirm it on the call before dispatch.",
         },
         {
           q: "Can you tow a car between cities or deliver a non-running vehicle?",
@@ -85,6 +85,7 @@ export default function CarTowingPage() {
         },
       ]}
       price={8000}
+      priceText="Base price Rs. 8,000. Final price depends on distance."
       cityPages={[
         { city: "Islamabad", href: "/services/car-recovery-and-towing-in-islamabad" },
         { city: "Rawalpindi", href: "/services/car-recovery-and-towing-in-rawalpindi" },

@@ -91,7 +91,7 @@ const services = [
   {
     icon: Car,
     title: "Car Towing Service",
-    desc: "Won't start? Needs a mechanic? Another city? We tow it. Our general car towing service handles it all across Islamabad, Rawalpindi, Lahore & Murree. Safe loading, transparent pricing from Rs. 8,000.",
+    desc: "Won't start? Needs a mechanic? Another city? We tow it. Our general car towing service handles it all across Islamabad, Rawalpindi, Lahore & Murree. Safe loading, base price Rs. 8,000. The final price depends on distance.",
     href: "/services/car-towing",
     image: "https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=600&q=80",
     imageAlt: "Car being loaded onto a tow truck for safe transport",

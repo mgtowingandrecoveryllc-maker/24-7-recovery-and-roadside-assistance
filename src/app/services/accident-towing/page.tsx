@@ -80,6 +80,7 @@ export default function AccidentTowingPage() {
         },
       ]}
       price={8000}
+      priceText="Base price Rs. 8,000. Final price depends on distance."
       relatedServices={[
         { title: "Flatbed Towing", href: "/services/flatbed-towing" },
         { title: "Winch Out Service", href: "/services/winch-out" },

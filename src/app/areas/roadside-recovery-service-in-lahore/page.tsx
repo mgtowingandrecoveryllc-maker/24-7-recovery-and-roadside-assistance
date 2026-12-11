@@ -70,7 +70,7 @@ const services = [
   },
   {
     name: "Lockout Help",
-    href: "/services/lockout-help",
+    href: "/services/car-lockout-in-lahore",
     detail: "Keys locked inside in Wapda Town, Sabzazar, or Allama Iqbal Town? Our non-destructive lockout service reaches you fast.",
   },
   {

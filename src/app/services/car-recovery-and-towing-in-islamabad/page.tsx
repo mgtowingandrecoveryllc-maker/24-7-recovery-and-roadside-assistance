@@ -6,22 +6,22 @@ const BASE_URL = "https://roadrecoveryservice.com";
 const PAGE_URL = `${BASE_URL}/services/car-recovery-and-towing-in-islamabad`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Car Recovery & Towing Service in Islamabad | From Rs. 8,000" },
+  title: { absolute: "Car Recovery & Towing Service in Islamabad | Base Price Rs. 8,000" },
   description:
-    "Car recovery and towing in Islamabad, 24/7. Flatbed and wheel-lift for every sector, the Expressway and Srinagar Highway. From Rs. 8,000. Call 0326 9751717.",
+    "Car recovery and towing in Islamabad, 24/7. Flatbed and wheel-lift for every sector, the Expressway and Srinagar Highway. Base price Rs. 8,000. Call 0326 9751717.",
   alternates: { canonical: "/services/car-recovery-and-towing-in-islamabad" },
   openGraph: {
-    title: "Car Recovery & Towing Service in Islamabad | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Islamabad | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Islamabad, 24/7. Flatbed and wheel-lift for every sector, the Expressway and Srinagar Highway. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Islamabad, 24/7. Flatbed and wheel-lift for every sector, the Expressway and Srinagar Highway. Base price Rs. 8,000. Call 0326 9751717.",
     url: PAGE_URL,
     images: [{ url: "https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80", alt: "Car recovery tow truck in Islamabad" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Car Recovery & Towing Service in Islamabad | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Islamabad | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Islamabad, 24/7. Flatbed and wheel-lift for every sector, the Expressway and Srinagar Highway. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Islamabad, 24/7. Flatbed and wheel-lift for every sector, the Expressway and Srinagar Highway. Base price Rs. 8,000. Call 0326 9751717.",
     images: ["https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80"],
   },
 };
@@ -40,7 +40,7 @@ const areas = [
 const faqItems = [
   {
     q: "How much is car recovery in Islamabad?",
-    a: "Our car recovery and towing starts from Rs. 8,000 within Islamabad. The exact price depends on the distance and vehicle type. We confirm the price on the phone before we send anything.",
+    a: "Our car recovery and towing base price is Rs. 8,000. The final price depends on distance. We confirm it on the call before we send anything.",
   },
   {
     q: "Can you tow my car from I-9 to a workshop in Rawalpindi?",
@@ -77,13 +77,13 @@ export default function CarRecoveryIslamabadPage() {
         url: PAGE_URL,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         description:
-          "24/7 car recovery and towing service covering all Islamabad sectors, Expressway, Srinagar Highway, and surrounding areas. From Rs. 8,000.",
+          "24/7 car recovery and towing service covering all Islamabad sectors, Expressway, Srinagar Highway, and surrounding areas. Base price Rs. 8,000.",
       },
       {
         "@type": "Service",
         name: "Car Recovery & Towing Service in Islamabad",
         description:
-          "24/7 car recovery and towing for cars, SUVs, and vans across Islamabad. Flatbed and wheel-lift. From Rs. 8,000.",
+          "24/7 car recovery and towing for cars, SUVs, and vans across Islamabad. Flatbed and wheel-lift. Base price Rs. 8,000.",
         serviceType: "Car Recovery and Towing",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Islamabad" },
@@ -92,6 +92,7 @@ export default function CarRecoveryIslamabadPage() {
           "@type": "Offer",
           price: 8000,
           priceCurrency: "PKR",
+          description: "Base price Rs. 8,000. Final price depends on distance.",
           availability: "https://schema.org/InStock",
         },
       },
@@ -144,10 +145,10 @@ export default function CarRecoveryIslamabadPage() {
           </h1>
           <div className="flex items-center gap-3 mb-6">
             <span className="bg-red-600/90 text-white text-sm font-bold px-4 py-1.5 rounded-full">
-              From Rs. 8,000
+              Base price Rs. 8,000
             </span>
             <span className="text-gray-400 text-sm">
-              We quote the exact price on the phone
+              Final price depends on distance
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -224,7 +225,7 @@ export default function CarRecoveryIslamabadPage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
               { icon: Clock, label: "Around 30 Min", sub: "Across Islamabad sectors" },
-              { icon: Shield, label: "From Rs. 8,000", sub: "Quoted on the phone" },
+              { icon: Shield, label: "Base Price Rs. 8,000", sub: "Final price depends on distance" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including 3am and monsoon nights" },
             ].map((item) => {
               const I = item.icon;
@@ -345,8 +346,8 @@ export default function CarRecoveryIslamabadPage() {
             Car Recovery Pricing in Islamabad
           </h2>
           <p className="text-gray-600 mb-2">
-            Car recovery and towing in Islamabad starts from <strong>Rs. 8,000</strong>. The final
-            price depends on the distance, vehicle type, and whether you need a flatbed or wheel-lift.
+            Car recovery and towing in Islamabad: base price <strong>Rs. 8,000</strong>. The final
+            price depends on distance, vehicle type, and whether you need a flatbed or wheel-lift.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             We always quote the exact price on the phone. No surprises on arrival.

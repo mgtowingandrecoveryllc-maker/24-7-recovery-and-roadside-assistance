@@ -6,22 +6,22 @@ const BASE_URL = "https://roadrecoveryservice.com";
 const PAGE_URL = `${BASE_URL}/services/car-recovery-and-towing-in-murree`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Car Recovery & Towing Service in Murree | From Rs. 8,000" },
+  title: { absolute: "Car Recovery & Towing Service in Murree | Base Price Rs. 8,000" },
   description:
-    "Car recovery and towing in Murree and Galyat, 24/7. Mall Road, the Expressway, Bhurban, Patriata and Nathia Gali. From Rs. 8,000. Call 0326 9751717.",
+    "Car recovery and towing in Murree and Galyat, 24/7. Mall Road, the Expressway, Bhurban, Patriata and Nathia Gali. Base price Rs. 8,000. Call 0326 9751717.",
   alternates: { canonical: "/services/car-recovery-and-towing-in-murree" },
   openGraph: {
-    title: "Car Recovery & Towing Service in Murree | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Murree | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Murree and Galyat, 24/7. Mall Road, the Expressway, Bhurban, Patriata and Nathia Gali. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Murree and Galyat, 24/7. Mall Road, the Expressway, Bhurban, Patriata and Nathia Gali. Base price Rs. 8,000. Call 0326 9751717.",
     url: PAGE_URL,
     images: [{ url: "https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80", alt: "Car recovery tow truck on mountain road near Murree" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Car Recovery & Towing Service in Murree | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Murree | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Murree and Galyat, 24/7. Mall Road, the Expressway, Bhurban, Patriata and Nathia Gali. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Murree and Galyat, 24/7. Mall Road, the Expressway, Bhurban, Patriata and Nathia Gali. Base price Rs. 8,000. Call 0326 9751717.",
     images: ["https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80"],
   },
 };
@@ -42,7 +42,7 @@ const areas = [
 const faqItems = [
   {
     q: "How much is car recovery in Murree?",
-    a: "Car recovery and towing in Murree starts from Rs. 8,000. Towing down to Islamabad or Rawalpindi is priced per kilometre on top of the base rate. We confirm the total on the phone before dispatch.",
+    a: "Car recovery and towing in Murree: base price is Rs. 8,000. Towing down to Islamabad or Rawalpindi is priced per kilometre on top. We confirm the total on the call before dispatch.",
   },
   {
     q: "How long does it take you to reach Murree?",
@@ -79,13 +79,13 @@ export default function CarRecoveryMurreePage() {
         url: PAGE_URL,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         description:
-          "24/7 car recovery and towing across Murree and Galyat. Mall Road, Expressway, Bhurban, Patriata, Nathia Gali. From Rs. 8,000.",
+          "24/7 car recovery and towing across Murree and Galyat. Mall Road, Expressway, Bhurban, Patriata, Nathia Gali. Base price Rs. 8,000.",
       },
       {
         "@type": "Service",
         name: "Car Recovery & Towing Service in Murree",
         description:
-          "24/7 car recovery and towing in Murree and Galyat. Flatbed recovery on mountain roads. From Rs. 8,000.",
+          "24/7 car recovery and towing in Murree and Galyat. Flatbed recovery on mountain roads. Base price Rs. 8,000.",
         serviceType: "Car Recovery and Towing",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Murree" },
@@ -94,6 +94,7 @@ export default function CarRecoveryMurreePage() {
           "@type": "Offer",
           price: 8000,
           priceCurrency: "PKR",
+          description: "Base price Rs. 8,000. Final price depends on distance.",
           availability: "https://schema.org/InStock",
         },
       },
@@ -146,10 +147,10 @@ export default function CarRecoveryMurreePage() {
           </h1>
           <div className="flex items-center gap-3 mb-6">
             <span className="bg-red-600/90 text-white text-sm font-bold px-4 py-1.5 rounded-full">
-              From Rs. 8,000
+              Base price Rs. 8,000
             </span>
             <span className="text-gray-400 text-sm">
-              We quote the exact price on the phone
+              Final price depends on distance
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -226,7 +227,7 @@ export default function CarRecoveryMurreePage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
               { icon: Clock, label: "30 to 50 Min Response", sub: "Depending on the road" },
-              { icon: Shield, label: "From Rs. 8,000", sub: "Price confirmed before dispatch" },
+              { icon: Shield, label: "Base Price Rs. 8,000", sub: "Final price depends on distance" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Weekends and holidays included" },
             ].map((item) => {
               const I = item.icon;
@@ -347,8 +348,8 @@ export default function CarRecoveryMurreePage() {
             Car Recovery Pricing in Murree
           </h2>
           <p className="text-gray-600 mb-2">
-            Car recovery and towing in Murree starts from <strong>Rs. 8,000</strong>. Towing down
-            to Islamabad or Rawalpindi is priced per kilometre on top of the base rate.
+            Car recovery and towing in Murree: base price <strong>Rs. 8,000</strong>. Towing down
+            to Islamabad or Rawalpindi is priced per kilometre on top.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             We always quote the exact price on the phone. No surprises on arrival.

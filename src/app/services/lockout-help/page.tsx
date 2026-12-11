@@ -80,6 +80,12 @@ export default function LockoutHelpPage() {
       ]}
       price={2000}
       priceText="Rs. 2,000 within 45 km. Further away? We confirm the price on the call."
+      cityPages={[
+        { city: "Islamabad", href: "/services/car-lockout-in-islamabad" },
+        { city: "Rawalpindi", href: "/services/car-lockout-in-rawalpindi" },
+        { city: "Lahore", href: "/services/car-lockout-in-lahore" },
+        { city: "Murree", href: "/services/car-lockout-in-murree" },
+      ]}
       relatedServices={[
         { title: "Jumpstart Service", href: "/services/jumpstart" },
         { title: "Fuel Delivery", href: "/services/fuel-delivery" },

@@ -361,6 +361,165 @@ export const posts: Post[] = [
   },
 
   // ─────────────────────────────────────────────────────────────────────────
+  // Article 5 — Murree Winter Driving Guide
+  // ─────────────────────────────────────────────────────────────────────────
+  {
+    slug: "murree-winter-driving-guide",
+    title: "Driving to Murree in Winter: What to Check Before You Go and What to Do If You Get Stuck",
+    metaTitle: "Murree Winter Driving Guide | Checks Before You Go and What to Do If Stuck",
+    metaDescription: "Heading to Murree this winter? What to check before you leave, how to handle the climb and descent, and what to do if the car stops. Call 0326 9751717.",
+    excerpt: "Heading to Murree this winter? A checklist before you leave, what to watch on the climb and descent, and what to do if the car stops on a cold mountain road.",
+    category: "Safety Tips",
+    date: "8 December 2026",
+    image: "https://images.unsplash.com/photo-1457269449834-928af64c684d?w=800&q=80",
+    imageAlt: "Snow-covered mountain road near Murree in winter",
+    content: (
+      <>
+        <p>
+          It is 6am on a Friday in December. You are loading the car in Islamabad for a weekend in
+          Murree. The forecast says snow above Ghora Gali. The children are excited. The car has not
+          been above 1,500 metres since last winter. Before you turn the key, run through this list.
+        </p>
+
+        <h2>Before You Leave</h2>
+        <p>
+          <strong>Tyres.</strong> Check the tread depth on all four tyres. Worn tyres lose grip on
+          wet tarmac and are dangerous on ice. If the tread is low, fit new tyres before you go.
+        </p>
+        <p>
+          <strong>Fuel.</strong> Fill the tank before you leave. Petrol stations thin out past Bara
+          Kahu, and the ones in Murree town can have long queues on weekends.
+        </p>
+        <p>
+          <strong>Phone.</strong> Charge it fully. Mobile signal drops on parts of the Expressway and
+          disappears in some valleys past Ghora Gali. Download offline maps if your phone supports it.
+        </p>
+        <p>
+          <strong>Boot kit.</strong> Pack a warning triangle, a blanket, a bottle of water, and a
+          torch. If the car stops on the road, you will be glad you have them.
+        </p>
+        <p>
+          <strong>Coolant.</strong> Check that the coolant level is between the min and max marks. The
+          engine works harder on a mountain climb and overheating is the most common mechanical failure
+          on the Expressway.
+        </p>
+
+        <h2>On the Climb</h2>
+        <p>
+          The road from Islamabad to Murree gains over 1,500 metres in about 60 km. After Bhara Kahu,
+          the gradient increases and the bends tighten. Keep a steady speed and stay in the left lane
+          unless overtaking. Do not rush. Coachman&apos;s buses and loaded trucks share the same road and
+          they are slower on the bends.
+        </p>
+        <p>
+          If the temperature gauge starts to climb, pull over at the first safe spot and let the engine
+          cool. Do not open the radiator cap while the engine is hot.
+        </p>
+
+        <h2>On the Descent</h2>
+        <p>
+          Before you start the descent, select a lower gear. The engine compression helps hold your
+          speed without you pressing the brakes constantly. If you ride the brakes all the way down,
+          they overheat and lose stopping power. This is called brake fade and it is dangerous on a
+          steep mountain road.
+        </p>
+        <p>
+          If the brakes start to feel soft or spongy, pull into the nearest lay-by and let them cool
+          for ten minutes. Do not pour water on them.
+        </p>
+
+        <h2>If the Car Won&apos;t Start in the Cold</h2>
+        <p>
+          A cold battery is a weaker battery. At freezing temperatures, a battery that starts the car
+          fine in Islamabad may not have enough power to turn the engine over. If the starter motor
+          cranks slowly or clicks, the battery is struggling.
+        </p>
+        <p>
+          Call{" "}
+          <a href="tel:+923269751717" className="text-red-600 font-semibold hover:underline">
+            0326 9751717
+          </a>{" "}
+          for a{" "}
+          <a href="/services/jumpstart-in-murree" className="text-red-600 font-semibold hover:underline">
+            jump start in Murree
+          </a>
+          . We carry a portable jump starter and can reach you in 30 to 50 minutes depending on the
+          road.
+        </p>
+
+        <h2>If You Get Stuck</h2>
+        <p>
+          <strong>Stay with the car.</strong> Do not walk down a mountain road in the dark or in snow.
+          The car is shelter and it is easier for a recovery crew to find a vehicle than a person on
+          foot.
+        </p>
+        <p>
+          <strong>Switch on your hazards.</strong> Place a warning triangle behind the car if you can
+          do it safely.
+        </p>
+        <p>
+          <strong>Before idling for heat,</strong> check that the exhaust pipe is not blocked by snow
+          or mud. A blocked exhaust pushes fumes back into the cabin.
+        </p>
+        <p>
+          <strong>For injuries, call Rescue 1122.</strong>
+        </p>
+
+        <h2>What We Can Do</h2>
+        <p>
+          We cover Murree, Bhurban, Patriata, Ghora Gali, Nathia Gali and the Expressway, 24/7.
+          Response in Murree is 30 to 50 minutes depending on the road. Our trucks carry ice-chains
+          and can recover cars in snow. Tell us the road conditions on the call.
+        </p>
+        <p>
+          If the car needs towing down to Islamabad or Rawalpindi, we load it onto a flatbed and
+          deliver to your chosen workshop or home address. We confirm the price on the call before
+          dispatch.
+        </p>
+        <ul>
+          <li>
+            <a href="/areas/roadside-recovery-service-in-murree" className="text-red-600 font-semibold hover:underline">
+              Murree area page
+            </a>
+          </li>
+          <li>
+            <a href="/services/car-recovery-and-towing-in-murree" className="text-red-600 font-semibold hover:underline">
+              Car recovery and towing in Murree
+            </a>
+          </li>
+          <li>
+            <a href="/services/jumpstart-in-murree" className="text-red-600 font-semibold hover:underline">
+              Jump start in Murree
+            </a>
+          </li>
+          <li>
+            <a href="/services/fuel-delivery-in-murree" className="text-red-600 font-semibold hover:underline">
+              Fuel delivery in Murree
+            </a>
+          </li>
+          <li>
+            <a href="/services/tyre-change-in-murree" className="text-red-600 font-semibold hover:underline">
+              Tyre change in Murree
+            </a>
+          </li>
+          <li>
+            <a href="/services/winch-out" className="text-red-600 font-semibold hover:underline">
+              Winch-out recovery
+            </a>
+          </li>
+        </ul>
+        <p>
+          Call{" "}
+          <a href="tel:+923269751717" className="text-red-600 font-semibold hover:underline">
+            0326 9751717
+          </a>{" "}
+          any time. We are available around the clock, including weekends and holidays.
+        </p>
+      </>
+    ),
+  },
+
+  // ─────────────────────────────────────────────────────────────────────────
   // DRAFT POSTS — accessible by direct URL, hidden from listing & sitemap
   // ─────────────────────────────────────────────────────────────────────────
 
@@ -369,7 +528,7 @@ export const posts: Post[] = [
     title: "Flatbed vs Regular Towing: Which Is Better for Your Car?",
     metaTitle: "Flatbed vs Regular Towing: Which Is Better? | Pakistan Guide",
     metaDescription:
-      "Flatbed or regular towing? Compare costs, safety, pros & cons for Pakistani drivers. Learn which method protects your car best. From Rs. 8,000.",
+      "Flatbed or regular towing? Compare costs, safety, pros & cons for Pakistani drivers. Learn which method protects your car best. Base price Rs. 8,000.",
     excerpt:
       "Not all towing is the same. Flatbed and regular towing have very different implications for your car's safety, cost, and condition on arrival.",
     category: "Towing Guide",
@@ -418,7 +577,7 @@ export const posts: Post[] = [
 
         <h2>Cost Comparison in Pakistan</h2>
         <p>
-          Regular towing and flatbed recovery both start from Rs. 8,000 in Islamabad and
+          Regular towing and flatbed recovery both have a base price of Rs. 8,000 in Islamabad and
           Rawalpindi. The final price depends on distance and vehicle size. When you compare
           that to the cost of replacing a damaged transfer case or repairing drivetrain wear
           caused by incorrect towing, the flatbed works out cheaper almost every time.
@@ -529,13 +688,13 @@ export const posts: Post[] = [
           <li><strong>Tyre Air Refill:</strong> Rs. 1,500 flat</li>
           <li><strong>Fuel Delivery:</strong> from Rs. 2,000 (plus fuel cost)</li>
           <li><strong>Lockout Help:</strong> from Rs. 2,000</li>
-          <li><strong>Car Towing:</strong> from Rs. 8,000</li>
-          <li><strong>Flatbed Towing:</strong> from Rs. 8,000</li>
-          <li><strong>Motorway Recovery:</strong> from Rs. 8,000 (varies by distance)</li>
+          <li><strong>Car Towing:</strong> base price Rs. 8,000</li>
+          <li><strong>Flatbed Towing:</strong> base price Rs. 8,000</li>
+          <li><strong>Motorway Recovery:</strong> base price Rs. 8,000 (final price depends on distance)</li>
           <li><strong>Van &amp; Pickup Recovery:</strong> call for quote</li>
         </ul>
         <p>
-          These are starting prices. Final cost depends on factors listed below. We always confirm
+          These are base prices. The final price depends on distance. We always confirm
           the price before dispatching. No surprise charges on arrival. View our full{" "}
           <a href="/pricing" className="text-red-600 font-semibold hover:underline">
             pricing page
@@ -559,8 +718,8 @@ export const posts: Post[] = [
           callouts. Night and weekend calls cost the same as daytime. We confirm the price on the call before dispatch.
         </p>
         <p>
-          <strong>Towing method:</strong> Both regular towing and flatbed recovery start from
-          Rs. 8,000. The final price depends on distance and vehicle. Read our{" "}
+          <strong>Towing method:</strong> Both regular towing and flatbed recovery have a base price of
+          Rs. 8,000. The final price depends on distance. Read our{" "}
           <a href="/blog/flatbed-vs-regular-towing" className="text-red-600 font-semibold hover:underline">
             flatbed vs regular towing comparison
           </a>{" "}

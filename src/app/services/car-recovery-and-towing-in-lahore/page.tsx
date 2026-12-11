@@ -6,22 +6,22 @@ const BASE_URL = "https://roadrecoveryservice.com";
 const PAGE_URL = `${BASE_URL}/services/car-recovery-and-towing-in-lahore`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Car Recovery & Towing Service in Lahore | From Rs. 8,000" },
+  title: { absolute: "Car Recovery & Towing Service in Lahore | Base Price Rs. 8,000" },
   description:
-    "Car recovery and towing in Lahore, 24/7. DHA, Johar Town, Model Town, Ring Road and Canal Road. From Rs. 8,000. Call 0326 9751717.",
+    "Car recovery and towing in Lahore, 24/7. DHA, Johar Town, Model Town, Ring Road and Canal Road. Base price Rs. 8,000. Call 0326 9751717.",
   alternates: { canonical: "/services/car-recovery-and-towing-in-lahore" },
   openGraph: {
-    title: "Car Recovery & Towing Service in Lahore | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Lahore | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Lahore, 24/7. DHA, Johar Town, Model Town, Ring Road and Canal Road. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Lahore, 24/7. DHA, Johar Town, Model Town, Ring Road and Canal Road. Base price Rs. 8,000. Call 0326 9751717.",
     url: PAGE_URL,
     images: [{ url: "https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80", alt: "Car recovery tow truck in Lahore" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Car Recovery & Towing Service in Lahore | From Rs. 8,000",
+    title: "Car Recovery & Towing Service in Lahore | Base Price Rs. 8,000",
     description:
-      "Car recovery and towing in Lahore, 24/7. DHA, Johar Town, Model Town, Ring Road and Canal Road. From Rs. 8,000. Call 0326 9751717.",
+      "Car recovery and towing in Lahore, 24/7. DHA, Johar Town, Model Town, Ring Road and Canal Road. Base price Rs. 8,000. Call 0326 9751717.",
     images: ["https://images.unsplash.com/photo-1706130576686-d1a24ca0a8ea?w=1200&q=80"],
   },
 };
@@ -42,7 +42,7 @@ const areas = [
 const faqItems = [
   {
     q: "How much is car recovery in Lahore?",
-    a: "Car recovery and towing in Lahore starts from Rs. 8,000. The exact price depends on distance and vehicle size. We confirm the price on the call before dispatch.",
+    a: "Car recovery and towing in Lahore: base price is Rs. 8,000. The final price depends on distance and vehicle size. We confirm it on the call before dispatch.",
   },
   {
     q: "Can you tow my car from Lahore to Islamabad?",
@@ -79,13 +79,13 @@ export default function CarRecoveryLahorePage() {
         url: PAGE_URL,
         isPartOf: { "@id": `${BASE_URL}/#website` },
         description:
-          "24/7 car recovery and towing across Lahore. DHA, Johar Town, Model Town, Canal Road, Ring Road and inter-city to Islamabad. From Rs. 8,000.",
+          "24/7 car recovery and towing across Lahore. DHA, Johar Town, Model Town, Canal Road, Ring Road and inter-city to Islamabad. Base price Rs. 8,000.",
       },
       {
         "@type": "Service",
         name: "Car Recovery & Towing Service in Lahore",
         description:
-          "24/7 car recovery and towing for cars, SUVs, and vans across Lahore. Flatbed and wheel-lift. From Rs. 8,000.",
+          "24/7 car recovery and towing for cars, SUVs, and vans across Lahore. Flatbed and wheel-lift. Base price Rs. 8,000.",
         serviceType: "Car Recovery and Towing",
         provider: { "@id": `${BASE_URL}/#business` },
         areaServed: { "@type": "City", name: "Lahore" },
@@ -94,6 +94,7 @@ export default function CarRecoveryLahorePage() {
           "@type": "Offer",
           price: 8000,
           priceCurrency: "PKR",
+          description: "Base price Rs. 8,000. Final price depends on distance.",
           availability: "https://schema.org/InStock",
         },
       },
@@ -146,10 +147,10 @@ export default function CarRecoveryLahorePage() {
           </h1>
           <div className="flex items-center gap-3 mb-6">
             <span className="bg-red-600/90 text-white text-sm font-bold px-4 py-1.5 rounded-full">
-              From Rs. 8,000
+              Base price Rs. 8,000
             </span>
             <span className="text-gray-400 text-sm">
-              We quote the exact price on the phone
+              Final price depends on distance
             </span>
           </div>
           <p className="text-xl text-gray-300 max-w-2xl mb-8">
@@ -226,7 +227,7 @@ export default function CarRecoveryLahorePage() {
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             {[
               { icon: Clock, label: "Around 30 Min", sub: "Across Lahore" },
-              { icon: Shield, label: "From Rs. 8,000", sub: "Quoted on the phone" },
+              { icon: Shield, label: "Base Price Rs. 8,000", sub: "Final price depends on distance" },
               { icon: Phone, label: "24/7 Dispatch", sub: "Including 3am and monsoon nights" },
             ].map((item) => {
               const I = item.icon;
@@ -343,8 +344,8 @@ export default function CarRecoveryLahorePage() {
             Car Recovery Pricing in Lahore
           </h2>
           <p className="text-gray-600 mb-2">
-            Car recovery and towing in Lahore starts from <strong>Rs. 8,000</strong>. Inter-city
-            towing to Islamabad or Rawalpindi is priced per kilometre on top of the base rate.
+            Car recovery and towing in Lahore: base price <strong>Rs. 8,000</strong>. Inter-city
+            towing to Islamabad or Rawalpindi is priced per kilometre on top.
           </p>
           <p className="text-gray-500 text-sm mb-6">
             We always quote the exact price on the phone. No surprises on arrival.

@@ -7,12 +7,12 @@ export const metadata: Metadata = {
     absolute: "24/7 Motorway Recovery & Breakdown Assistance in Pakistan",
   },
   description:
-    "Broken down on the motorway? 24/7 recovery on M-1, M-2, M-3, M-11 & Islamabad-Murree Expressway. Fast response. Call Motorway Police on 130 as well. From Rs. 8,000.",
+    "Broken down on the motorway? 24/7 recovery on M-1, M-2, M-3, M-11 & Islamabad-Murree Expressway. Fast response. Call Motorway Police on 130 as well. Base price Rs. 8,000.",
   alternates: { canonical: "/services/motorway-recovery" },
   openGraph: {
     title: "24/7 Motorway Recovery & Breakdown Assistance in Pakistan",
     description:
-      "Broken down on the motorway? 24/7 recovery on M-1, M-2, M-3, M-11 & Islamabad-Murree Expressway. Fast response. Call Motorway Police on 130 as well. From Rs. 8,000.",
+      "Broken down on the motorway? 24/7 recovery on M-1, M-2, M-3, M-11 & Islamabad-Murree Expressway. Fast response. Call Motorway Police on 130 as well. Base price Rs. 8,000.",
     url: "https://roadrecoveryservice.com/services/motorway-recovery",
     images: [
       {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "24/7 Motorway Recovery & Breakdown Assistance in Pakistan",
     description:
-      "Broken down on the motorway? 24/7 recovery on M-1, M-2, M-3, M-11 & Islamabad-Murree Expressway. Fast response. Call Motorway Police on 130 as well. From Rs. 8,000.",
+      "Broken down on the motorway? 24/7 recovery on M-1, M-2, M-3, M-11 & Islamabad-Murree Expressway. Fast response. Call Motorway Police on 130 as well. Base price Rs. 8,000.",
     images: [
       "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=1200&q=80",
     ],
@@ -92,10 +92,11 @@ export default function MotorwayRecoveryPage() {
         },
         {
           q: "How much does motorway recovery cost?",
-          a: "Motorway recovery starts from Rs. 8,000 and varies based on distance and location on the motorway. Breakdowns far from interchanges or in remote sections may cost more. We always confirm the price before dispatch.",
+          a: "Motorway recovery base price is Rs. 8,000. The final price depends on distance and location on the motorway. We confirm it on the call before dispatch.",
         },
       ]}
       price={8000}
+      priceText="Base price Rs. 8,000. Final price depends on distance."
       relatedServices={[
         { title: "Car Towing", href: "/services/car-towing" },
         { title: "Flatbed Towing", href: "/services/flatbed-towing" },

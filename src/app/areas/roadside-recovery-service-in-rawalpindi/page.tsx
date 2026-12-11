@@ -74,7 +74,7 @@ const services = [
   },
   {
     name: "Lockout Help",
-    href: "/services/lockout-help",
+    href: "/services/car-lockout-in-rawalpindi",
     detail:
       "Keys locked inside in Askari 10 or Saddar? Our non-destructive entry service reaches you fast across Rawalpindi.",
   },
