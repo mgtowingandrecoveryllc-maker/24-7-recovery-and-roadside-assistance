@@ -86,6 +86,18 @@ const serviceImages: Record<string, { loc: string; title: string }[]> = {
   "/services/car-lockout-in-murree": [
     { loc: "https://images.unsplash.com/photo-1730514785075-b065c757b653?w=1200&q=80", title: "Car lockout service in Murree" },
   ],
+  "/services/winch-out-in-islamabad": [
+    { loc: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=1200&q=80", title: "Winch-out recovery service in Islamabad" },
+  ],
+  "/services/winch-out-in-rawalpindi": [
+    { loc: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=1200&q=80", title: "Winch-out recovery service in Rawalpindi" },
+  ],
+  "/services/winch-out-in-lahore": [
+    { loc: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=1200&q=80", title: "Winch-out recovery service in Lahore" },
+  ],
+  "/services/winch-out-in-murree": [
+    { loc: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=1200&q=80", title: "Winch-out recovery service in Murree" },
+  ],
 };
 
 function xmlSafe(url: string): string {
@@ -127,6 +139,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/car-lockout-in-rawalpindi", changeFrequency: "monthly" as const, priority: 0.7 },
     { path: "/services/car-lockout-in-lahore", changeFrequency: "monthly" as const, priority: 0.7 },
     { path: "/services/car-lockout-in-murree", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/winch-out-in-islamabad", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/winch-out-in-rawalpindi", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/winch-out-in-lahore", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/winch-out-in-murree", changeFrequency: "monthly" as const, priority: 0.7 },
     { path: "/pricing", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/about", changeFrequency: "monthly" as const, priority: 0.7 },
     { path: "/about/team", changeFrequency: "monthly" as const, priority: 0.6 },

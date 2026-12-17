@@ -75,7 +75,7 @@ const services = [
   },
   {
     name: "Winch-Out & Recovery",
-    href: "/services/winch-out",
+    href: "/services/winch-out-in-lahore",
     detail: "Stuck off-road near Lake City or DHA Rahbar's newer sectors? Our winch team pulls out cars, SUVs, vans and pickups.",
   },
 ];

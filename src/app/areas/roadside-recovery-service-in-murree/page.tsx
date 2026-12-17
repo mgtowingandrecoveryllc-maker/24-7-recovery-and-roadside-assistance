@@ -74,7 +74,7 @@ const services = [
   },
   {
     name: "Winch-Out & Recovery",
-    href: "/services/winch-out",
+    href: "/services/winch-out-in-murree",
     detail: "Handbrake failed on a steep slope or stuck in snow? Our winch team extracts vehicles from ditches and embankments. Our trucks carry ice-chains and can recover cars in snow. Tell us the road conditions on the call.",
   },
   {

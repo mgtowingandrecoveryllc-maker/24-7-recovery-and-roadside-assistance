@@ -175,6 +175,20 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      {/* Developer credit */}
+      <div className="border-t border-gray-800 pb-24 sm:pb-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-center">
+          <a
+            href="https://www.linkedin.com/in/ijaz-ahmadseo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-xs text-gray-500 hover:text-gray-300 transition-colors"
+          >
+            Developed by Ijaz Ahmad
+          </a>
+        </div>
+      </div>
     </footer>
   );
 }

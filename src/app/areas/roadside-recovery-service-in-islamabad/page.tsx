@@ -67,7 +67,7 @@ const services = [
   },
   {
     name: "Winch-Out & Recovery",
-    href: "/services/winch-out",
+    href: "/services/winch-out-in-islamabad",
     detail: "Stuck in mud, a ditch, or rough terrain near Margalla foothills? Our winch team pulls out cars, SUVs, vans and pickups.",
   },
 ];

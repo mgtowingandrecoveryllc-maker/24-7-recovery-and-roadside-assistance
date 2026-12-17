@@ -79,6 +79,12 @@ export default function WinchOutPage() {
       ]}
       price={8000}
       priceText="Base price Rs. 8,000. Final price depends on distance."
+      cityPages={[
+        { city: "Islamabad", href: "/services/winch-out-in-islamabad" },
+        { city: "Rawalpindi", href: "/services/winch-out-in-rawalpindi" },
+        { city: "Lahore", href: "/services/winch-out-in-lahore" },
+        { city: "Murree", href: "/services/winch-out-in-murree" },
+      ]}
       relatedServices={[
         { title: "Accident Towing", href: "/services/accident-towing" },
         { title: "Flatbed Towing", href: "/services/flatbed-towing" },
