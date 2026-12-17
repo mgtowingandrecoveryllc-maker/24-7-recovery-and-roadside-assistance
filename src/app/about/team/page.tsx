@@ -37,7 +37,7 @@ const teamMembers = [
     bio: "Manages day-to-day dispatch and service coordination across all four cities. Tracks every call from pickup to completion. Background in fleet management and logistics.",
   },
   {
-    name: "Ijaz Ahmad",
+    name: "Asad Ali",
     role: "Head of Recovery Operations",
     bio: "Runs the recovery crews in Islamabad, Rawalpindi, Lahore and Murree. Handles recovery jobs, including hill roads around Murree.",
   },
