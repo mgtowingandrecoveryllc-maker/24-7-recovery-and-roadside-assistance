@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CallButton from "@/components/CallButton";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import ScrollRevealFallback from "@/components/ScrollRevealFallback";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 const geistSans = Geist({
@@ -116,6 +117,7 @@ export default function RootLayout({
         <Footer />
         <CallButton />
         <WhatsAppButton />
+        <ScrollRevealFallback />
       </body>
     </html>
   );

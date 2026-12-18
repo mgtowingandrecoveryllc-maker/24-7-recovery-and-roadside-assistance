@@ -129,8 +129,15 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {/* Opening animation overlay */}
+      <div className="intro-overlay" aria-hidden="true">
+        <div className="intro-panel-left" />
+        <div className="intro-line" />
+        <div className="intro-panel-right" />
+      </div>
+
       {/* Hero */}
-      <section className="relative bg-gray-900 text-white overflow-hidden">
+      <section className="home-hero relative bg-gray-900 text-white overflow-hidden">
         <Image
           src="https://images.unsplash.com/photo-1597766321604-9de3ff9e93e2?w=1400&q=80"
           alt=""
