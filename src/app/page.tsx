@@ -133,6 +133,24 @@ export default function Home() {
       <div className="intro-overlay" aria-hidden="true">
         <div className="intro-panel-left" />
         <div className="intro-line" />
+        <div className="intro-truck-wrap">
+          <svg viewBox="0 0 280 63" fill="none">
+            <rect x="72" y="30" width="205" height="5" rx="1" fill="#374151"/>
+            <rect x="76" y="35" width="196" height="8" rx="1" fill="#1f2937"/>
+            <path d="M130 12c6-8 32-10 48-8l10 12v14h-96v-8z" fill="#4b5563"/>
+            <path d="M142 8l16-2 16 2 6 6h-42z" fill="#6b7280"/>
+            <circle cx="140" cy="30" r="5" fill="#111827"/>
+            <circle cx="184" cy="30" r="5" fill="#111827"/>
+            <rect x="6" y="22" width="68" height="21" rx="3" fill="#fff"/>
+            <rect x="6" y="36" width="68" height="10" fill="#cc0000"/>
+            <path d="M12 22v-6q0-4 4-4h36q4 0 6 3l8 7z" fill="#e5e7eb"/>
+            <path d="M46 14h12q3 0 4 3l5 5H46z" fill="#7dd3fc" opacity=".5"/>
+            <rect x="30" y="6" width="10" height="5" rx="2.5" fill="#f59e0b" className="intro-beacon"/>
+            <rect x="0" y="40" width="8" height="6" rx="2" fill="#9ca3af"/>
+            <g className="intro-wheel-g"><circle cx="28" cy="52" r="11" fill="#111827"/><circle cx="28" cy="52" r="5.5" fill="#4b5563"/><circle cx="28" cy="46" r="1.5" fill="#9ca3af"/></g>
+            <g className="intro-wheel-g"><circle cx="244" cy="52" r="11" fill="#111827"/><circle cx="244" cy="52" r="5.5" fill="#4b5563"/><circle cx="244" cy="46" r="1.5" fill="#9ca3af"/></g>
+          </svg>
+        </div>
         <div className="intro-panel-right" />
       </div>
 

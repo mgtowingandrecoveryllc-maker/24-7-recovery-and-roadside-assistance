@@ -43,11 +43,6 @@ html {
 /* ── Keyframes ── */
 
 /* Opening animation (home page only) */
-@keyframes intro-line-flash {
-  0%   { opacity: 0; transform: translateY(-50%) scaleX(0); }
-  40%  { opacity: 1; transform: translateY(-50%) scaleX(1); }
-  100% { opacity: 0; transform: translateY(-50%) scaleX(1); }
-}
 @keyframes panel-slide-left {
   to { transform: translateX(-100%); }
 }
@@ -56,6 +51,23 @@ html {
 }
 @keyframes intro-hide {
   to { visibility: hidden; }
+}
+@keyframes truck-drive {
+  0%   { transform: translateX(-120vw); }
+  50%  { transform: translateX(0); }
+  100% { transform: translateX(120vw); }
+}
+@keyframes wheel-spin {
+  to { transform: rotate(1080deg); }
+}
+@keyframes beacon-blink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.15; }
+}
+@keyframes streak-fade {
+  0%, 25% { opacity: 0; }
+  40%, 65% { opacity: 0.7; }
+  100% { opacity: 0; }
 }
 @keyframes hero-beam {
   0%   { transform: translateX(-100%); opacity: 0.6; }
@@ -125,7 +137,7 @@ html {
   z-index: 9999;
   pointer-events: none;
   display: flex;
-  animation: intro-hide 0s 1s forwards;
+  animation: intro-hide 0s 1.5s forwards;
 }
 .intro-panel-left,
 .intro-panel-right {
@@ -133,10 +145,10 @@ html {
   background: #111827;
 }
 .intro-panel-left {
-  animation: panel-slide-left 650ms cubic-bezier(0.76, 0, 0.24, 1) 250ms both;
+  animation: panel-slide-left 700ms cubic-bezier(0.76, 0, 0.24, 1) 550ms both;
 }
 .intro-panel-right {
-  animation: panel-slide-right 650ms cubic-bezier(0.76, 0, 0.24, 1) 250ms both;
+  animation: panel-slide-right 700ms cubic-bezier(0.76, 0, 0.24, 1) 550ms both;
 }
 .intro-line {
   position: absolute;
@@ -147,7 +159,46 @@ html {
   background: #cc0000;
   box-shadow: 0 0 12px 2px rgba(204, 0, 0, 0.5);
   pointer-events: none;
-  animation: intro-line-flash 300ms ease-out both;
+}
+
+/* Tow truck */
+.intro-truck-wrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -100%;
+  width: 180px;
+  z-index: 2;
+  will-change: transform;
+  animation: truck-drive 1.4s ease-in-out both;
+}
+@media (min-width: 640px) {
+  .intro-truck-wrap { width: 280px; }
+}
+.intro-truck-wrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.intro-wheel-g {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheel-spin 1.4s linear both;
+}
+.intro-beacon {
+  animation: beacon-blink 200ms ease-in-out 7 both;
+}
+/* Red speed streak behind the truck */
+.intro-truck-wrap::after {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 72%;
+  width: 50%;
+  height: 3px;
+  background: linear-gradient(to left, rgba(204, 0, 0, 0.6), transparent);
+  border-radius: 2px;
+  animation: streak-fade 1.4s ease-in-out both;
 }
 
 /* Red beam sweep across home hero after panels clear */
@@ -158,18 +209,18 @@ html {
   background: linear-gradient(90deg, transparent 30%, rgba(204, 0, 0, 0.12) 50%, transparent 70%);
   pointer-events: none;
   z-index: 2;
-  animation: hero-beam 500ms ease-out 850ms both;
+  animation: hero-beam 500ms ease-out 1.2s both;
 }
 
 /* Logo pulse once after panels clear (home page only) */
 body:has(.home-hero) header .rounded-full {
-  animation: logo-pulse-once 400ms ease-out 900ms both;
+  animation: logo-pulse-once 400ms ease-out 1.3s both;
 }
 
 /* On the home page, delay hero entrance items to sync with panel reveal */
-.home-hero .hero-entrance-1 { animation-delay: 300ms; }
-.home-hero .hero-entrance-2 { animation-delay: 400ms; }
-.home-hero .hero-entrance-3 { animation-delay: 500ms; }
+.home-hero .hero-entrance-1 { animation-delay: 600ms; }
+.home-hero .hero-entrance-2 { animation-delay: 700ms; }
+.home-hero .hero-entrance-3 { animation-delay: 800ms; }
 
 
 /* ═══ NAVBAR FADE ═══ */
