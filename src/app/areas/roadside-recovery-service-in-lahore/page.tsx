@@ -55,7 +55,7 @@ const services = [
   },
   {
     name: "Tyre Air Refill",
-    href: "/services/tyre-air-refill",
+    href: "/services/tyre-air-refill-in-lahore",
     detail: "Low tyre pressure on Canal Road or in Model Town? Our mobile compressor service visits your exact location. No petrol station needed.",
   },
   {

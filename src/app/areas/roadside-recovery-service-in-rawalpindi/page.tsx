@@ -56,7 +56,7 @@ const services = [
   },
   {
     name: "Tyre Air Refill",
-    href: "/services/tyre-air-refill",
+    href: "/services/tyre-air-refill-in-rawalpindi",
     detail:
       "Low tyre pressure? Our mobile compressor service visits your driveway or the roadside. No need to find a petrol station.",
   },

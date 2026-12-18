@@ -54,7 +54,7 @@ const services = [
   },
   {
     name: "Tyre Air Refill",
-    href: "/services/tyre-air-refill",
+    href: "/services/tyre-air-refill-in-murree",
     detail: "Altitude changes affect tyre pressure. Our mobile compressor reaches you on Mall Road, Bhurban, or anywhere in the Galyat stretch.",
   },
   {

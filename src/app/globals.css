@@ -34,3 +34,96 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+/* ── Lightweight animations ── */
+
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-ring {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+}
+
+.hero-entrance {
+  animation: hero-fade-up 450ms ease-out both;
+}
+.hero-entrance-1 { animation-delay: 0ms; }
+.hero-entrance-2 { animation-delay: 100ms; }
+.hero-entrance-3 { animation-delay: 200ms; }
+.hero-entrance-4 { animation-delay: 300ms; }
+
+.hero-pulse-ring {
+  position: relative;
+}
+.hero-pulse-ring::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 2px solid currentColor;
+  animation: pulse-ring 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Scroll-driven reveal (progressive enhancement) */
+@supports (animation-timeline: view()) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    animation: hero-fade-up 400ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+  .reveal-stagger-1 { animation-delay: 0ms; }
+  .reveal-stagger-2 { animation-delay: 60ms; }
+  .reveal-stagger-3 { animation-delay: 120ms; }
+  .reveal-stagger-4 { animation-delay: 180ms; }
+}
+
+/* Hover polish */
+.card-hover {
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.08);
+}
+
+.btn-hover {
+  transition: transform 150ms ease-out;
+}
+.btn-hover:hover {
+  transform: translateY(-1px);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero-entrance,
+  .reveal {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .hero-pulse-ring::after {
+    animation: none !important;
+  }
+  .card-hover:hover,
+  .btn-hover:hover {
+    transform: none !important;
+  }
+}

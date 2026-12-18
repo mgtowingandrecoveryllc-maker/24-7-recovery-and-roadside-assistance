@@ -117,7 +117,7 @@ export default function ServicePage({
           style={{ backgroundImage: `url('${image}')` }}
         />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2 text-red-400 text-sm font-semibold mb-4">
+          <div className="flex items-center gap-2 text-red-400 text-sm font-semibold mb-4 hero-entrance hero-entrance-1">
             <Link href="/services" className="hover:text-red-300 transition-colors">
               Services
             </Link>
@@ -129,16 +129,16 @@ export default function ServicePage({
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-4">{title}</h1>
           {(price != null || priceText != null) && (
-            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white font-bold text-lg px-5 py-2 rounded-full mb-4">
+            <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white font-bold text-lg px-5 py-2 rounded-full mb-4 hero-entrance hero-entrance-1">
               {priceText == null && <span className="text-red-400 text-sm font-semibold">{price != null && price >= 2000 ? "from" : ""}</span>}
               <span>{priceText ?? (price != null ? `Rs. ${price.toLocaleString()}` : "")}</span>
             </div>
           )}
-          <p className="text-xl text-gray-300 max-w-2xl mb-8">{tagline}</p>
-          <div className="flex flex-col sm:flex-row gap-4">
+          <p className="text-xl text-gray-300 max-w-2xl mb-8 hero-entrance hero-entrance-2">{tagline}</p>
+          <div className="flex flex-col sm:flex-row gap-4 hero-entrance hero-entrance-3">
             <a
               href="tel:+923269751717"
-              className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-4 rounded-lg transition-colors"
+              className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white font-bold text-lg px-8 py-4 rounded-lg transition-colors hero-pulse-ring"
             >
               <Phone className="h-5 w-5" />
               Call for Immediate Help
@@ -158,7 +158,7 @@ export default function ServicePage({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl font-extrabold text-gray-900 mb-4">
+              <h2 className="text-3xl font-extrabold text-gray-900 mb-4 reveal">
                 About This Service
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">{description}</p>
@@ -207,7 +207,7 @@ export default function ServicePage({
       {/* How It Works */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold text-gray-900 mb-10 text-center">
+          <h2 className="text-3xl font-extrabold text-gray-900 mb-10 text-center reveal">
             How It Works
           </h2>
           <div className="space-y-6">
@@ -229,12 +229,12 @@ export default function ServicePage({
       {/* FAQs */}
       <section className="py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold text-gray-900 mb-8 text-center">
+          <h2 className="text-3xl font-extrabold text-gray-900 mb-8 text-center reveal">
             Common Questions
           </h2>
           <div className="space-y-4">
             {faqItems.map((item) => (
-              <div key={item.q} className="bg-gray-50 rounded-xl p-5 border border-gray-200">
+              <div key={item.q} className="bg-gray-50 rounded-xl p-5 border border-gray-200 card-hover">
                 <div className="font-semibold text-gray-900 mb-2">{item.q}</div>
                 <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
               </div>
@@ -246,7 +246,7 @@ export default function ServicePage({
       {/* Where We Offer This Service */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-extrabold text-gray-900 mb-3 text-center">
+          <h2 className="text-3xl font-extrabold text-gray-900 mb-3 text-center reveal">
             Where We Offer This Service
           </h2>
           <p className="text-gray-500 text-center mb-10 max-w-xl mx-auto">
@@ -257,7 +257,7 @@ export default function ServicePage({
               <Link
                 key={area.city}
                 href={area.href}
-                className="group bg-white border border-gray-200 hover:border-red-500 rounded-xl p-5 transition-all hover:shadow-lg"
+                className="group bg-white border border-gray-200 hover:border-red-500 rounded-xl p-5 transition-all hover:shadow-lg card-hover"
               >
                 <div className="bg-red-50 group-hover:bg-red-100 w-10 h-10 rounded-lg flex items-center justify-center mb-3 transition-colors">
                   <MapPin className="h-5 w-5 text-red-600" />

@@ -72,6 +72,12 @@ export default function TyreAirRefillPage() {
         },
       ]}
       price={1500}
+      cityPages={[
+        { city: "Islamabad", href: "/services/tyre-air-refill-in-islamabad" },
+        { city: "Rawalpindi", href: "/services/tyre-air-refill-in-rawalpindi" },
+        { city: "Lahore", href: "/services/tyre-air-refill-in-lahore" },
+        { city: "Murree", href: "/services/tyre-air-refill-in-murree" },
+      ]}
       relatedServices={[
         { title: "Jump Start Service", href: "/services/jumpstart" },
         { title: "Tyre Change Service", href: "/services/tire-change" },

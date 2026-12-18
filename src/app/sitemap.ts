@@ -26,6 +26,18 @@ const serviceImages: Record<string, { loc: string; title: string }[]> = {
   "/services/tyre-air-refill": [
     { loc: "https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80", title: "Portable air compressor inflating a car tyre" },
   ],
+  "/services/tyre-air-refill-in-islamabad": [
+    { loc: "https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80", title: "Tyre air refill service in Islamabad" },
+  ],
+  "/services/tyre-air-refill-in-rawalpindi": [
+    { loc: "https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80", title: "Tyre air refill service in Rawalpindi" },
+  ],
+  "/services/tyre-air-refill-in-lahore": [
+    { loc: "https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80", title: "Tyre air refill service in Lahore" },
+  ],
+  "/services/tyre-air-refill-in-murree": [
+    { loc: "https://images.unsplash.com/photo-1764015805414-df7de89d405b?w=1200&q=80", title: "Tyre air refill service in Murree" },
+  ],
   "/services/winch-out": [
     { loc: "https://images.unsplash.com/photo-1554863804-69546eb96737?w=1200&q=80", title: "Recovery truck winching a stuck vehicle out of mud" },
   ],
@@ -115,6 +127,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/lockout-help", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/services/tire-change", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/services/tyre-air-refill", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/services/tyre-air-refill-in-islamabad", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/tyre-air-refill-in-rawalpindi", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/tyre-air-refill-in-lahore", changeFrequency: "monthly" as const, priority: 0.7 },
+    { path: "/services/tyre-air-refill-in-murree", changeFrequency: "monthly" as const, priority: 0.7 },
     { path: "/services/winch-out", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/services/car-towing", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/services/motorway-recovery", changeFrequency: "monthly" as const, priority: 0.8 },

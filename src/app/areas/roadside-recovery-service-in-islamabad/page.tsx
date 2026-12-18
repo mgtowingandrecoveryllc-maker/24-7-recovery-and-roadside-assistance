@@ -47,7 +47,7 @@ const services = [
   },
   {
     name: "Tyre Air Refill",
-    href: "/services/tyre-air-refill",
+    href: "/services/tyre-air-refill-in-islamabad",
     detail: "Mobile tyre inflation service. We bring a compressor and pressure gauge to your exact location across the capital.",
   },
   {

@@ -133,7 +133,7 @@ export default function TeamPage() {
             {teamMembers.map((member) => (
               <div
                 key={member.name}
-                className="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:shadow-lg transition-shadow"
+                className="bg-gray-50 rounded-2xl p-6 border border-gray-100 hover:shadow-lg transition-shadow card-hover"
               >
                 <div className="bg-gray-200 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-5">
                   <User className="h-10 w-10 text-gray-400" />

@@ -142,7 +142,7 @@ export default function Home() {
         />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-36">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 bg-red-600 text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+            <div className="inline-flex items-center gap-2 bg-red-600 text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6 hero-entrance hero-entrance-1">
               <Clock className="h-4 w-4" />
               Available 24 Hours · 7 Days a Week
             </div>
@@ -150,15 +150,15 @@ export default function Home() {
               24/7 Car Recovery &amp; Roadside Assistance in{" "}
               <span className="text-red-500">Islamabad, Rawalpindi, Lahore &amp; Murree</span>
             </h1>
-            <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl">
+            <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl hero-entrance hero-entrance-2">
               It&apos;s late. The road is empty. Your car won&apos;t start, or your tyre just blew, or you&apos;re
               watching steam pour from under the bonnet on Faizabad flyover. You don&apos;t need a website right now, you need
               someone picking up the phone. One call to 0326 9751717. That&apos;s all it takes.
             </p>
-            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 hero-entrance hero-entrance-3">
               <a
                 href="tel:+923269751717"
-                className="inline-flex items-center justify-center gap-3 bg-red-600 hover:bg-red-700 text-white font-extrabold text-xl px-10 py-5 rounded-xl transition-colors shadow-xl ring-4 ring-red-500/30"
+                className="inline-flex items-center justify-center gap-3 bg-red-600 hover:bg-red-700 text-white font-extrabold text-xl px-10 py-5 rounded-xl transition-colors shadow-xl ring-4 ring-red-500/30 hero-pulse-ring"
               >
                 <Phone className="h-6 w-6" />
                 Call 0326 9751717
@@ -204,7 +204,7 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-3 reveal">
               Our Core Roadside Services
             </h2>
             <p className="text-gray-600 text-lg max-w-xl mx-auto">
@@ -291,7 +291,7 @@ export default function Home() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4 reveal">
               Also Available: Car Recovery &amp; Towing
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -307,7 +307,7 @@ export default function Home() {
                 <Link
                   key={service.title}
                   href={service.href}
-                  className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md border border-gray-100 hover:border-red-200 transition-all group"
+                  className="bg-white rounded-xl p-6 shadow-sm hover:shadow-md border border-gray-100 hover:border-red-200 transition-all group card-hover"
                 >
                   <div className="bg-red-50 group-hover:bg-red-600 w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition-colors">
                     <Icon className="h-6 w-6 text-red-600 group-hover:text-white transition-colors" />
@@ -329,7 +329,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6 reveal">
                 Why You Should Save Our Number
               </h2>
               <div className="space-y-5">
@@ -394,7 +394,7 @@ export default function Home() {
       {/* CTA Banner */}
       <section className="py-16 bg-red-600 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-extrabold mb-4">
+          <h2 className="text-3xl sm:text-4xl font-extrabold mb-4 reveal">
             Stranded in Islamabad, Rawalpindi, Lahore or Murree? We&apos;ll Be There Fast.
           </h2>
           <p className="text-red-100 text-lg mb-8">
