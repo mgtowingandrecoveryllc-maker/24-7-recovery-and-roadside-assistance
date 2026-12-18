@@ -35,37 +35,124 @@ html {
   scroll-behavior: smooth;
 }
 
-/* ── Lightweight animations ── */
+/* ═══════════════════════════════════════════════════════════════════
+   SITE-WIDE ANIMATIONS (CSS only, no JS, no libraries)
+   Only transform & opacity. Never animate H1 or hero background.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ── Keyframes ── */
 
 @keyframes hero-fade-up {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes pulse-ring {
-  0%, 100% {
-    transform: scale(1);
-    opacity: 0.3;
-  }
-  50% {
-    transform: scale(1.08);
-    opacity: 0;
-  }
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50%      { transform: scale(1.12); opacity: 0; }
 }
 
+@keyframes btn-shine {
+  0%, 15%  { transform: translateX(-200%); }
+  50%      { transform: translateX(200%); }
+  100%     { transform: translateX(200%); }
+}
+
+@keyframes float-bounce {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: 0 -6px; }
+}
+
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(32px) scale(0.94); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes grow-bar {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@keyframes slide-left {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slide-right {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pop-in {
+  0%   { transform: scale(0.8); opacity: 0; }
+  60%  { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes nav-down {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Navbar fade down on load ── */
+
+header {
+  animation: nav-down 400ms ease-out both;
+}
+
+/* ── Hero entrance: class-based (home + ServicePage) ── */
+
 .hero-entrance {
-  animation: hero-fade-up 450ms ease-out both;
+  animation: hero-fade-up 600ms ease-out both;
 }
 .hero-entrance-1 { animation-delay: 0ms; }
 .hero-entrance-2 { animation-delay: 100ms; }
 .hero-entrance-3 { animation-delay: 200ms; }
 .hero-entrance-4 { animation-delay: 300ms; }
+
+/* ── Hero entrance: auto-applied (all other pages) ──
+   Targets direct children of the innermost max-w content wrapper
+   inside the first dark section, excluding H1, nested wrappers,
+   bg overlays and images. Only fires on pages without .hero-entrance. */
+
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > *:not(h1):not([class*="max-w"]):not([class*="absolute"]):not(img):not(picture) {
+  animation: hero-fade-up 600ms ease-out both;
+}
+/* Grandchildren for nested-wrapper pages (about, blog, etc.) */
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > [class*="max-w"] > *:not(h1) {
+  animation: hero-fade-up 600ms ease-out both;
+}
+/* Stagger direct children */
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > :nth-child(1):not(h1):not([class*="max-w"]) { animation-delay: 0ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > :nth-child(2):not(h1):not([class*="max-w"]) { animation-delay: 100ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > :nth-child(4):not(h1) { animation-delay: 200ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > :nth-child(5):not(h1) { animation-delay: 300ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > :nth-child(6):not(h1) { animation-delay: 400ms; }
+/* Stagger grandchildren */
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > [class*="max-w"] > :nth-child(1):not(h1) { animation-delay: 0ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > [class*="max-w"] > :nth-child(2):not(h1) { animation-delay: 100ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > [class*="max-w"] > :nth-child(3):not(h1) { animation-delay: 200ms; }
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-entrance))
+  [class*="max-w"] > [class*="max-w"] > :nth-child(4):not(h1) { animation-delay: 300ms; }
+
+/* H1 must NEVER animate — it is the LCP element */
+main section:first-of-type[class*="bg-gray-900"] h1 {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* ── Hero call button: pulse ring + shine sweep ── */
 
 .hero-pulse-ring {
   position: relative;
@@ -79,51 +166,237 @@ html {
   animation: pulse-ring 3s ease-in-out infinite;
   pointer-events: none;
 }
+.hero-pulse-ring::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  border-radius: inherit;
+  transform: translateX(-200%);
+  animation: btn-shine 5s ease-in-out 2s infinite;
+  pointer-events: none;
+}
 
-/* Scroll-driven reveal (progressive enhancement) */
+/* Auto pulse ring + shine for hero call buttons on pages without the class */
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-pulse-ring)) a[href*="tel:"] {
+  position: relative;
+}
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-pulse-ring)) a[href*="tel:"]::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 2px solid currentColor;
+  animation: pulse-ring 3s ease-in-out infinite;
+  pointer-events: none;
+}
+main section:first-of-type[class*="bg-gray-900"]:not(:has(.hero-pulse-ring)) a[href*="tel:"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  border-radius: inherit;
+  transform: translateX(-200%);
+  animation: btn-shine 5s ease-in-out 2s infinite;
+  pointer-events: none;
+}
+
+/* ── Floating buttons: gentle bounce ── */
+
+a[aria-label="Call 0326 9751717"],
+a[aria-label="Chat on WhatsApp"] {
+  will-change: transform;
+  animation: float-bounce 3s ease-in-out infinite;
+}
+
+/* ── Red underline bar under section H2s (always visible, animates in supported browsers) ── */
+
+main section:not(:first-of-type) h2::after,
+main article h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #cc0000;
+  margin-top: 8px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 2px;
+}
+
+/* ── Scroll-driven reveal (progressive enhancement) ──
+   Inside @supports so content is fully visible in unsupported browsers. */
+
 @supports (animation-timeline: view()) {
-  .reveal {
-    opacity: 0;
-    transform: translateY(16px);
-    animation: hero-fade-up 400ms ease-out both;
+  /* Section headings */
+  main section:not(:first-of-type) h2,
+  main article h2 {
+    animation: reveal-up 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+  /* H2 underline bar grows from left */
+  main section:not(:first-of-type) h2::after,
+  main article h2::after {
+    transform-origin: left;
+    animation: grow-bar 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+  /* H3 headings in articles */
+  main article h3 {
+    animation: reveal-up 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+
+  /* Cards, tiles, process steps, FAQ items */
+  main section:not(:first-of-type) .grid > *,
+  main section:not(:first-of-type) .space-y-4 > *,
+  main section:not(:first-of-type) .space-y-6 > * {
+    animation: reveal-up 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+  /* Grid stagger by nth-child */
+  main section:not(:first-of-type) .grid > :nth-child(1) { animation-delay: 0ms; }
+  main section:not(:first-of-type) .grid > :nth-child(2) { animation-delay: 60ms; }
+  main section:not(:first-of-type) .grid > :nth-child(3) { animation-delay: 120ms; }
+  main section:not(:first-of-type) .grid > :nth-child(4) { animation-delay: 180ms; }
+  main section:not(:first-of-type) .grid > :nth-child(5) { animation-delay: 240ms; }
+  main section:not(:first-of-type) .grid > :nth-child(6) { animation-delay: 300ms; }
+  main section:not(:first-of-type) .grid > :nth-child(n+7) { animation-delay: 360ms; }
+
+  /* Two-column layouts: left slides from left, right from right */
+  main section:not(:first-of-type) [class*="grid-cols-2"] > :first-child {
+    animation: slide-left 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+  main section:not(:first-of-type) [class*="grid-cols-2"] > :last-child {
+    animation: slide-right 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+
+  /* Images in content (not hero background, not absolute overlays) */
+  main section:not(:first-of-type) img:not([class*="absolute"]):not([class*="opacity-"]),
+  main article img {
+    animation: reveal-up 600ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+
+  /* Step numbers and price badges: pop */
+  main section:not(:first-of-type) .space-y-6 > * .rounded-full {
+    animation: pop-in 400ms ease-out both;
     animation-timeline: view();
     animation-range: entry 0% entry 35%;
   }
-  .reveal-stagger-1 { animation-delay: 0ms; }
-  .reveal-stagger-2 { animation-delay: 60ms; }
-  .reveal-stagger-3 { animation-delay: 120ms; }
-  .reveal-stagger-4 { animation-delay: 180ms; }
+
+  /* Blog: TOC and callout blocks */
+  main article nav,
+  main article aside,
+  main article blockquote {
+    animation: reveal-up 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+
+  /* Footer */
+  footer {
+    animation: reveal-up 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+
+  /* Keep the old .reveal class working */
+  .reveal {
+    animation: reveal-up 500ms ease-out both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
 }
 
-/* Hover polish */
+/* ── Hover and focus polish ── */
+
+/* Cards in grids: lift 6px with strong shadow */
+main .grid > a,
+main .grid > [class*="border"][class*="rounded"] {
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+main .grid > a:hover,
+main .grid > [class*="border"][class*="rounded"]:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.12);
+}
+
+/* Buttons: lift 2px and scale */
+main a[class*="bg-red-600"]:not([class*="fixed"]),
+main a[class*="border-2"] {
+  transition: transform 200ms ease-out;
+}
+main a[class*="bg-red-600"]:not([class*="fixed"]):hover,
+main a[class*="border-2"]:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Service card icons: scale on parent hover */
+main .grid > a:hover svg {
+  transition: transform 200ms ease-out;
+  transform: scale(1.15) rotate(3deg);
+}
+
+/* Links with animated underline */
+main a[class*="hover\\:text-red"] {
+  position: relative;
+}
+main a[class*="hover\\:text-red"]::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 200ms ease-out;
+  pointer-events: none;
+}
+main a[class*="hover\\:text-red"]:hover::after {
+  transform: scaleX(1);
+}
+
+/* Existing utility classes (kept for elements with them) */
 .card-hover {
-  transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
 }
 .card-hover:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.08);
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.12);
 }
-
 .btn-hover {
-  transition: transform 150ms ease-out;
+  transition: transform 200ms ease-out;
 }
 .btn-hover:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px) scale(1.03);
 }
 
-/* Respect reduced motion */
+/* ── Reduced motion: turns off EVERYTHING ── */
+
 @media (prefers-reduced-motion: reduce) {
-  .hero-entrance,
-  .reveal {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
-  .hero-pulse-ring::after {
-    animation: none !important;
-  }
-  .card-hover:hover,
-  .btn-hover:hover {
-    transform: none !important;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    transition-duration: 0s !important;
   }
 }
